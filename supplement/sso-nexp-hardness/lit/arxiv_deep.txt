@@ -1,0 +1,14 @@
+### all:unambiguous+AND+all:separating+AND+all:automata
+### all:unambiguous+AND+all:DFA+AND+all:minimization+AND+all:complexity
+Lecture Notes on Automata, Languages, and Grammars
+### all:NEXPTIME+AND+all:DFA
+Existential length universality
+### all:succinct+AND+all:DFA+AND+all:identification
+### abs:%22consistent+DFA%22
+Understanding density driven errors for reaction barrier heights
+### all:%22incompletely+specified%22+AND+all:minimization
+Effective Reductions of Mealy Machines
+Multi-output, multi-level, multi-gate design using non-linear programming
+Logic Synthesis Meets Machine Learning: Trading Exactness for Generalization
+Analysis of the error in constitutive equation approach for time-harmonic elasticity imaging
+### all:separating+AND+all:DFA

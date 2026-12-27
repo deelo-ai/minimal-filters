@@ -1,0 +1,35 @@
+n=2 mode=1 nodes=7 leaves=2 bad=0 min_over_leaves=2 target=2
+n=3 mode=1 nodes=14 leaves=4 bad=0 min_over_leaves=4 target=4
+n=4 mode=1 nodes=22 leaves=6 bad=0 min_over_leaves=8 target=8
+n=5 mode=1 nodes=31 leaves=8 bad=0 min_over_leaves=16 target=16
+n=6 mode=1 nodes=113 leaves=17 bad=0 min_over_leaves=32 target=32
+n=7 mode=1 nodes=160 leaves=21 bad=0 min_over_leaves=64 target=64
+n=8 mode=1 nodes=246 leaves=61 bad=0 min_over_leaves=128 target=128
+n=9 mode=1 nodes=1064 leaves=157 bad=0 min_over_leaves=256 target=256
+n=10 mode=1 nodes=1468 leaves=206 bad=0 min_over_leaves=512 target=512
+n=11 mode=1 nodes=2377 leaves=577 bad=0 min_over_leaves=1024 target=1024
+n=12 mode=1 nodes=8047 leaves=840 bad=0 min_over_leaves=2048 target=2048
+n=13 mode=1 nodes=12139 leaves=1740 bad=0 min_over_leaves=4096 target=4096
+n=14 mode=1 nodes=17935 leaves=4083 bad=0 min_over_leaves=8192 target=8192
+n=15 mode=1 nodes=69352 leaves=7363 bad=0 min_over_leaves=16384 target=16384
+n=16 mode=1 nodes=99388 leaves=12998 bad=0 min_over_leaves=32768 target=32768
+n=17 mode=1 nodes=153842 leaves=35766 bad=0 min_over_leaves=65536 target=65536
+n=18 mode=1 nodes=594853 leaves=58663 bad=0 min_over_leaves=131072 target=131072
+n=19 mode=1 nodes=872926 leaves=117502 bad=0 min_over_leaves=262144 target=262144
+  bad: val=522965 H=2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,0,0,-1,-1,-1,
+  bad: val=522794 H=2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,0,0,0,-1,-1,
+  bad: val=522775 H=2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,0,0,0,0,-1,
+n=20 mode=1 nodes=1376025 leaves=333914 bad=10020 min_over_leaves=521292 target=524288
+n=21 mode=1 nodes=5301965 leaves=532940 bad=0 min_over_leaves=1048576 target=1048576
+  bad: val=2095616 H=2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,0,0,0,-1,-1,-1,-1,
+  bad: val=2094286 H=2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,0,0,0,0,-1,-1,-1,
+  bad: val=2094076 H=2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,0,0,0,0,0,-1,-1,
+n=22 mode=1 nodes=7861468 leaves=1128386 bad=57420 min_over_leaves=2071760 target=2097152
+  bad: val=4190073 H=2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,0,0,-1,-1,-1,-1,
+  bad: val=4188533 H=2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,0,0,0,-1,-1,-1,
+  bad: val=4188302 H=2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,0,0,0,0,-1,-1,
+n=23 mode=1 nodes=35318382 leaves=3891791 bad=1144582 min_over_leaves=4056234 target=4194304
+  bad: val=8366124 H=2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,0,0,0,-1,-1,-1,-1,-1,
+  bad: val=8357269 H=2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,0,0,0,0,-1,-1,-1,-1,
+  bad: val=8355498 H=2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,0,0,0,0,0,-1,-1,-1,
+n=24 mode=1 nodes=52284876 leaves=7386198 bad=2722756 min_over_leaves=8112468 target=8388608

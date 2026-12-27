@@ -1,0 +1,16 @@
+<workdir>/deep3/synth3/rev-polyk_lean_Pump.lean:29:32: warning: This simp argument is unused:
+  piter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RevPolyK.killable_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RevPolyK.unkillable_survives' depends on axioms: [propext, Quot.sound]
+'RevPolyK.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RevPolyK.probe_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RevPolyK.refutation_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m11.775s
+user	0m5.354s
+sys	0m1.880s

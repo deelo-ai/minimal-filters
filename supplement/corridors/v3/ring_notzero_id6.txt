@@ -1,0 +1,5 @@
+rot+notzero id 2 (2, 3, 5) 0.0s
+rot+notzero id 3 (4, 7, 25) 0.0s
+rot+notzero id 4 (9, 15, 149) 0.0s
+rot+notzero id 5 (21, 31, 1081) 4.7s
+rot+notzero id 6 (42, 63, 9365) 2288.7s

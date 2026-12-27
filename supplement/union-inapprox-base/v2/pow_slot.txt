@@ -1,0 +1,8 @@
+P3 k=2 t=0: tau(P)=2 tau(Q)=4 predicted m=47 SAT@m=True UNSAT@m-1=True |Det|=84 clique=47 (3.5s)
+OK
+P3 k=2 t=1: tau(P)=2 tau(Q)=4 predicted m=63 SAT@m=True UNSAT@m-1=True |Det|=148 clique=63 (11.5s)
+OK
+K3+K1 k=2 t=0: tau(P)=3 tau(Q)=9 predicted m=98 SAT@m=True UNSAT@m-1=True |Det|=148 clique=98 (30.9s)
+OK
+edge3 k=2 t=0: tau(P)=2 tau(Q)=3 predicted m=45 SAT@m=True UNSAT@m-1=True |Det|=88 clique=39 (8.8s)
+OK

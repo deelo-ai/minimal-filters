@@ -1,0 +1,21 @@
+2 3 2 0.05 0.1 rand 0 82 47 True YES-explicit-ok 54.3
+2 3 1 0.1 0 rand 1 67 47 True YES-explicit-ok 61.1
+2 3 3 0.35 0 rand 2 97 47 True YES-explicit-ok 80.7
+2 3 2 0.2 0 rand 3 82 47 True YES-explicit-ok 68.3
+2 3 2 0.05 0.3 rand 4 82 47 True YES-explicit-ok 63.7
+2 3 2 0.35 0.3 rand 5 82 47 True YES-explicit-ok 66.8
+2 3 2 0.05 0 rand 6 82 47 True YES-explicit-ok 43.2
+2 3 1 0.1 0.1 rand 7 67 47 True YES-explicit-ok 44.5
+2 3 3 0.35 0.1 rand 8 97 47 True YES-explicit-ok 39.0
+2 3 1 0.05 0.1 rand 9 67 47 True YES-explicit-ok 34.5
+2 3 3 0.1 0.3 rand 10 97 47 True YES-explicit-ok 36.8
+2 3 2 0.2 0 rand 11 82 47 True YES-explicit-ok 21.9
+2 3 2 0.1 0 rand 12 82 47 True YES-explicit-ok 20.6
+2 3 2 0.2 0.3 rand 13 82 47 True YES-explicit-ok 19.7
+2 3 3 0.05 0 rand 14 97 47 True YES-explicit-ok 18.6
+2 3 1 0.2 0.1 rand 15 67 47 True YES-explicit-ok 16.4
+2 3 2 0.35 0.3 rand 16 82 47 False NO-UNSAT 20.5
+2 3 2 0.35 0 rand 17 82 47 False NO-UNSAT 17.7
+2 3 2 0.35 0.3 rand 18 82 47 False NO-UNSAT 17.8
+2 3 1 0.2 0 rand 19 67 47 True YES-explicit-ok 14.6
+{'YES-explicit-ok': 17, 'NO-UNSAT': 3}

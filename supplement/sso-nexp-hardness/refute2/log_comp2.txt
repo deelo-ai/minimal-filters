@@ -1,0 +1,26 @@
+2 6 3 4 True
+5 8 4 5 True
+20 6 4 5 True
+27 5 3 4 True
+36 6 4 5 True
+44 8 3 4 True
+68 6 3 4 True
+75 7 3 4 True
+123 9 3 4 True
+124 8 3 4 True
+141 5 3 4 True
+150 8 3 4 True
+163 6 3 4 True
+192 6 3 4 True
+196 5 3 4 True
+210 5 3 4 True
+214 5 3 4 True
+229 6 3 4 True
+236 6 3 4 True
+276 5 3 4 True
+324 9 3 4 True
+353 5 3 4 True
+366 6 3 4 True
+377 7 3 4 True
+390 5 3 4 True
+bad 0

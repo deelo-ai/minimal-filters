@@ -1,0 +1,9 @@
+dir 11 T 24 minF 3 minW 3 states 295 OK
+undir 11 T 33 minF 3 minW 3 states 403 OK
+dir 6 T 8 minF 3 minW 3 states 86 OK
+undir 6 T 27 minF 3 minW 3 states 276 OK
+dir 7 T 16 minF 3 minW 3 states 199 OK
+undir 7 T 29 minF 3 minW 3 states 355 OK
+dir 8 T 7 minF 3 minW 3 states 76 OK
+undir 8 T 17 minF 3 minW 3 states 176 OK
+checks 8 mismatches 0

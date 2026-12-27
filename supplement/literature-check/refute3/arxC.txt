@@ -1,0 +1,57 @@
+###  au:Shell_Dylan
+2208.03351v1 | Planning under periodic observations: bounds and bounding-based solutions | Federico Rossi, Dylan Shell
+1603.00955v1 | Decentralized State Estimation via a Hybrid of Consensus and Covariance intersection | Amirhossein Tamjidi, Suman Chakravorty, Dylan Shell
+1809.09682v2 | Finding plans subject to stipulations on what information they divulge | Yulin Zhang, Dylan A. Shell, Jason M. O'Kane
+2309.06664v4 | A fixed-parameter tractable algorithm for combinatorial filter reduction | Yulin Zhang, Dylan A. Shell
+1806.05157v1 | Robot Design: Formalisms, Representations, and the Role of the Designer | Alexandra Q. Nilles, Dylan A. Shell, Jason M. O'Kane
+2002.10505v3 | Experiments with Tractable Feedback in Robotic Planning under Uncertainty: Insights over a wide range of noise regimes (Extended Report) | Mohamed Naveed Gul Mohamed, Suman Chakravorty, Dylan A. Shell
+1806.00114v1 | Complete characterization of a class of privacy-preserving tracking problems | Yulin Zhang, Dylan A. Shell
+1810.03873v1 | What does my knowing your plans tell me? | Yulin Zhang, Dylan A. Shell, Jason M. O'Kane
+2005.10994v1 | Abstractions for computing all robotic sensors that suffice to solve a planning problem | Yulin Zhang, Dylan A. Shell
+1807.08856v1 | Toward a language-theoretic foundation for planning and filtering | Fatemeh Zahra Saberifar, Shervin Ghasemlou, Dylan A. Shell, Jason M. O'Kane
+2407.00563v1 | An abstract theory of sensor eventification | Yulin Zhang, Dylan A. Shell
+2107.07111v2 | On nondeterminism in combinatorial filters | Yulin Zhang, Dylan A. Shell
+2307.13203v2 | Sensor selection for fine-grained behavior verification that respects privacy (extended version) | Rishi Phatak, Dylan A. Shell
+1909.03584v1 | Reality as a simulation of reality: robot illusions, fundamental limits, and a physical demonstration | Dylan A. Shell, Jason M. O'Kane
+2002.07153v4 | Cover Combinatorial Filters and their Minimization Problem (Extended Version) | Yulin Zhang, Dylan A. Shell
+1902.10662v2 | Non-Uniform Robot Densities in Vibration Driven Swarms Using Phase Separation Theory | Siddharth Mayya, Gennaro Notomista, Dylan Shell, Seth Hutchinson
+2106.00805v1 | Lattices of sensors reconsidered when less information is preferred | Yulin Zhang, Dylan A. Shell
+2209.04567v2 | A general class of combinatorial filters that can be minimized efficiently | Yulin Zhang, Dylan A. Shell
+2405.11402v1 | A Model for Optimal Resilient Planning Subject to Fallible Actuators | Kyle Baldes, Diptanil Chaudhuri, Jason M. O'Kane, Dylan A. Shell
+2503.05623v1 | Limits of specifiability for sensor-based robotic planning tasks | Basak Sakcak, Dylan A. Shell, Jason M. O'Kane
+2006.04003v1 | Every Action Based Sensor | Grace McFassel, Dylan A. Shell
+2305.09105v3 | Optimizing pre-scheduled, intermittently-observed MDPs | Patrick Zhong, Federico Rossi, Dylan A. Shell
+2204.00184v1 | Nondeterminism subject to output commitment in combinatorial filters | Yulin Zhang, Dylan A. Shell
+2011.03471v1 | Accelerating combinatorial filter reduction through constraints | Yulin Zhang, Hazhar Rahmani, Dylan A. Shell, Jason M. O'Kane
+2103.07029v2 | Sensor selection for detecting deviations from a planned itinerary | Hazhar Rahmani, Dylan A. Shell, Jason M. O'Kane
+###  au:Zhang_Yulin AND abs:filter
+2002.07153v4 | Cover Combinatorial Filters and their Minimization Problem (Extended Version) | Yulin Zhang, Dylan A. Shell
+2107.07111v2 | On nondeterminism in combinatorial filters | Yulin Zhang, Dylan A. Shell
+2011.03471v1 | Accelerating combinatorial filter reduction through constraints | Yulin Zhang, Hazhar Rahmani, Dylan A. Shell, Jason M. O'Kane
+2204.00184v1 | Nondeterminism subject to output commitment in combinatorial filters | Yulin Zhang, Dylan A. Shell
+2209.04567v2 | A general class of combinatorial filters that can be minimized efficiently | Yulin Zhang, Dylan A. Shell
+2309.06664v4 | A fixed-parameter tractable algorithm for combinatorial filter reduction | Yulin Zhang, Dylan A. Shell
+2101.00570v1 | A new parsimonious method for classifying Cancer Tissue-of-Origin Based on DNA Methylation 450K data | Shen Jia, Yulin Zhang, Yiming Mao, Jiawei Gao
+###  au:Rahmani AND abs:filter
+1612.08068v1 | Effect of Graphene on the Absorption and Extraordinary Transmission of Light in One Dimensional Metallic Gratings | Amirmasood Bagheri, Babak Rahmani, Amin Khavasi
+2402.00485v1 | A Personalized Framework for Consumer and Producer Group Fairness Optimization in Recommender Systems | Hossein A. Rahmani, Mohammadmehdi Naghiaei, Yashar Deldjoo
+2011.03471v1 | Accelerating combinatorial filter reduction through constraints | Yulin Zhang, Hazhar Rahmani, Dylan A. Shell, Jason M. O'Kane
+2006.03576v1 | All-fiber spatiotemporally mode-locked laser with multimode fiber-based filtering | Uğur Teğin, Babak Rahmani, Eirini Kakkava, Demetri Psaltis
+2307.08602v2 | CaRT: Certified Safety and Robust Tracking in Learning-based Motion Planning for Multi-Agent Systems | Hiroyasu Tsukamoto, Benjamin Rivière, Changrak Choi, Amir Rahmani
+1402.5792v3 | A Novel Scheme for Intelligent Recognition of Pornographic Images | Seyed Mostafa Kia, Hossein Rahmani, Reza Mortezaei, Mohsen Ebrahimi Moghaddam
+2412.08169v1 | Illusory VQA: Benchmarking and Enhancing Multimodal Models on Visual Illusions | Mohammadmostafa Rostamkhani, Baktash Ansari, Hoorieh Sabzevari, Farzan Rahmani
+2607.14945v2 | Introspective Attention Modulation for Safe Text-to-Image Generation | Basim Azam, Hossein Rahmani, Naveed Akhtar
+2407.07673v3 | Towards Adaptive Pseudo-label Learning for Semi-Supervised Temporal Action Localization | Feixiang Zhou, Bryan Williams, Hossein Rahmani
+2411.09181v2 | Time Will Tell: Harness Time to Denoise Collaborative Filtering | Xinyu He, Jose Sepulveda, Mostafa Rahmani, Alyssa Woo
+2012.10667v2 | Planar narrow-band-pass filter based on Si resonant metasurface | Ze Zheng, Andrei Komar, Khosro Zangeneh Kamali, John Noble
+2609.31731v1 | GERIS: A Game-Theoretic Framework for Filtering Instance-Dependent Label Noise in License Plate Data Augmentation | Seyedeh Sara Jalili Shani, Rouhollah Ahmadian, Amin Rahmani, Mahdi Bideh
+2502.19282v1 | Pilot and Data Power Control for Uplink Cell-free massive MIMO | Saeed Mohammadzadeh, Mostafa Rahmani, Kanapathippillai Cumanan, Alister Burr
+2111.00235v1 | Multi-weight Matrix Completion with Arbitrary Subspace Prior Information | Hamideh. Sadat Fazael Ardakani, Niloufar Rahmani, Sajad Daei
+2608.23974v1 | Boot-and-Feedback Framework for Generalist-Expert Model Collaboration in Breast Ultrasound Diagnosis | Ming Cheng, Hongyu Sun, Zhaolin Chen, Jun Liu
+2304.00280v1 | Progressive Channel-Shrinking Network | Jianhong Pan, Siyuan Yang, Lin Geng Foo, Qiuhong Ke
+astro-ph/0412211v1 | Radiodetection of Cosmic Ray Extensive Air Showers | D. Ardouin, A. Belletoile, D. Charrier, R. Dallier
+2006.16559v1 | Complex-birefringent dielectric metasurfaces for arbitrary polarization-pair transformations | Shaun Lung, Kai Wang, Khosro Zangeneh Kamali, Jihua Zhang
+2611.00267v1 | Animated Ultraviolet Holography via Programmable Nonlinear Phase Transfer | Ze Zheng, Olga Sergaeva, Davide Rocco, Luca Carletti
+1805.05960v1 | Characterising the Circum-Galactic Medium of Damped Lyman-$α$ Absorbing Galaxies | Ramona Augustin, Celine Peroux, Palle Moller, Varsha Kulkarni
+2605.06836v1 | The Hubble Advanced Spectral Product (HASP) Program | John Debes, Ravi Sankrit, Travis Fischer, Elaine Frazer
+###  au:O_Kane AND abs:filter AND abs:minim*

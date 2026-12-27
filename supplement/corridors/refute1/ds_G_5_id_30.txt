@@ -1,0 +1,1 @@
+G 5 id k=30 UNSAT reach=31 fams=1081 9.3s

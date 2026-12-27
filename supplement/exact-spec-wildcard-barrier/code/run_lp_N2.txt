@@ -1,0 +1,1 @@
+N=2 share=False: hypothesis holds on 46 instances, tau*=2A on all 46; others (154): tau*-2A in [0.0, 2.0]

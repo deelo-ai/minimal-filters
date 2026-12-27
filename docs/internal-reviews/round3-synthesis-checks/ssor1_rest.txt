@@ -1,0 +1,7 @@
+par2 univ True rest n spec n 20 L 16 rigid 12
+ k 13 False it 2 0s
+ k 14 False it 2 1s
+ k 15 False it 2 1s
+ k 16 False it 3 2s
+ k 17 True it 4 4s
+ indep check (True, True, True, True)

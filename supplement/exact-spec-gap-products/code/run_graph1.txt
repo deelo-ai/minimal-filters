@@ -1,0 +1,16 @@
+K2 K2 shuffle-xor sep(A)= 2 sep(B)= 2 sep(prod)= 2 |sample|= 24 0.0s
+K2 K2 shuffle-and sep(A)= 2 sep(B)= 2 sep(prod)= 2 |sample|= 24 0.0s
+K2 K2 sync-xor sep(A)= 2 sep(B)= 2 sep(prod)= 2 |sample|= 4 0.0s
+K2 K2 sync-and sep(A)= 2 sep(B)= 2 sep(prod)= 2 |sample|= 4 0.0s
+C3 C3 shuffle-xor sep(A)= 3 sep(B)= 3 sep(prod)= 3 |sample|= 216 0.0s
+C3 C3 shuffle-and sep(A)= 3 sep(B)= 3 sep(prod)= 3 |sample|= 216 0.0s
+C3 C3 sync-xor sep(A)= 3 sep(B)= 3 sep(prod)= 3 |sample|= 36 0.0s
+C3 C3 sync-and sep(A)= 3 sep(B)= 3 sep(prod)= 3 |sample|= 36 0.0s
+C3 C5 shuffle-xor sep(A)= 3 sep(B)= 3 sep(prod)= 4 |sample|= 360 0.1s
+C3 C5 shuffle-and sep(A)= 3 sep(B)= 3 sep(prod)= 5 |sample|= 360 2.4s
+C3 C5 sync-xor sep(A)= 3 sep(B)= 3 sep(prod)= 3 |sample|= 60 0.0s
+C3 C5 sync-and sep(A)= 3 sep(B)= 3 sep(prod)= 4 |sample|= 60 0.0s
+C5 C5 shuffle-xor sep(A)= 3 sep(B)= 3 sep(prod)= 4 |sample|= 600 0.4s
+C5 C5 shuffle-and sep(A)= 3 sep(B)= 3 sep(prod)= 5 |sample|= 600 1.3s
+C5 C5 sync-xor sep(A)= 3 sep(B)= 3 sep(prod)= 3 |sample|= 100 0.0s
+C5 C5 sync-and sep(A)= 3 sep(B)= 3 sep(prod)= 4 |sample|= 100 0.0s

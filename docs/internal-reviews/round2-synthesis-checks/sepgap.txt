@@ -1,0 +1,4 @@
+m=3 n'=1 fam=['*00', '*11', '0**', '1*0', '11*'] |D|=2 h=3 cells=38 min_sep=12 h(T+1)=12 equal=True (7.8s)
+m=3 n'=1 fam=['**1', '*0*', '*00', '00*', '1*0', '11*'] |D|=2 h=3 cells=42 min_sep=12 h(T+1)=12 equal=True (10.6s)
+m=3 n'=1 fam=['**0', '*0*', '*01', '*1*', '0**', '00*', '1*1'] |D|=2 h=3 cells=47 min_sep=12 h(T+1)=12 equal=True (11.7s)
+summary {True: 3} tries 335

@@ -1,0 +1,1 @@
+mode=rev seed=7 pairs=9000 simulators=2727 mismatches=0

@@ -1,0 +1,1 @@
+['*', '1'] h 1 T 7 Pmax 4 |V| 26 cells 20 min 10 P 1 ok 0.2s

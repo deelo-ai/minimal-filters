@@ -1,0 +1,1 @@
+'Pfdm.ssoL_of_singleton_spec' does not depend on any axioms

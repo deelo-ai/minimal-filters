@@ -1,0 +1,63 @@
+###  abs:separating AND abs:DFA AND abs:NFA
+1704.07856v2 | Separability by Piecewise Testable Languages is PTime-Complete | Tomáš Masopust
+0901.3763v1 | Closures in Formal Languages: Concatenation, Separation, and Algorithms | J. Brzozowski, E. Grant, J. Shallit
+2110.01279v1 | On the Complexity of Intersection Non-emptiness for Star-Free Language Classes | Emmanuel Arrighi, Henning Fernau, Stefan Hoffmann, Markus Holzer
+###  abs:"minimal separating"
+1809.05186v1 | A Note on Minimal Separating Function Sets | Raushan Buzyakova, Oleg Okunev
+2312.02357v2 | Classification of Minimal Separating Sets of Low Genus Surfaces | Christopher N. Aagaard, J. J. P. Veerman
+2401.03318v4 | Separating symmetric polynomials over finite fields | Artem Lopatin, Pedro Antonio Muniz Martins, Lael Viana Lima
+1703.08834v1 | On connectedness of power graphs of finite groups | Ramesh Prasad Panda, K. V. Krishna
+1711.06889v1 | Separating invariants for 2x2 matrices | Ivan Kaygorodov, Artem Lopatin, Yury Popov
+1701.04496v2 | Classification of Minimal Separating Sets in Low Genus Surfaces | J. J. P. Veerman, William J. Maxwell, Victor Rielly, Austin K. Williams
+2310.00484v2 | Separating invariants for two-dimensional orthogonal groups over finite fields | Artem Lopatin, Pedro Antonio Muniz Martins
+1111.1376v1 | On Separating Families of Bipartitions | Takahisa Toda, Ivo Vigan
+2405.18871v1 | DFAMiner: Mining minimal separating DFAs from labelled samples | Daniele Dell'Erba, Yong Li, Sven Schewe
+0811.0509v2 | Confluence of geodesic paths and separating loops in large planar quadrangulations | J. Bouttier, E. Guitter
+2206.05758v1 | Links in projective planar graphs | Joel Foisy, Luis Ángel Topete Galván, Evan Knowles, Uriel Alejandro Nolasco
+2209.12620v2 | Separating G_2-invariants of several octonions | Artem Lopatin, Alexandr N. Zubkov
+2007.13923v2 | Separating invariants of three nilpotent 3x3 matrices | Felipe Barbosa Cavalcante, Artem Lopatin
+1311.5051v2 | Separating path systems | Victor Falgas-Ravry, Teeradej Kittipassorn, Dániel Korándi, Shoham Letzter
+1707.06583v1 | Separating Homeomorphisms | Alfonso Artigue
+1911.04850v2 | Separating invariants for multisymmetric polynomials | Artem Lopatin, Fabian Reimers
+2605.15294v1 | An $L^{\#}$ Based Algorithm for Active Learning of Minimal Separating Automata | Jasper Laumen, Leonne Snel, Frits Vaandrager
+2108.07551v1 | A heuristic for listing almost-clique minimal separators of a graph | Hisao Tamaki
+2008.09822v2 | On the Size of Minimal Separators for Treedepth Decomposition | Zijian Xu, Vorapong Suppakitpaisarn
+0901.2645v2 | On some simplicial elimination schemes for chordal graphs | Michel Habib, Vincent Limouzy
+1903.04534v1 | Minimal separators in graph classes defined by small forbidden induced subgraphs | Martin Milanič, Nevena Pivač
+1810.10397v2 | Minimal generating and separating sets for O(3)-invariants of several matrices | Artem A. Lopatin, Ronaldo José Sousa Ferreira
+2104.10084v2 | Bijective enumeration of planar bipartite maps with three tight boundaries, or how to slice pairs of pants | Jérémie Bouttier, Emmanuel Guitter, Grégory Miermont
+2310.00477v3 | On m-tuples of nilpotent 2x2 matrices over an arbitrary field | Artem Lopatin
+2405.15543v1 | A tame vs. feral dichotomy for graph classes excluding an induced minor or induced topological minor | Martin Milanič, Nevena Pivač
+###  abs:NEXPTIME AND abs:DFA
+1702.03961v5 | Existential length universality | Paweł Gawrychowski, Martin Lange, Narad Rampersad, Jeffrey Shallit
+###  abs:"care" AND abs:automata AND abs:minimi*
+2405.18871v1 | DFAMiner: Mining minimal separating DFAs from labelled samples | Daniele Dell'Erba, Yong Li, Sven Schewe
+2403.06921v2 | Synthesis of Robust Optimal Strategies in Weighted Timed Games | Benjamin Monmege, Julie Parreaux, Pierre-Alain Reynier
+###  abs:"compatible" AND abs:DFA AND abs:"smallest"
+###  abs:"incompletely specified"
+0704.3635v1 | Rough Sets Computations to Impute Missing Data | Fulufhelo Vincent Nelwamondo, Tshilidzi Marwala
+1807.11103v1 | Exact Synthesis of ESOP Forms | Heinz Riener, Rüdiger Ehlers, Bruno Schmitt, Giovanni De Micheli
+2012.02530v2 | Logic Synthesis Meets Machine Learning: Trading Exactness for Generalization | Shubham Rai, Walter Lau Neto, Yukio Miyasaka, Xinpei Zhang
+2104.14317v1 | Computing Possible and Necessary Equilibrium Actions (and Bipartisan Set Winners) | Markus Brill, Rupert Freeman, Vincent Conitzer
+1009.1970v1 | Ultraviolet-Finite QFT on Curved Space-Times | P. Tillman
+2206.10228v1 | Effective Reductions of Mealy Machines | Florian Renkin, Philipp Schlehuber-Caissier, Alexandre Duret-Lutz, Adrien Pommellet
+2101.08132v3 | The (in)security of some recently proposed lightweight key distribution schemes | Chris J Mitchell
+cs/0305014v1 | Dempster's Rule for Evidence Ordered in a Complete Directed Acyclic Graph | Ulla Bergsten, Johan Schubert
+2104.11958v1 | On system rollback and totalised fields | Mark Burgess, Alva Couch
+2504.04382v1 | Efficient Mechanisms under Unawareness | Kym Pram, Burkhard C. Schipper
+1310.1668v2 | Why the Creative Process is Not Darwinian | Liane Gabora
+2511.22369v1 | Mechanism Design under Unawareness -- Extended Abstract | Kym Pram, Burkhard C. Schipper
+1609.05661v2 | Errors bounds for finite approximations of coherent lower previsions on finite probability spaces | Damjan Škulj
+quant-ph/0401162v4 | Quantum Circuits for Incompletely Specified Two-Qubit Operators | Vivek V. Shende, Igor L. Markov
+1301.2259v1 | UCP-Networks: A Directed Graphical Representation of Conditional Utilities | Craig Boutilier, Fahiem Bacchus, Ronen I. Brafman
+1801.02068v1 | On the inherent competition between valid and spurious inductive inferences in Boolean data | M. Andrecut
+2105.07784v1 | Multi-output, multi-level, multi-gate design using non-linear programming | A. C. Dimopoulos, C. Pavlatos, G. Papakonstantinou
+2408.02701v2 | Randomized Transport Plans via Hierarchical Fully Probabilistic Design | Sarah Boufelja Y., Anthony Quinn, Robert Shorten
+2003.00944v4 | Path homology as a stronger analogue of cyclomatic complexity | Steve Huntsman
+2609.40099v2 | Finding gflow on unlabelled open graphs | Miriam Backens, Victor Gasse, Piotr Mitosek, Robert Raussendorf
+nlin/0512025v3 | Self-other organization: Why early life did not evolve through natural selection | Liane Gabora
+2604.21700v1 | Stealthy Backdoor Attacks against LLMs Based on Natural Style Triggers | Jiali Wei, Ming Fan, Guoheng Sun, Xicheng Zhang
+2611.06846v1 | Navigating Disagreement Among Criteria for Evaluating Explanation Faithfulness | Grant Shanklin, Jiří Němeček, Asia Biega
+1701.07050v1 | Exogeneity tests, incomplete models, weak identification and non-Gaussian distributions: invariance and finite-sample distributional theory | Firmin Doko Tchatoka, Jean-Marie Dufour
+2608.20181v1 | A Standardized Framework for Machine Learning in Power System Protection | Julian Oelhaf, Georg Kordowich, Paula Andrea Pérez-Toro, Christian Bergler
+###  abs:NEXPTIME AND abs:automaton AND abs:states AND abs:binary

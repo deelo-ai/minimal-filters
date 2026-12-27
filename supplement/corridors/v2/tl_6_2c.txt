@@ -1,0 +1,2 @@
+G_6 2c k=62 reach=63 incompat=1351 fams=9365 -> UNSAT 104s
+G_6 2c k=63 reach=63 incompat=1351 fams=9365 -> SAT 68s

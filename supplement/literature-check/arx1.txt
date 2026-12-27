@@ -1,0 +1,73 @@
+###  au:Reis AND au:Moreira
+1407.0160v3 | Distinguishability Operations and Closures on Regular Languages | Cezar Câmpeanu, Nelma Moreira, Rogério Reis
+0810.2021v1 | Visualization Optimization : Application to the RoboCup Rescue Domain | Pedro Miguel Moreira, Luís Paulo Reis, António Augusto de Sousa
+1009.3599v1 | Small NFAs from Regular Expressions: Some Experimental Results | Hugo Gouveia, Nelma Moreira, Rogério Reis
+1302.0750v1 | Incomplete Transition Complexity of Basic Operations on Finite Languages | Eva Maia, Nelma Moreira, Rogério Reis
+0906.3853v1 | Aspects of enumeration and generation with a string automata representation | Marco Almeida, Nelma Moreira, Rogério Reis
+0906.2477v1 | On the Representation of Finite Automata | Rogério Reis, Nelma Moreira, Marco Almeida
+0908.3315v1 | Exact generation of acyclic deterministic finite automata | Marco Almeida, Nelma Moreira, Rogério Reis
+1509.03254v1 | A Survey on Operational State Complexity | Yuan Gao, Nelma Moreira, Rogério Reis, Sheng Yu
+2103.13175v1 | On the Uniform Distribution of Regular Expressions | Sabine Broda, António Machiavelo, Nelma Moreira, Rogério Reis
+1504.04715v2 | Symbolic Manipulation of Code Properties | Stavros Konstantinidis, Casey Meijer, Nelma Moreira, Rogério Reis
+1503.00279v1 | Partial Derivative Automaton for Regular Expressions with Shuffle | Sabine Broda, António Machiavelo, Nelma Moreira, Rogério Reis
+0908.3869v1 | Designing optimal transport networks | G. Li, S. D. S. Reis, A. A. Moreira, S. Havlin
+0910.5918v1 | A Hamiltonian approach for explosive percolation | A. A. Moreira, E. A. Oliveira, S. D. S. Reis, H. J. Herrmann
+1008.1656v1 | State Elimination Ordering Strategies: Some Experimental Results | Nelma Moreira, Davide Nabais, Rogério Reis
+0907.5058v1 | Testing the Equivalence of Regular Languages | Marco Almeida, Nelma Moreira, Rogério Reis
+2409.06970v1 | Operational State Complexity of Block Languages | Guilherme Duarte, Nelma Moreira, Luca Prigioniero, Rogério Reis
+1902.08272v2 | The computational power of parsing expression grammars | Bruno Loff, Nelma Moreira, Rogério Reis
+1601.06312v2 | Channels with Synchronization/Substitution Errors and Computation of Error Control Codes | Stavros Konstantinidis, Nelma Moreira, Rogerio Reis
+2404.11746v2 | On the Representation and State Complexity of Block Languages | Guilherme Duarte, Nelma Moreira, Luca Prigioniero, Rogério Reis
+1805.01829v1 | Regular Expressions and Transducers over Alphabet-invariant and User-defined Labels | Stavros Konstantinidis, Nelma Moreira, Rogerio Reis, Joshua Young
+2202.01594v2 | Approximate NFA Universality and Related Problems Motivated by Information Theory | Stavros Konstantinidis, Mitja Mastnak, Nelma Moreira, Rogério Reis
+1310.1841v1 | Symmetric Groups and Quotient Complexity of Boolean Operations | Jason Bell, Janusz Brzozowski, Nelma Moreira, Rogério Reis
+1112.0557v1 | Non-Local Product Rules for Percolation | S. D. S. Reis, A. A. Moreira, J. S. Andrade
+2212.10913v1 | Ensemble learning techniques for intrusion detection system in the context of cybersecurity | Andricson Abeline Moreira, Carlos A. C. Tojeiro, Carlos J. Reis, Gustavo Henrique Massaro
+1212.5550v1 | Statistical patterns of visual search for hidden objects | H. F. Credidio, E. N. Teixeira, S. D. S. Reis, A. A. Moreira
+###  au:Pighizzini AND all:care
+###  abs:"don\x27t care" AND abs:automata
+###  id:2107.01566
+2107.01566v1 | Certifying DFA Bounds for Recognition and Separation | Orna Kupferman, Nir Lavee, Salomon Sickert
+###  abs:"separating DFA"
+2605.15294v1 | An $L^{\#}$ Based Algorithm for Active Learning of Minimal Separating Automata | Jasper Laumen, Leonne Snel, Frits Vaandrager
+2405.18871v1 | DFAMiner: Mining minimal separating DFAs from labelled samples | Daniele Dell'Erba, Yong Li, Sven Schewe
+2411.08815v2 | Learning real-time one-counter automata using polynomially many queries | Prince Mathew, Vincent Penelle, A. V. Sreejith
+1706.07982v2 | The nature of three-body interactions in DFT: exchange and polarization effects | Michał Hapka, Łukasz Rajchel, Marcin Modrzejewski, Rainer Schäffer
+###  abs:"minimal separating"
+1809.05186v1 | A Note on Minimal Separating Function Sets | Raushan Buzyakova, Oleg Okunev
+2312.02357v2 | Classification of Minimal Separating Sets of Low Genus Surfaces | Christopher N. Aagaard, J. J. P. Veerman
+2401.03318v4 | Separating symmetric polynomials over finite fields | Artem Lopatin, Pedro Antonio Muniz Martins, Lael Viana Lima
+1703.08834v1 | On connectedness of power graphs of finite groups | Ramesh Prasad Panda, K. V. Krishna
+1711.06889v1 | Separating invariants for 2x2 matrices | Ivan Kaygorodov, Artem Lopatin, Yury Popov
+1701.04496v2 | Classification of Minimal Separating Sets in Low Genus Surfaces | J. J. P. Veerman, William J. Maxwell, Victor Rielly, Austin K. Williams
+2310.00484v2 | Separating invariants for two-dimensional orthogonal groups over finite fields | Artem Lopatin, Pedro Antonio Muniz Martins
+1111.1376v1 | On Separating Families of Bipartitions | Takahisa Toda, Ivo Vigan
+2405.18871v1 | DFAMiner: Mining minimal separating DFAs from labelled samples | Daniele Dell'Erba, Yong Li, Sven Schewe
+0811.0509v2 | Confluence of geodesic paths and separating loops in large planar quadrangulations | J. Bouttier, E. Guitter
+2206.05758v1 | Links in projective planar graphs | Joel Foisy, Luis Ángel Topete Galván, Evan Knowles, Uriel Alejandro Nolasco
+2209.12620v2 | Separating G_2-invariants of several octonions | Artem Lopatin, Alexandr N. Zubkov
+2007.13923v2 | Separating invariants of three nilpotent 3x3 matrices | Felipe Barbosa Cavalcante, Artem Lopatin
+1311.5051v2 | Separating path systems | Victor Falgas-Ravry, Teeradej Kittipassorn, Dániel Korándi, Shoham Letzter
+1707.06583v1 | Separating Homeomorphisms | Alfonso Artigue
+1911.04850v2 | Separating invariants for multisymmetric polynomials | Artem Lopatin, Fabian Reimers
+2605.15294v1 | An $L^{\#}$ Based Algorithm for Active Learning of Minimal Separating Automata | Jasper Laumen, Leonne Snel, Frits Vaandrager
+2108.07551v1 | A heuristic for listing almost-clique minimal separators of a graph | Hisao Tamaki
+2008.09822v2 | On the Size of Minimal Separators for Treedepth Decomposition | Zijian Xu, Vorapong Suppakitpaisarn
+0901.2645v2 | On some simplicial elimination schemes for chordal graphs | Michel Habib, Vincent Limouzy
+1903.04534v1 | Minimal separators in graph classes defined by small forbidden induced subgraphs | Martin Milanič, Nevena Pivač
+1810.10397v2 | Minimal generating and separating sets for O(3)-invariants of several matrices | Artem A. Lopatin, Ronaldo José Sousa Ferreira
+2104.10084v2 | Bijective enumeration of planar bipartite maps with three tight boundaries, or how to slice pairs of pants | Jérémie Bouttier, Emmanuel Guitter, Grégory Miermont
+2310.00477v3 | On m-tuples of nilpotent 2x2 matrices over an arbitrary field | Artem Lopatin
+2405.15543v1 | A tame vs. feral dichotomy for graph classes excluding an induced minor or induced topological minor | Martin Milanič, Nevena Pivač
+###  ti:separability AND abs:DFA
+2107.01566v1 | Certifying DFA Bounds for Recognition and Separation | Orna Kupferman, Nir Lavee, Salomon Sickert
+1605.04835v3 | On the Gap Between Separating Words and Separating Their Reversals | Farzam Ebrahimnejad
+2405.18871v1 | DFAMiner: Mining minimal separating DFAs from labelled samples | Daniele Dell'Erba, Yong Li, Sven Schewe
+2605.15294v1 | An $L^{\#}$ Based Algorithm for Active Learning of Minimal Separating Automata | Jasper Laumen, Leonne Snel, Frits Vaandrager
+1103.4513v1 | Remarks on separating words | Erik D. Demaine, Sarah Eisenstat, Jeffrey Shallit, David A. Wilson
+2608.28385v1 | Separating Words with Automata in the Half-adversarial Case | Gabriel Bathie
+1704.07856v2 | Separability by Piecewise Testable Languages is PTime-Complete | Tomáš Masopust
+0901.3763v1 | Closures in Formal Languages: Concatenation, Separation, and Algorithms | J. Brzozowski, E. Grant, J. Shallit
+2309.02766v1 | Separating Words from Every Start State with Horner Automata | Nicholas Tran
+1903.08369v1 | Linear-response range-separated density-functional theory for atomic photoexcitation and photoionization spectra | Felipe Zapata, Eleonora Luppi, Julien Toulouse
+2210.00946v1 | A generic polynomial time approach to separation by first-order logic without quantifier alternation | Thomas Place, Marc Zeitoun

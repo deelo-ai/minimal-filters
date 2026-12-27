@@ -1,0 +1,82 @@
+== all:permutation+AND+all:automata+AND+all:intersection
+http://arxiv.org/abs/2208.14731v1 | On the Accepting State Complexity of Operations on Permutation Automata
+http://arxiv.org/abs/2107.04683v1 | Decomposing Permutation Automata
+http://arxiv.org/abs/2209.08415v2 | Grammars over the Lambek Calculus with Permutation: Recognizing Power and Connection to Branching Vector Addition Systems with States
+http://arxiv.org/abs/1011.1842v2 | Orbits of linear maps and regular languages
+http://arxiv.org/abs/2206.11756v2 | Membership Problems in Finite Groups
+http://arxiv.org/abs/2405.14275v1 | A Language-Theoretic Approach to the Heapability of Signed Permutations
+http://arxiv.org/abs/1102.3503v2 | On the Hairpin Incompletion
+http://arxiv.org/abs/1308.4368v2 | Maximally Atomic Languages
+http://arxiv.org/abs/2012.15617v1 | Regular expression length via arithmetic formula complexity
+== ti:intersecting+AND+ti:automata
+http://arxiv.org/abs/2605.20421v1 | Intersecting Dense Automata
+http://arxiv.org/abs/2406.13797v3 | On the Intersection Problem for Quantum Finite Automata
+http://arxiv.org/abs/1206.4860v5 | Asynchronous Multi-Tape Automata Intersection: Undecidability and Approximation
+http://arxiv.org/abs/cmp-lg/9504026v1 | The intersection of Finite State Automata and Definite Clause Grammars
+http://arxiv.org/abs/1910.05855v3 | Stallings automata for free-times-abelian groups: intersections and index
+http://arxiv.org/abs/2108.05244v1 | Finite Automata Intersection Non-Emptiness: Parameterized Complexity Revisited
+http://arxiv.org/abs/1310.5747v2 | Full characterisation of attractors of two intersected asynchronous Boolean automata cycles
+http://arxiv.org/abs/2003.05826v1 | Regular Intersection Emptiness of Graph Problems: Finding a Needle in a Haystack of Graphs with the Help of Automata
+== all:inverse+AND+all:automata+AND+all:intersection
+http://arxiv.org/abs/math/0701264v1 | Two-letter group codes that preserve aperiodicity of inverse finite automata
+http://arxiv.org/abs/2309.08716v1 | Deterministic Real-Time Tree-Walking-Storage Automata
+http://arxiv.org/abs/2610.19584v1 | Full AFLs Closed under Nested Iterated $k$-Variate Substitution and Depth-k Storage Automata
+http://arxiv.org/abs/2502.10103v2 | Membership and Conjugacy in Inverse Semigroups
+http://arxiv.org/abs/2606.08101v1 | Automatic actions I. Bounded automata and orbits
+http://arxiv.org/abs/2107.09962v3 | Cone Types, Automata, and Regular Partitions in Coxeter Groups
+http://arxiv.org/abs/1803.08034v1 | Word Problem Languages for Free Inverse Monoids
+http://arxiv.org/abs/2302.06664v3 | Generalizations of the Muller-Schupp theorem and tree-like inverse graphs
+http://arxiv.org/abs/2610.18537v1 | PSPACE-completeness of the Hunters and Rabbit game
+http://arxiv.org/abs/1708.06460v1 | On the Descriptional Complexity of Operations on Semilinear Sets
+http://arxiv.org/abs/2506.05824v1 | Positive Varieties of Lattice Languages
+== all:partial+AND+all:injective+AND+all:automata+AND+all:synchronization
+== all:transporter+AND+all:permutation+AND+all:group
+http://arxiv.org/abs/1609.07315v3 | Transport-entropy inequalities on locally acting groups of permutations
+http://arxiv.org/abs/2112.05065v2 | Perfect refiners for permutation group backtracking algorithms
+http://arxiv.org/abs/2410.14388v3 | Unscrambling disease progression at scale: fast inference of event permutations with optimal transport
+http://arxiv.org/abs/2611.03074v2 | Digital Finite Group Theory
+http://arxiv.org/abs/2610.02213v3 | Soficity of One-Relator Groups and Reducible Presentations
+http://arxiv.org/abs/1705.00589v2 | Information transmission and signal permutation in active flow networks
+http://arxiv.org/abs/1911.02053v2 | Alleviating Label Switching with Optimal Transport
+http://arxiv.org/abs/2202.05379v1 | Theory of perturbatively nonlinear quantum transport I: general formulation and structure of the retarded correlator
+http://arxiv.org/abs/2608.22921v1 | fdWasserstein: Optimal Transport Methods for Covariance Operators of Functional Data
+http://arxiv.org/abs/2606.04307v2 | Folded Transport MCMC: Eliminating Label Switching by Sampling on a Fundamental Domain
+http://arxiv.org/abs/2612.33318v1 | Coarse Actions and Branching Centers
+http://arxiv.org/abs/2101.01928v2 | Transformation à la Foata for special kinds of descents and excedances
+http://arxiv.org/abs/2602.15022v1 | Rethinking Diffusion Models with Symmetries through Canonicalization with Applications to Molecular Graph Generation
+http://arxiv.org/abs/2608.18139v2 | Differential Operators on $G(r,n)$-Invariant Functions
+http://arxiv.org/abs/2606.02626v5 | The symmetric hit problem in four variables: Relative cohits and stabilizer-fixed preimages
+== all:reversible+AND+all:automata+AND+all:universality
+http://arxiv.org/abs/1208.2760v1 | Universality of One-Dimensional Reversible and Number-Conserving Cellular Automata
+http://arxiv.org/abs/nlin/0501022v3 | Two-state, Reversible, Universal Cellular Automata in Three Dimensions
+http://arxiv.org/abs/2201.13283v2 | On reversible asynchronous non-uniform cellular automata
+http://arxiv.org/abs/1404.4519v1 | Trace Complexity of Chaotic Reversible Cellular Automata
+http://arxiv.org/abs/1907.04211v1 | Universal One-Dimensional Cellular Automata Derived for Turing Machines and its Dynamical Behaviour
+http://arxiv.org/abs/1607.02291v3 | A Survey of Cellular Automata: Types, Dynamics, Non-uniformity and Applications
+http://arxiv.org/abs/1603.08715v1 | The group of reversible Turing machines
+http://arxiv.org/abs/1309.1264v1 | Reversible Logic Elements with Memory and Their Universality
+http://arxiv.org/abs/1006.1428v1 | Turing Automata and Graph Machines
+http://arxiv.org/abs/1808.08697v3 | Universal groups of cellular automata
+http://arxiv.org/abs/2503.23435v2 | On Gottschalk's surjunctivity conjecture for non-uniform cellular automata
+http://arxiv.org/abs/quant-ph/0502143v1 | Reversible universal quantum computation within translation invariant systems
+http://arxiv.org/abs/0808.0679v1 | Quantum Cellular Automata
+http://arxiv.org/abs/2611.00153v2 | On Small Universal Reversible Turing Machines
+http://arxiv.org/abs/2303.17270v1 | The group of reversible Turing machines: subgroups, generators and computability
+== all:%22partial+bijections%22+AND+all:automata
+http://arxiv.org/abs/2502.10103v2 | Membership and Conjugacy in Inverse Semigroups
+== all:holonomy+AND+all:decomposition+AND+all:semigroup
+http://arxiv.org/abs/1508.06345v1 | Computational Holonomy Decomposition of Transformation Semigroups
+http://arxiv.org/abs/2404.11923v2 | From Relation to Emulation and Interpretation: Computer Algebra Implementation of the Covering Lemma for Finite Transformation Semigroups
+http://arxiv.org/abs/2007.01896v2 | Spatial Iterated Prisoner's Dilemma as a Transformation Semigroup
+http://arxiv.org/abs/2608.08930v1 | Heat propagation on abelian covers of principal bundles
+== all:schutzenberger+AND+all:group+AND+all:transformation+AND+all:semigroups+AND+all:computing
+== all:%22few+final+states%22
+http://arxiv.org/abs/1001.1418v1 | Three-body break-up in deuteron-deuteron scattering at 65 MeV/nucleon
+http://arxiv.org/abs/cond-mat/0308303v1 | Internal transitions of negatively charged magnetoexcitons in quantum dots
+http://arxiv.org/abs/2411.19709v3 | Collective dynamics in heavy and light-ion collisions -- II) Determining the origin of collective behavior in high-energy collisions
+http://arxiv.org/abs/2110.04026v1 | Implementation of machine learning techniques to predict impact parameter and transverse spherocity in heavy-ion collisions at the LHC
+== all:subset+AND+all:synchronization+AND+all:injective
+http://arxiv.org/abs/2602.12079v1 | Performance Antipatterns: Angel or Devil for Power Consumption?
+http://arxiv.org/abs/2604.13274v1 | Sequential Change Detection for Multiple Data Streams with Differential Privacy
+http://arxiv.org/abs/2605.22749v1 | Cyber-Physical Anomaly Detection in IoT-Enabled Smart Grids Using Machine Learning and Metaheuristic Feature Optimization
+http://arxiv.org/abs/2610.00341v1 | UnifiedAttack: Evaluating the Safety of Large Multimodal Models in Synergistic Harmful Image-Text Generation

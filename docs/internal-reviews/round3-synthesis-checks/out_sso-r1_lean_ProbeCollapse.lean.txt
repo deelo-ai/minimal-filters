@@ -1,0 +1,7 @@
+'Pfdm.ProbeCollapse.ext_fooling_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.ProbeCollapse.ext_fooling_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.ProbeCollapse.probe_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m5.134s
+user	0m1.986s
+sys	0m0.701s

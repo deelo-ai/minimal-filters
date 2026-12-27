@@ -1,0 +1,4 @@
+skip (lazy unsolved) 6001
+skip (lazy unsolved) 6004
+own SAT budget exceeded 6005 10
+own SAT budget exceeded 6006 11

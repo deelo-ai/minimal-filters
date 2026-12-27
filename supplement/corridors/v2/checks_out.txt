@@ -1,0 +1,15 @@
+n=4 max over shapes(l0>=1,l>=2) of sum 1/N_j = 0.8333
+n=5 max over shapes(l0>=1,l>=2) of sum 1/N_j = 0.7500
+n=6 max over shapes(l0>=1,l>=2) of sum 1/N_j = 0.7000
+n=7 max over shapes(l0>=1,l>=2) of sum 1/N_j = 0.6667
+n=8 max over shapes(l0>=1,l>=2) of sum 1/N_j = 0.6429
+n=9 max over shapes(l0>=1,l>=2) of sum 1/N_j = 0.6250
+n=10 max over shapes(l0>=1,l>=2) of sum 1/N_j = 0.6111
+n=11 max over shapes(l0>=1,l>=2) of sum 1/N_j = 0.6000
+n=12 max over shapes(l0>=1,l>=2) of sum 1/N_j = 0.5909
+n=13 max over shapes(l0>=1,l>=2) of sum 1/N_j = 0.5833
+n=14 max over shapes(l0>=1,l>=2) of sum 1/N_j = 0.5769
+G_3: |M|=31, non-permutation elements 28 of 28 in I_n\S_n
+G_4: |M|=141, non-permutation elements 137 of 185 in I_n\S_n
+G_5: |M|=631, non-permutation elements 626 of 1426 in I_n\S_n
+G_6: |M|=2773, non-permutation elements 2767 of 12607 in I_n\S_n

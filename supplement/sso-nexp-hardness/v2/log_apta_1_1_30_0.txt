@@ -1,0 +1,31 @@
+seed 0 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.6 SAT@k-1 False 0.3 SAT@k+1 True OK
+seed 1 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.5 SAT@k-1 False 0.4 SAT@k+1 False OK
+seed 2 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.5 SAT@k-1 False 0.4 SAT@k+1 True OK
+seed 3 l 1 T 1 nodes 45 k 17 HCT True SAT@k True 0.6 SAT@k-1 False 0.4 OK
+seed 4 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.5 SAT@k-1 False 0.4 SAT@k+1 True OK
+seed 5 l 1 T 1 nodes 47 k 17 HCT False SAT@k False 0.4 SAT@k-1 False 0.4 SAT@k+1 True OK
+seed 6 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.4 SAT@k-1 False 0.4 SAT@k+1 False OK
+seed 7 l 1 T 1 nodes 46 k 17 HCT False SAT@k False 0.5 SAT@k-1 False 0.4 SAT@k+1 True OK
+seed 8 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.5 SAT@k-1 False 0.4 SAT@k+1 False OK
+seed 9 l 1 T 1 nodes 43 k 17 HCT True SAT@k True 0.5 SAT@k-1 False 0.4 OK
+seed 10 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.4 SAT@k-1 False 0.4 SAT@k+1 False OK
+seed 11 l 1 T 1 nodes 43 k 17 HCT True SAT@k True 0.4 SAT@k-1 False 0.4 OK
+seed 12 l 1 T 1 nodes 43 k 17 HCT True SAT@k True 0.5 SAT@k-1 False 0.4 OK
+seed 13 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.4 SAT@k-1 False 0.4 SAT@k+1 True OK
+seed 14 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.4 SAT@k-1 False 0.3 SAT@k+1 True OK
+seed 15 l 1 T 1 nodes 47 k 17 HCT False SAT@k False 0.5 SAT@k-1 False 0.4 SAT@k+1 False OK
+seed 16 l 1 T 1 nodes 43 k 17 HCT True SAT@k True 0.5 SAT@k-1 False 0.4 OK
+seed 17 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.5 SAT@k-1 False 0.5 SAT@k+1 True OK
+seed 18 l 1 T 1 nodes 43 k 17 HCT True SAT@k True 0.5 SAT@k-1 False 0.5 OK
+seed 19 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.5 SAT@k-1 False 0.4 SAT@k+1 False OK
+seed 20 l 1 T 1 nodes 43 k 17 HCT True SAT@k True 0.5 SAT@k-1 False 0.4 OK
+seed 21 l 1 T 1 nodes 43 k 17 HCT True SAT@k True 0.5 SAT@k-1 False 0.4 OK
+seed 22 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.5 SAT@k-1 False 0.5 SAT@k+1 True OK
+seed 23 l 1 T 1 nodes 46 k 17 HCT False SAT@k False 0.6 SAT@k-1 False 0.5 SAT@k+1 True OK
+seed 24 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.6 SAT@k-1 False 0.5 SAT@k+1 False OK
+seed 25 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.6 SAT@k-1 False 0.5 SAT@k+1 True OK
+seed 26 l 1 T 1 nodes 45 k 17 HCT False SAT@k False 0.6 SAT@k-1 False 0.4 SAT@k+1 True OK
+seed 27 l 1 T 1 nodes 43 k 17 HCT True SAT@k True 0.5 SAT@k-1 False 0.5 OK
+seed 28 l 1 T 1 nodes 43 k 17 HCT True SAT@k True 0.5 SAT@k-1 False 0.5 OK
+seed 29 l 1 T 1 nodes 46 k 17 HCT False SAT@k False 0.7 SAT@k-1 False 0.5 SAT@k+1 True OK
+counts {(False, True): 20, (True, True): 10}

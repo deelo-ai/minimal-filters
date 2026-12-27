@@ -1,0 +1,2 @@
+{"kind":"ring","nseg":8,"pseed":1,"closed":false,"sensing":"directional","task":"room"}
+{"kind":"ring","nseg":8,"pseed":1,"closed":true,"sensing":"directional","task":"room"}

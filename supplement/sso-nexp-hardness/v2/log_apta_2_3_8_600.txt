@@ -1,0 +1,2 @@
+seed 600 l 2 T 3 nodes 283 k 47 HCT True SAT@k True 65.4 SAT@k-1 False 131.0 OK
+seed 601 l 2 T 3 nodes 303 k 47 HCT True SAT@k True 298.7 SAT@k-1 False 144.7 OK

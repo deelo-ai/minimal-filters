@@ -1,0 +1,74 @@
+== Theorem B*: letters = all rank-(n-1) partial injections (no permutation)
+I_n minus S_n id 2 (2, 3, 5) 0.0s
+I_n minus S_n 2c 2 (2, 3, 5) 0.0s
+I_n minus S_n id 3 (6, 7, 25) 0.0s
+I_n minus S_n 2c 3 (6, 7, 25) 0.0s
+I_n minus S_n id 4 (15, 15, 149) 0.1s
+I_n minus S_n 2c 4 (15, 15, 149) 0.1s
+I_n minus S_n id 5 (31, 31, 1081) 9.9s
+I_n minus S_n 2c 5 (31, 31, 1081) 9.9s
+== Theorem B*: plus random nondeterministic letters and random colourings, n=4
+n 4 minima [15] expected 15
+== Theorem C: closure of the 2^(n-1) upper-segment cover under every monotone partial function
+n=1: 1 blocks = 2^(n-1), closed under all 2 monotone partial functions: OK
+n=2: 2 blocks = 2^(n-1), closed under all 8 monotone partial functions: OK
+n=3: 4 blocks = 2^(n-1), closed under all 38 monotone partial functions: OK
+n=4: 8 blocks = 2^(n-1), closed under all 192 monotone partial functions: OK
+n=5: 16 blocks = 2^(n-1), closed under all 1002 monotone partial functions: OK
+n=6: 32 blocks = 2^(n-1), closed under all 5336 monotone partial functions: OK
+n=7: 64 blocks = 2^(n-1), closed under all 28814 monotone partial functions: OK
+== Theorem C: explicit estimator, product-BFS check on random corridor filters
+trials 3000 product states checked 27291 violations 0
+== Tightness: POI_n and PId_n (identity colours), n<=5
+poi id 2 (2, 3, 5) 0.0s
+poi id 3 (4, 7, 25) 0.0s
+poi id 4 (8, 15, 149) 0.0s
+poi id 5 (16, 31, 1081) 2.7s
+pid id 2 (2, 3, 5) 0.0s
+pid id 3 (4, 7, 25) 0.0s
+pid id 4 (8, 15, 149) 0.1s
+pid id 5 (16, 31, 1081) 125.5s
+== PId with two colours collapses
+pid 2c 2 (2, 3, 5) 0.0s
+pid 2c 3 (2, 7, 33) 0.0s
+pid 2c 4 (2, 15, 581) 0.1s
+== Corridor with L/R moves only
+line_LR id 2 (2, 3, 5) 0.0s
+line_LR id 3 (3, 6, 23) 0.0s
+line_LR id 4 (4, 10, 127) 0.0s
+line_LR id 5 (5, 15, 927) 0.2s
+== Ring G_n (two letters): k=2^n-2 UNSAT
+G 4 2c k=14 UNSAT 0.0s
+G 4 id k=14 UNSAT 0.0s
+G 5 2c k=30 UNSAT 0.0s
+G 5 id k=30 UNSAT 0.0s
+G 6 2c k=62 UNSAT 0.4s
+G 6 id k=62 UNSAT 0.4s
+G 7 2c k=126 UNSAT 21.5s
+G 7 id k=126 UNSAT 24.8s
+== G_n plain encoding n<=5
+G 4 (15, 15, 149) 0.011701822280883789
+G 5 (31, 31, 1081) 0.29869675636291504
+== uniqueness of the optimum for G_4, G_5
+covers of size<= 15 : 1
+[((1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 1)]
+covers of size<= 31 : 1
+[((1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 1)]
+== Lemma R data: families forced to contain all {x}<{x,y}
+G 4 forced x<xy, k=2^n-1: UNSAT 0.0s
+min with forcing 16
+G 5 forced x<xy, k=2^n-1: UNSAT 0.3s
+min with forcing 36
+== Ring with rotation + landmark sensing
+rot+notzero id 2 (2, 3, 5) 0.0s
+rot+notzero id 3 (4, 7, 25) 0.0s
+rot+notzero id 4 (9, 15, 149) 0.0s
+rot+notzero id 5 (21, 31, 1081) 2.9s
+rot+notzero 6 id k=41 UNSAT 1.0s
+rot+notzero 6 id k=42 SAT 0.3s
+== cross-validation of the orbit solver
+mismatches 0 hist [(1, 15), (3, 1), (6, 5), (10, 1), (11, 1), (13, 4), (15, 5), (16, 1)]
+mismatches 0 hist [(1, 18), (4, 2), (5, 1), (6, 2), (9, 1), (13, 1), (15, 5)]
+== chainorb vs known values
+G 6 2c k=62 UNSAT 0.2s
+G 6 2c k=63 SAT 0.2s

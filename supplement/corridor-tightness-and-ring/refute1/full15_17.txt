@@ -1,0 +1,3 @@
+n=15 mode=0 nodes=61020494 leaves=35357669 bad=0 min_over_leaves=16384 target=16384
+n=16 mode=0 nodes=223931909 leaves=129644789 bad=0 min_over_leaves=32768 target=32768
+n=17 mode=0 nodes=825632609 leaves=477638699 bad=0 min_over_leaves=65536 target=65536

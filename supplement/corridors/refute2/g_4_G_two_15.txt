@@ -1,0 +1,1 @@
+G 4 two k= 15 cands= 149 SAT 0.1s

@@ -1,0 +1,16 @@
+<id>https://arxiv.org/api/wqqYU+Z2XHOi57vTPzvuV9E2NFo</id>
+<title>arXiv Query: search_query=all:"positive linear" AND all:"exponentially many" AND all:space&amp;id_list=&amp;start=0&amp;max_results=12</title>
+===
+<id>https://arxiv.org/api/5pq/J8ZPDrnW5h1PjDzfUqujd/U</id>
+<title>arXiv Query: search_query=all:Luby AND all:Nisan AND all:PSPACE&amp;id_list=&amp;start=0&amp;max_results=12</title>
+===
+<id>https://arxiv.org/api/qVU3k6MY4cIu7ClMTvtGya/aMS0</id>
+<title>arXiv Query: search_query=abs:"NC" AND abs:"PSPACE" AND abs:"covering"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+<id>http://arxiv.org/abs/1101.5355v1</id>
+<title>Advice Coins for Classical and Quantum Computation</title>
+===
+<id>https://arxiv.org/api/RopUtaqiccLv5kDyZtgQRLx+8zY</id>
+<title>arXiv Query: search_query=abs:"multiplicative weights" AND abs:"polynomial space"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+<id>http://arxiv.org/abs/1011.2787v3</id>
+<title>Parallel approximation of min-max problems</title>
+===

@@ -1,0 +1,16 @@
+{"src": "ipa", "map": "NLB", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "NLB", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "lab_b_scan", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "lab_d_scan", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_a", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_b", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_c", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_e", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_e", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_e", "sens": "pcompass", "task": "room"}

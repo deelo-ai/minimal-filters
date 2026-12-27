@@ -1,0 +1,13 @@
+n=2 T=2 |R|=31 |V|=657 k=107 tiling=True Kclique=True sso=True amb(P)=False cover@k=True (0.66s) OK
+n=2 T=1 |R|=31 |V|=371 k=59 tiling=False Kclique=True sso=True amb(P)=False cover@k=False (0.24s) OK
+n=2 T=1 |R|=31 |V|=371 k=59 tiling=False Kclique=True sso=True amb(P)=False cover@k=False (0.21s) OK
+n=2 T=1 |R|=31 |V|=371 k=59 tiling=True Kclique=True sso=True amb(P)=False cover@k=True (0.12s) OK
+n=2 T=1 |R|=31 |V|=371 k=59 tiling=False Kclique=True sso=True amb(P)=False cover@k=False (0.24s) OK
+n=2 T=1 |R|=31 |V|=371 k=59 tiling=False Kclique=True sso=True amb(P)=False cover@k=False (0.19s) OK
+n=2 T=1 |R|=31 |V|=371 k=59 tiling=True Kclique=True sso=True amb(P)=False cover@k=True (0.28s) OK
+n=2 T=1 |R|=31 |V|=371 k=59 tiling=True Kclique=True sso=True amb(P)=False cover@k=True (0.22s) OK
+n=2 T=2 |R|=31 |V|=657 k=107 tiling=True Kclique=True sso=True amb(P)=False cover@k=True (1.26s) OK
+n=2 T=2 |R|=31 |V|=657 k=107 tiling=True Kclique=True sso=True amb(P)=False cover@k=True (0.7s) OK
+n=2 T=2 |R|=31 |V|=657 k=107 tiling=True Kclique=True sso=True amb(P)=False cover@k=True (3.56s) OK
+n=2 T=1 |R|=31 |V|=371 k=59 tiling=True Kclique=True sso=True amb(P)=False cover@k=True (0.37s) OK
+summary {True: 12}

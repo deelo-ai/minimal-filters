@@ -1,0 +1,1 @@
+mode=perm seed=7 pairs=9000 simulators=3224 mismatches=0

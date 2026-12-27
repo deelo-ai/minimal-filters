@@ -1,0 +1,43 @@
+n=2 d=1 b=1 K=32 h=32 tau*=32.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=1 b=1 K=32 h=32 tau*=32.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=2 b=1 K=32 h=40 tau*=32.2500 tau*/K=1.0078 h/K=1.2500 tiling=False
+n=2 d=3 b=2 K=64 h=65 tau*=64.0000 tau*/K=1.0000 h/K=1.0156 tiling=False
+n=2 d=2 b=1 K=32 h=32 tau*=32.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=2 b=1 K=32 h=36 tau*=32.2500 tau*/K=1.0078 h/K=1.1250 tiling=False
+n=2 d=1 b=1 K=32 h=40 tau*=36.0000 tau*/K=1.1250 h/K=1.2500 tiling=False
+n=2 d=1 b=1 K=32 h=40 tau*=36.0000 tau*/K=1.1250 h/K=1.2500 tiling=False
+n=2 d=1 b=1 K=32 h=40 tau*=36.0000 tau*/K=1.1250 h/K=1.2500 tiling=False
+n=2 d=2 b=1 K=32 h=32 tau*=32.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=3 b=2 K=64 h=68 tau*=64.0000 tau*/K=1.0000 h/K=1.0625 tiling=False
+n=2 d=1 b=1 K=32 h=40 tau*=36.0000 tau*/K=1.1250 h/K=1.2500 tiling=False
+n=2 d=2 b=1 K=32 h=32 tau*=32.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=2 b=1 K=32 h=40 tau*=32.2500 tau*/K=1.0078 h/K=1.2500 tiling=False
+n=2 d=3 b=2 K=64 h=64 tau*=64.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=3 b=2 K=64 h=65 tau*=64.0000 tau*/K=1.0000 h/K=1.0156 tiling=False
+n=2 d=2 b=1 K=32 h=40 tau*=32.2500 tau*/K=1.0078 h/K=1.2500 tiling=False
+n=2 d=2 b=1 K=32 h=33 tau*=32.2500 tau*/K=1.0078 h/K=1.0312 tiling=False
+n=2 d=2 b=1 K=32 h=36 tau*=32.2500 tau*/K=1.0078 h/K=1.1250 tiling=False
+n=2 d=3 b=2 K=64 h=68 tau*=64.0000 tau*/K=1.0000 h/K=1.0625 tiling=False
+n=2 d=2 b=1 K=32 h=32 tau*=32.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=1 b=1 K=32 h=40 tau*=36.0000 tau*/K=1.1250 h/K=1.2500 tiling=False
+n=2 d=1 b=1 K=32 h=40 tau*=36.0000 tau*/K=1.1250 h/K=1.2500 tiling=False
+n=2 d=3 b=2 K=64 h=64 tau*=64.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=3 b=2 K=64 h=64 tau*=64.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=3 b=2 K=64 h=72 tau*=64.0000 tau*/K=1.0000 h/K=1.1250 tiling=False
+n=2 d=1 b=1 K=32 h=40 tau*=36.0000 tau*/K=1.1250 h/K=1.2500 tiling=False
+n=2 d=2 b=1 K=32 h=32 tau*=32.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=3 b=2 K=64 h=69 tau*=64.0000 tau*/K=1.0000 h/K=1.0781 tiling=False
+n=2 d=1 b=1 K=32 h=32 tau*=32.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=2 b=1 K=32 h=32 tau*=32.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=1 b=1 K=32 h=40 tau*=36.0000 tau*/K=1.1250 h/K=1.2500 tiling=False
+n=2 d=1 b=1 K=32 h=40 tau*=36.0000 tau*/K=1.1250 h/K=1.2500 tiling=False
+n=2 d=3 b=2 K=64 h=72 tau*=64.0000 tau*/K=1.0000 h/K=1.1250 tiling=False
+n=2 d=1 b=1 K=32 h=40 tau*=36.0000 tau*/K=1.1250 h/K=1.2500 tiling=False
+n=2 d=3 b=2 K=64 h=72 tau*=64.0000 tau*/K=1.0000 h/K=1.1250 tiling=False
+n=2 d=1 b=1 K=32 h=32 tau*=32.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=3 b=2 K=64 h=68 tau*=64.0000 tau*/K=1.0000 h/K=1.0625 tiling=False
+n=2 d=2 b=1 K=32 h=32 tau*=32.0000 tau*/K=1.0000 h/K=1.0000 tiling=True
+n=2 d=2 b=1 K=32 h=40 tau*=32.2500 tau*/K=1.0078 h/K=1.2500 tiling=False
+SUMMARY YES 14 h/K range (1.0, 1.0) tau*/K range (1.0, 1.0)
+SUMMARY NO  26 h/K range (1.015625, 1.25) tau*/K range (1.0, 1.125)
+3K/2-point cheat cover valid on all 40

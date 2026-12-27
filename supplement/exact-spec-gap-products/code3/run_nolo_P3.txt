@@ -1,0 +1,3 @@
+  k 3 False
+  k 4 True
+P3 free(lo=1) chi_f=2.00 sep(A)=2 chi(G*G)=4 sep(D2)=4 P(c)ok=True P(b)ok=True 11.2s

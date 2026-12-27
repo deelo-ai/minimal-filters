@@ -1,0 +1,3 @@
+n 7 cands 94585 orbits 13513 built 2.2s
+rot+notzero 7 id k=80 UNSAT 2797.3s
+n 7 cands 94585 orbits 13513 built 2.8s

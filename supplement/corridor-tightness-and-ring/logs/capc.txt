@@ -1,0 +1,2 @@
+4 capacity 2 worst deficiency 1 over 1498
+4 capacity 3 worst deficiency 0 over 1498

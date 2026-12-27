@@ -1,0 +1,5 @@
+trial 0: r=3 L=23 |positions tested|=5048 |E(H)|=10 (ordered tuples needing w!=0: 6) answer sets OK, carried edges = E(H)
+trial 1: r=3 L=23 |positions tested|=5079 |E(H)|=10 (ordered tuples needing w!=0: 6) answer sets OK, carried edges = E(H)
+trial 2: r=3 L=23 |positions tested|=5035 |E(H)|=10 (ordered tuples needing w!=0: 0) answer sets OK, carried edges = E(H)
+trial 3: r=3 L=24 |positions tested|=5130 |E(H)|=8 (ordered tuples needing w!=0: 0) answer sets OK, carried edges = E(H)
+ALL OK

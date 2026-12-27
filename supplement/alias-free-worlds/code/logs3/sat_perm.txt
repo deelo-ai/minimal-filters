@@ -1,0 +1,1 @@
+perm 7 300 {'pairs': 80, 'nonsim': 8, 'comp_certs': 9, 'comp_fail': 0, 'rand_certs': 480, 'rand_acc': 11, 'sound_fail': 0, 'word_fail': 0, 'word_checked': 11, 'nonmember_tried': 34, 'maxorder': 40320}

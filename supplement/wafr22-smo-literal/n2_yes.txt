@@ -1,0 +1,7 @@
+|V|=1464 |V0|=5 |Y|=30 nondet-pairs=0
+|Det|=731  SSO=True
+k=275 |K|=275
+fooling set pairwise incompatible: True
+number of valid tilings: 1
+  D_tau simulates F (product test): (True, 3575)  states: 275
+SAT(min<=k=275): True  (vars,clauses)=(4538914, 10706448)  55.3s

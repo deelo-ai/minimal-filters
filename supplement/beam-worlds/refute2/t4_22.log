@@ -1,0 +1,16 @@
+1 minF 1 regions 11 infostates 25 res [True] OK
+2 minF 1 regions 49 infostates 16157 res [True] OK
+3 minF 1 regions 38 infostates 6461 res [True] OK
+4 minF 1 regions 17 infostates 84 res [True] OK
+5 minF 1 regions 44 infostates 6035 res [True] OK
+6 minF 1 regions 32 infostates 5241 res [True] OK
+7 minF 1 regions 55 infostates 7590 res [True] OK
+8 minF 1 regions 54 infostates 34270 res [True] OK
+9 minF 1 regions 11 infostates 25 res [True] OK
+10 minF 2 regions 13 infostates 232 res [False, True] OK
+11 minF 1 regions 19 infostates 91 res [True] OK
+12 minF 1 regions 21 infostates 127 res [True] OK
+13 minF 1 regions 32 infostates 6215 res [True] OK
+14 minF 1 regions 15 infostates 124 res [True] OK
+15 minF 1 regions 36 infostates 4193 res [True] OK
+bad 0

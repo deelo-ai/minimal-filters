@@ -1,0 +1,10 @@
+0 [2, 3] univ True w None k 36 n 47 [('ssoL', True)] 103.8s
+1 [2, 2] univ True w None k 32 n 43 [('ssoL', True)] 70.4s
+2 [2, 3] univ True w None k 36 n 47 [('ssoL', True)] 86.5s
+3 [3, 2] univ True w None k 36 n 47 [('ssoL', True)] 77.3s
+4 [2, 2, 1] univ True w None k 42 n 57 [('ssoL', True)] 112.2s
+5 [1, 2, 2] univ True w None k 42 n 57 [('ssoL', True)] 151.5s
+6 [2, 3] univ True w None k 36 n 47 [('ssoL', True)] 65.5s
+7 [2, 2] univ True w None k 32 n 43 [('ssoL', True)] 52.1s
+8 [3, 2] univ True w None k 36 n 47 [('ssoL', True)] 66.3s
+9 [3, 2] univ True w None k 36 n 49 [('ssoL', True)] 84.3s

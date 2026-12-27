@@ -1,0 +1,6 @@
+n=2: |<a,b>|=7  #OP partial injections=7  OP not generated=0
+n=3: |<a,b>|=31  #OP partial injections=31  OP not generated=0
+n=4: |<a,b>|=141  #OP partial injections=141  OP not generated=0
+n=5: |<a,b>|=631  #OP partial injections=631  OP not generated=0
+n=6: |<a,b>|=2773  #OP partial injections=2773  OP not generated=0
+n=7: |<a,b>|=12013  #OP partial injections=12013  OP not generated=0

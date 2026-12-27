@@ -1,0 +1,9 @@
+trial 0: |T|=2 |Rh|=2 |Rv|=3 D=657 k0=78 tiling=True SAT(k0)=True time=57.2s
+trial 1: |T|=1 |Rh|=0 |Rv|=1 D=384 k0=77 tiling=False SAT(k0)=False time=29.8s
+trial 2: |T|=2 |Rh|=4 |Rv|=3 D=614 k0=78 tiling=True SAT(k0)=True time=71.3s
+trial 3: |T|=1 |Rh|=1 |Rv|=0 D=384 k0=77 tiling=False SAT(k0)=False time=27.8s
+trial 4: |T|=2 |Rh|=2 |Rv|=4 D=614 k0=78 tiling=True SAT(k0)=True time=48.6s
+trial 5: |T|=2 |Rh|=3 |Rv|=3 D=657 k0=78 tiling=True SAT(k0)=True time=46.3s
+trial 6: |T|=2 |Rh|=1 |Rv|=2 D=657 k0=78 tiling=False SAT(k0)=False time=49.6s
+trial 7: |T|=2 |Rh|=2 |Rv|=3 D=657 k0=78 tiling=True SAT(k0)=True time=44.0s
+b=3 beta=1 mode=fixed: {'yes': 5, 'no': 3}; fooling set of size k0 verified each time; min<=k0 iff tiling in all trials

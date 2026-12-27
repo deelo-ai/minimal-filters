@@ -1,0 +1,6 @@
+NO instance (LC value 3/4): genuine LY set cover = 5, subcube h = 4, |U|+|W| = 4
+NO instance (LC value 3/4): genuine LY set cover = 5, subcube h = 4, |U|+|W| = 4
+NO instance (LC value 3/4): genuine LY set cover = 5, subcube h = 4, |U|+|W| = 4
+NO instance (LC value 3/4): genuine LY set cover = 5, subcube h = 4, |U|+|W| = 4
+NO instance (LC value 3/4): genuine LY set cover = 5, subcube h = 4, |U|+|W| = 4
+NO instance (LC value 3/4): genuine LY set cover = 5, subcube h = 4, |U|+|W| = 4

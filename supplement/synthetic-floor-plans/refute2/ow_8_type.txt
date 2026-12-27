@@ -1,0 +1,15 @@
+{"seed": 0, "done": true, "base": 6, "reach": 15}
+{"seed": 1, "done": true, "base": 5, "reach": 11}
+{"seed": 2, "done": true, "base": 7, "reach": 21}
+{"rooms": 8, "seed": 3, "types": "3", "sensing": "type", "door": 0, "fwd": true, "base": 6, "base_reach": 21, "new": 7, "new_reach": 20}
+{"rooms": 8, "seed": 3, "types": "3", "sensing": "type", "door": 4, "fwd": true, "base": 6, "base_reach": 21, "new": 7, "new_reach": 22}
+{"rooms": 8, "seed": 3, "types": "3", "sensing": "type", "door": 5, "fwd": true, "base": 6, "base_reach": 21, "new": 7, "new_reach": 16}
+{"rooms": 8, "seed": 3, "types": "3", "sensing": "type", "door": 5, "fwd": false, "base": 6, "base_reach": 21, "new": 7, "new_reach": 16}
+{"seed": 3, "done": true, "base": 6, "reach": 21}
+{"rooms": 8, "seed": 4, "types": "3", "sensing": "type", "door": 2, "fwd": true, "base": 4, "base_reach": 12, "new": 5, "new_reach": 17}
+{"rooms": 8, "seed": 4, "types": "3", "sensing": "type", "door": 3, "fwd": true, "base": 4, "base_reach": 12, "new": 5, "new_reach": 12}
+{"rooms": 8, "seed": 4, "types": "3", "sensing": "type", "door": 4, "fwd": true, "base": 4, "base_reach": 12, "new": 6, "new_reach": 14}
+{"rooms": 8, "seed": 4, "types": "3", "sensing": "type", "door": 4, "fwd": false, "base": 4, "base_reach": 12, "new": 6, "new_reach": 13}
+{"rooms": 8, "seed": 4, "types": "3", "sensing": "type", "door": 5, "fwd": false, "base": 4, "base_reach": 12, "new": 5, "new_reach": 13}
+{"seed": 4, "done": true, "base": 4, "reach": 12}
+{"seed": 5, "base": ["?", 8], "reach": 20}

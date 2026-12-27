@@ -1,0 +1,3 @@
+n 8 chains 1091669 orbits 136479 2.4s
+encoded 33.6s
+G 8 2c k=254 UNSAT 141.2s

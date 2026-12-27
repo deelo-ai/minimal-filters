@@ -1,0 +1,32 @@
+n=2 d=2 b=1 m=16 |F|=185 NFA states=810: Lean family == L(NFA) == paper family
+n=2 d=4 b=2 m=29 |F|=334 NFA states=2568: Lean family == L(NFA) == paper family
+n=2 d=2 b=1 m=16 |F|=173 NFA states=749: Lean family == L(NFA) == paper family
+n=2 d=2 b=1 m=16 |F|=125 NFA states=505: Lean family == L(NFA) == paper family
+n=2 d=3 b=2 m=29 |F|=350 NFA states=2681: Lean family == L(NFA) == paper family
+n=2 d=3 b=2 m=29 |F|=446 NFA states=3585: Lean family == L(NFA) == paper family
+n=2 d=3 b=2 m=29 |F|=374 NFA states=2907: Lean family == L(NFA) == paper family
+n=2 d=3 b=2 m=29 |F|=362 NFA states=2794: Lean family == L(NFA) == paper family
+n=2 d=2 b=1 m=16 |F|=137 NFA states=566: Lean family == L(NFA) == paper family
+n=2 d=3 b=2 m=29 |F|=362 NFA states=2794: Lean family == L(NFA) == paper family
+n=2 d=3 b=2 m=29 |F|=290 NFA states=2116: Lean family == L(NFA) == paper family
+n=2 d=1 b=1 m=16 |F|=152 NFA states=627: Lean family == L(NFA) == paper family
+n=2 d=3 b=2 m=29 |F|=422 NFA states=3359: Lean family == L(NFA) == paper family
+n=2 d=1 b=1 m=16 |F|=152 NFA states=627: Lean family == L(NFA) == paper family
+n=2 d=4 b=2 m=29 |F|=538 NFA states=4489: Lean family == L(NFA) == paper family
+n=2 d=3 b=2 m=29 |F|=278 NFA states=2003: Lean family == L(NFA) == paper family
+n=2 d=4 b=2 m=29 |F|=562 NFA states=4715: Lean family == L(NFA) == paper family
+n=2 d=2 b=1 m=16 |F|=161 NFA states=688: Lean family == L(NFA) == paper family
+n=2 d=4 b=2 m=29 |F|=370 NFA states=2907: Lean family == L(NFA) == paper family
+n=2 d=1 b=1 m=16 |F|=140 NFA states=566: Lean family == L(NFA) == paper family
+n=2 d=2 b=1 m=16 |F|=161 NFA states=688: Lean family == L(NFA) == paper family
+n=2 d=2 b=1 m=16 |F|=125 NFA states=505: Lean family == L(NFA) == paper family
+n=2 d=3 b=2 m=29 |F|=362 NFA states=2794: Lean family == L(NFA) == paper family
+n=2 d=3 b=2 m=29 |F|=338 NFA states=2568: Lean family == L(NFA) == paper family
+n=2 d=4 b=2 m=29 |F|=334 NFA states=2568: Lean family == L(NFA) == paper family
+n=2 d=2 b=1 m=16 |F|=149 NFA states=627: Lean family == L(NFA) == paper family
+n=2 d=4 b=2 m=29 |F|=346 NFA states=2681: Lean family == L(NFA) == paper family
+n=2 d=3 b=2 m=29 |F|=350 NFA states=2681: Lean family == L(NFA) == paper family
+n=2 d=4 b=2 m=29 |F|=322 NFA states=2455: Lean family == L(NFA) == paper family
+n=2 d=1 b=1 m=16 |F|=140 NFA states=566: Lean family == L(NFA) == paper family
+OK: 30 instances
+exit 0

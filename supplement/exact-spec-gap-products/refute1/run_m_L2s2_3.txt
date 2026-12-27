@@ -1,0 +1,25 @@
+forced 3 3.0
+forced 3 3.0
+INFO sep 3 chif 2.000 |P| 284 sat(s^2-1)= False 65.7s {(0,): True, (1, 0): True, (1, 1): True, (0, 0): False}
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0
+INFO sep 3 chif 2.000 |P| 346 sat(s^2-1)= False 68.0s {(0, 1): True, (1, 0): False, (1,): False, (0, 0): False, (): False}
+forced 4 4.0
+forced 3 3.0
+forced 3 3.0
+INFO sep 3 chif 2.000 |P| 408 sat(s^2-1)= False 34.0s {(0, 1): True, (0, 0): False, (): False, (1, 0): False, (1, 1): False, (1,): False}
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0
+forced 3 3.0

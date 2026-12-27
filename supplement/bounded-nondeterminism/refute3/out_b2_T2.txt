@@ -1,0 +1,9 @@
+0 tileable True min<=k0 True |L| 4388 k0 26
+1 tileable False min<=k0 False |L| 4388 k0 26
+2 tileable False min<=k0 False |L| 4388 k0 26
+3 tileable False min<=k0 False |L| 4388 k0 26
+4 tileable True min<=k0 True |L| 4388 k0 26
+5 tileable True min<=k0 True |L| 4388 k0 26
+6 tileable True min<=k0 True |L| 4388 k0 26
+7 tileable True min<=k0 True |L| 4388 k0 26
+summary (tileable, min<=k0): {(True, True): 5, (False, False): 3}

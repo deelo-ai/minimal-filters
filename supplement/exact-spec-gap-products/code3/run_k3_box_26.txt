@@ -1,0 +1,11 @@
+sep(A) 3
+|P| 11634 nodes 16882 clique 7
+MemoryError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<workdir>/deep3/gap-closure/code3/k3_box.py", line 24, in <module>
+    ok, _ = sat_sep(P, n, alphabet=list(range(2 * k)), clique=cl)
+            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+MemoryError

@@ -1,0 +1,2 @@
+sep(A) 3
+perfect sep(D2 A) 6 words 39

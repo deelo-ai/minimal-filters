@@ -1,0 +1,24 @@
+<workdir>/deep3/synth3/gap-lc_lean_CellCover.lean:241:65: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<workdir>/deep3/synth3/gap-lc_lean_CellCover.lean:339:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Sep.compatible_of_separates' does not depend on any axioms
+'Sep.cellCover_of_separator' does not depend on any axioms
+'Subcube.helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subcube.two_points_of_bipartite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subcube.indep_mem_pat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subcube.union_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Swap.four_mul_le_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Index.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subcube.points_of_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m9.949s
+user	0m5.525s
+sys	0m1.503s

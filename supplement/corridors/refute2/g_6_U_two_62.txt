@@ -1,0 +1,1 @@
+U 6 two k= 62 cands= 9365 UNSAT 44.3s

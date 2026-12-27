@@ -1,0 +1,92 @@
+{"kind": "bsp", "rooms": 8, "seed": 0, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 0, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 0, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 0, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 1, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 1, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 1, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 1, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 2, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 2, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 2, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 2, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 3, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 3, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 3, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 3, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 4, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 4, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 4, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 8, "seed": 4, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 0, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 0, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 0, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 0, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 1, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 1, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 1, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 1, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 2, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 2, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 2, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 2, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 3, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 3, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 3, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 3, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 4, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 4, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 4, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 12, "seed": 4, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 0, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 0, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 0, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 0, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 1, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 1, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 1, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 1, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 2, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 2, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 2, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 2, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 3, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 3, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 3, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 3, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 4, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 4, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 4, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 16, "seed": 4, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 0, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 0, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 0, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 0, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 1, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 1, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 1, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 1, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 2, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 2, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 2, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 2, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 3, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 3, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 3, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 3, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 4, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 4, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 4, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}
+{"kind": "bsp", "rooms": 20, "seed": 4, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}
+{"kind": "map", "name": "office", "sensing": "id", "task": "restricted"}
+{"kind": "map", "name": "office", "sensing": "compass", "task": "restricted"}
+{"kind": "map", "name": "office", "sensing": "directional", "task": "restricted"}
+{"kind": "map", "name": "office", "sensing": "type", "task": "restricted"}
+{"kind": "map", "name": "office_loop", "sensing": "id", "task": "restricted"}
+{"kind": "map", "name": "office_loop", "sensing": "compass", "task": "restricted"}
+{"kind": "map", "name": "office_loop", "sensing": "directional", "task": "restricted"}
+{"kind": "map", "name": "office_loop", "sensing": "type", "task": "restricted"}
+{"kind": "map", "name": "hospital", "sensing": "id", "task": "restricted"}
+{"kind": "map", "name": "hospital", "sensing": "compass", "task": "restricted"}
+{"kind": "map", "name": "hospital", "sensing": "directional", "task": "restricted"}
+{"kind": "map", "name": "hospital", "sensing": "type", "task": "restricted"}

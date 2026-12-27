@@ -1,0 +1,13 @@
+'Wildcard.robust_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.robust_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.gap_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.yes_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.half_cover_gadget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.half_cover_test' depends on axioms: [propext]
+'Wildcard.two_points_classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m15.551s
+user	0m7.878s
+sys	0m1.745s

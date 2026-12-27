@@ -1,0 +1,34 @@
+0 dir False skip (no-collapse info graph > 30000)
+0 und False skip (no-collapse info graph > 30000)
+1 dir False minF 1 regions 35 cross 1 infostates(no collapse) 5928 lift simulates W (no collapse): True
+1 und False minF 1 regions 82 cross 3 infostates(no collapse) 27068 lift simulates W (no collapse): True
+2 dir False skip (no-collapse info graph > 30000)
+2 und False skip (no-collapse info graph > 30000)
+3 dir False skip (no-collapse info graph > 30000)
+3 und False skip (no-collapse info graph > 30000)
+4 dir False minF 1 regions 12 cross 0 infostates(no collapse) 33 lift simulates W (no collapse): True
+4 dir True minF 1 regions 28 cross 0 infostates(no collapse) 33 lift simulates W (no collapse): True
+4 und False minF 1 regions 12 cross 0 infostates(no collapse) 40 lift simulates W (no collapse): True
+4 und True minF 1 regions 28 cross 0 infostates(no collapse) 40 lift simulates W (no collapse): True
+5 dir False skip (no-collapse info graph > 30000)
+5 und False minF 1 regions 99 cross 3 infostates(no collapse) 24959 lift simulates W (no collapse): True
+6 dir False skip (no-collapse info graph > 30000)
+6 und False skip (no-collapse info graph > 30000)
+7 dir False skip (no-collapse info graph > 30000)
+7 dir True skip (no-collapse info graph > 30000)
+7 und False skip (no-collapse info graph > 30000)
+7 und True skip (no-collapse info graph > 30000)
+8 dir False minF 1 regions 57 cross 3 infostates(no collapse) 17616 lift simulates W (no collapse): True
+8 dir True skip (no-collapse info graph > 30000)
+8 und False minF 1 regions 96 cross 4 infostates(no collapse) 28185 lift simulates W (no collapse): True
+8 und True minF 1 regions 126 cross 2 infostates(no collapse) 14800 lift simulates W (no collapse): True
+9 dir False minF 1 regions 12 cross 0 infostates(no collapse) 33 lift simulates W (no collapse): True
+9 und False minF 1 regions 12 cross 0 infostates(no collapse) 40 lift simulates W (no collapse): True
+10 dir False skip (no-collapse info graph > 30000)
+10 und False skip (no-collapse info graph > 30000)
+11 dir False minF 1 regions 17 cross 0 infostates(no collapse) 20 lift simulates W (no collapse): True
+11 und False minF 1 regions 17 cross 0 infostates(no collapse) 20 lift simulates W (no collapse): True
+12 dir False minF 1 regions 16 cross 0 infostates(no collapse) 79 lift simulates W (no collapse): True
+12 und False minF 1 regions 16 cross 0 infostates(no collapse) 84 lift simulates W (no collapse): True
+13 dir False minF 1 regions 10 cross 0 infostates(no collapse) 20 lift simulates W (no collapse): True
+13 und False minF 1 regions 10 cross 0 infostates(no collapse) 20 lift simulates W (no collapse): True

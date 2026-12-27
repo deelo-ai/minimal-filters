@@ -1,0 +1,13 @@
+trial 0: ell=2 L=3 r=2 tau=1 predicted m=18 SAT@m=True UNSAT@m-1=True |Det|=19 clique=18 (0.1s)
+trial 1: ell=2 L=3 r=2 tau=4 predicted m=39 SAT@m=True UNSAT@m-1=True |Det|=40 clique=39 (0.9s)
+trial 2: ell=2 L=3 r=2 tau=1 predicted m=18 SAT@m=True UNSAT@m-1=True |Det|=39 clique=18 (0.2s)
+trial 3: ell=2 L=2 r=2 tau=1 predicted m=14 SAT@m=True UNSAT@m-1=True |Det|=24 clique=14 (0.1s)
+trial 4: ell=2 L=3 r=2 tau=1 predicted m=18 SAT@m=True UNSAT@m-1=True |Det|=39 clique=18 (0.2s)
+trial 5: ell=2 L=3 r=2 tau=4 predicted m=39 SAT@m=True UNSAT@m-1=True |Det|=39 clique=39 (0.8s)
+trial 6: ell=2 L=2 r=3 tau=4 predicted m=24 SAT@m=True UNSAT@m-1=True |Det|=25 clique=24 (0.2s)
+trial 7: ell=2 L=2 r=2 tau=1 predicted m=14 SAT@m=True UNSAT@m-1=True |Det|=23 clique=14 (0.1s)
+trial 8: ell=2 L=3 r=3 tau=1 predicted m=19 SAT@m=True UNSAT@m-1=True |Det|=42 clique=19 (0.2s)
+trial 9: ell=2 L=3 r=2 tau=1 predicted m=18 SAT@m=True UNSAT@m-1=True |Det|=39 clique=18 (0.2s)
+trial 10: ell=2 L=3 r=2 tau=1 predicted m=18 SAT@m=True UNSAT@m-1=True |Det|=40 clique=18 (0.2s)
+trial 11: ell=2 L=2 r=3 tau=1 predicted m=15 SAT@m=True UNSAT@m-1=True |Det|=24 clique=15 (0.1s)
+ALL OK 12 tau histogram {1: 9, 4: 3}

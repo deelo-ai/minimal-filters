@@ -1,0 +1,13 @@
+t=0 m=15 A=8 h=16 2A+tau=16 tau*=16.0000 W2hyp=True mu=0.000
+t=1 m=15 A=8 h=17 2A+tau=17 tau*=17.0000 W2hyp=False mu=0.125
+t=2 m=15 A=8 h=17 2A+tau=17 tau*=16.5000 W2hyp=False mu=0.125
+t=3 m=15 A=8 h=17 2A+tau=17 tau*=17.0000 W2hyp=False mu=0.125
+t=4 m=15 A=8 h=17 2A+tau=17 tau*=17.0000 W2hyp=False mu=0.125
+t=5 m=15 A=8 h=16 2A+tau=16 tau*=16.0000 W2hyp=False mu=0.000
+t=6 m=15 A=8 h=16 2A+tau=16 tau*=16.0000 W2hyp=True mu=0.000
+t=7 m=15 A=8 h=16 2A+tau=16 tau*=16.0000 W2hyp=True mu=0.000
+t=8 m=15 A=8 h=17 2A+tau=17 tau*=16.5000 W2hyp=False mu=0.125
+t=9 m=15 A=8 h=16 2A+tau=16 tau*=16.0000 W2hyp=False mu=0.000
+t=10 m=15 A=8 h=16 2A+tau=16 tau*=16.0000 W2hyp=True mu=0.000
+t=11 m=15 A=8 h=16 2A+tau=16 tau*=16.0000 W2hyp=False mu=0.000
+mismatches 0 h>2A 5

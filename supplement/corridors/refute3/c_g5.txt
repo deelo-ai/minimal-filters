@@ -1,0 +1,1 @@
+G 5 2c k= 30 reach 31 cands 1081 UNSAT  3.0s

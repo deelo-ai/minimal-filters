@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<workdir>/deep2/lean-subcube/n2check/lean_family_vs_nfa.py", line 99, in <module>
+    assert S == sem, ('lean family != paper semantic family', len(S), len(sem))
+           ^^^^^^^^
+AssertionError: ('lean family != paper semantic family', 34, 36)

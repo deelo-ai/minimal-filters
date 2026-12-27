@@ -1,0 +1,81 @@
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}, "n": 6, "reach": 16, "thmc": 10, "pairs": 19, "bound": 32}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}, "n": 6, "reach": 11, "thmc": 10, "pairs": 12, "bound": 32}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}, "n": 6, "reach": 16, "thmc": 12, "pairs": 21, "bound": 32}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}, "n": 6, "reach": 11, "thmc": 10, "pairs": 12, "bound": 32}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}, "n": 7, "reach": 18, "thmc": 16, "pairs": 28, "bound": 64}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}, "n": 7, "reach": 12, "thmc": 11, "pairs": 13, "bound": 64}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}, "n": 10, "reach": 34, "thmc": 37, "pairs": 67, "bound": 512}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}, "n": 10, "reach": 20, "thmc": 21, "pairs": 24, "bound": 512}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}, "n": 9, "reach": 32, "thmc": 26, "pairs": 46, "bound": 256}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}, "n": 9, "reach": 19, "thmc": 20, "pairs": 23, "bound": 256}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}, "n": 9, "reach": 31, "thmc": 24, "pairs": 49, "bound": 256}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}, "n": 9, "reach": 18, "thmc": 20, "pairs": 25, "bound": 256}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 8, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}, "n": 14, "reach": 64, "thmc": 97, "pairs": 207, "bound": 8192}
+{"spec": {"kind": "ring", "nseg": 8, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}, "n": 14, "reach": 29, "thmc": 31, "pairs": 31, "bound": 8192}
+{"spec": {"kind": "ring", "nseg": 8, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 8, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}, "n": 12, "reach": 51, "thmc": 59, "pairs": 113, "bound": 2048}
+{"spec": {"kind": "ring", "nseg": 8, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}, "n": 12, "reach": 23, "thmc": 25, "pairs": 25, "bound": 2048}
+{"spec": {"kind": "ring", "nseg": 8, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 8, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}, "n": 13, "reach": 53, "thmc": 65, "pairs": 122, "bound": 4096}
+{"spec": {"kind": "ring", "nseg": 8, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}, "n": 13, "reach": 25, "thmc": 27, "pairs": 27, "bound": 4096}
+{"spec": {"kind": "ring", "nseg": 8, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 10, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}, "n": 16, "reach": 104, "thmc": 139, "pairs": 311, "bound": 32768}
+{"spec": {"kind": "ring", "nseg": 10, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}, "n": 16, "reach": 37, "thmc": 40, "pairs": 40, "bound": 32768}
+{"spec": {"kind": "ring", "nseg": 10, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 10, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}, "n": 14, "reach": 89, "thmc": 96, "pairs": 213, "bound": 8192}
+{"spec": {"kind": "ring", "nseg": 10, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}, "n": 14, "reach": 29, "thmc": 31, "pairs": 31, "bound": 8192}
+{"spec": {"kind": "ring", "nseg": 10, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 10, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}, "n": 15, "reach": 90, "thmc": 78, "pairs": 168, "bound": 16384}
+{"spec": {"kind": "ring", "nseg": 10, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}, "n": 15, "reach": 33, "thmc": 35, "pairs": 35, "bound": 16384}
+{"spec": {"kind": "ring", "nseg": 10, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 12, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}, "n": 19, "reach": 150, "thmc": 315, "pairs": 737, "bound": 262144}
+{"spec": {"kind": "ring", "nseg": 12, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}, "n": 19, "reach": 47, "thmc": 54, "pairs": 57, "bound": 262144}
+{"spec": {"kind": "ring", "nseg": 12, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 12, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}, "n": 18, "reach": 123, "thmc": 192, "pairs": 396, "bound": 131072}
+{"spec": {"kind": "ring", "nseg": 12, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}, "n": 18, "reach": 41, "thmc": 47, "pairs": 50, "bound": 131072}
+{"spec": {"kind": "ring", "nseg": 12, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 12, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}, "n": 19, "reach": 153, "thmc": 195, "pairs": 440, "bound": 262144}
+{"spec": {"kind": "ring", "nseg": 12, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}, "n": 19, "reach": 46, "thmc": 51, "pairs": 54, "bound": 262144}
+{"spec": {"kind": "ring", "nseg": 12, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 14, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}, "n": 23, "reach": 186, "thmc": 471, "pairs": 1067, "bound": 4194304}
+{"spec": {"kind": "ring", "nseg": 14, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}, "n": 23, "reach": 61, "thmc": 67, "pairs": 70, "bound": 4194304}
+{"spec": {"kind": "ring", "nseg": 14, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 14, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}, "n": 22, "reach": 166, "thmc": 553, "pairs": 1297, "bound": 2097152}
+{"spec": {"kind": "ring", "nseg": 14, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}, "n": 22, "reach": 60, "thmc": 66, "pairs": 66, "bound": 2097152}
+{"spec": {"kind": "ring", "nseg": 14, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 14, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}, "n": 22, "reach": 179, "thmc": 391, "pairs": 814, "bound": 2097152}
+{"spec": {"kind": "ring", "nseg": 14, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}, "n": 22, "reach": 60, "thmc": 66, "pairs": 69, "bound": 2097152}
+{"spec": {"kind": "ring", "nseg": 14, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 16, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}, "n": 26, "reach": 281, "thmc": 763, "pairs": 1807, "bound": 33554432}
+{"spec": {"kind": "ring", "nseg": 16, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}, "n": 26, "reach": 75, "thmc": 88, "pairs": 88, "bound": 33554432}
+{"spec": {"kind": "ring", "nseg": 16, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 16, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}, "n": 25, "reach": 242, "thmc": 806, "pairs": 1908, "bound": 16777216}
+{"spec": {"kind": "ring", "nseg": 16, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}, "n": 25, "reach": 78, "thmc": 90, "pairs": 90, "bound": 16777216}
+{"spec": {"kind": "ring", "nseg": 16, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 16, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}, "n": 24, "reach": 251, "thmc": 404, "pairs": 943, "bound": 8388608}
+{"spec": {"kind": "ring", "nseg": 16, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}, "n": 24, "reach": 63, "thmc": 76, "pairs": 76, "bound": 8388608}
+{"spec": {"kind": "ring", "nseg": 16, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 20, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}, "n": 32, "reach": 611, "thmc": 2224, "pairs": 5569, "bound": 2147483648}
+{"spec": {"kind": "ring", "nseg": 20, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}, "n": 32, "reach": 113, "thmc": 139, "pairs": 144, "bound": 2147483648}
+{"spec": {"kind": "ring", "nseg": 20, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 20, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}, "n": 32, "reach": 523, "thmc": 2797, "pairs": 6493, "bound": 2147483648}
+{"spec": {"kind": "ring", "nseg": 20, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}, "n": 32, "reach": 111, "thmc": 142, "pairs": 147, "bound": 2147483648}
+{"spec": {"kind": "ring", "nseg": 20, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 20, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}, "n": 29, "reach": 405, "thmc": 1147, "pairs": 2707, "bound": 268435456}
+{"spec": {"kind": "ring", "nseg": 20, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}, "n": 29, "reach": 91, "thmc": 118, "pairs": 130, "bound": 268435456}
+{"spec": {"kind": "ring", "nseg": 20, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 24, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}, "n": 36, "reach": 929, "thmc": 5933, "pairs": 14817, "bound": 34359738368}
+{"spec": {"kind": "ring", "nseg": 24, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}, "n": 36, "reach": 153, "thmc": 211, "pairs": 224, "bound": 34359738368}
+{"spec": {"kind": "ring", "nseg": 24, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 24, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}, "n": 38, "reach": 690, "thmc": 7145, "pairs": 15336, "bound": 137438953472}
+{"spec": {"kind": "ring", "nseg": 24, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}, "n": 38, "reach": 153, "thmc": 208, "pairs": 214, "bound": 137438953472}
+{"spec": {"kind": "ring", "nseg": 24, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}
+{"spec": {"kind": "ring", "nseg": 24, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}, "n": 35, "reach": 687, "thmc": 2930, "pairs": 7285, "bound": 17179869184}
+{"spec": {"kind": "ring", "nseg": 24, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}, "n": 35, "reach": 126, "thmc": 166, "pairs": 181, "bound": 17179869184}
+{"spec": {"kind": "ring", "nseg": 24, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}, "thmc": null, "why": "not a partial function"}

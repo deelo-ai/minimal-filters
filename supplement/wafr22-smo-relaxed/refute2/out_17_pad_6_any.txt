@@ -1,0 +1,16 @@
+0 m 3 sizes [2, 2, 1] n 24 k 13 univ False wit  min<=k False min<=k-1 False its 75 14 6.1s 
+1 m 1 sizes [2] n 10 k 7 univ True wit None min<=k True min<=k-1 False its 27 8 0.3s 
+2 m 1 sizes [3] n 12 k 9 univ True wit None min<=k True min<=k-1 False its 37 10 0.6s 
+3 m 2 sizes [1, 3] n 16 k 11 univ True wit None min<=k True min<=k-1 False its 50 12 2.0s 
+4 m 2 sizes [2, 1] n 14 k 9 univ True wit None min<=k True min<=k-1 False its 41 10 0.8s 
+5 m 2 sizes [2, 1] n 16 k 9 univ True wit None min<=k True min<=k-1 False its 44 10 1.0s 
+6 m 3 sizes [1, 3, 2] n 20 k 15 univ True wit None min<=k True min<=k-1 False its 71 16 7.6s 
+7 m 2 sizes [1, 3] n 18 k 11 univ False wit b min<=k False min<=k-1 False its 56 12 2.0s 
+8 m 2 sizes [1, 1] n 14 k 7 univ False wit  min<=k False min<=k-1 False its 37 8 0.3s 
+9 m 2 sizes [2, 1] n 12 k 9 univ True wit None min<=k True min<=k-1 False its 36 10 0.8s 
+10 m 1 sizes [3] n 14 k 9 univ False wit b min<=k False min<=k-1 False its 43 10 0.9s 
+11 m 1 sizes [2] n 14 k 7 univ False wit  min<=k False min<=k-1 False its 37 8 0.4s 
+12 m 1 sizes [1] n 8 k 5 univ True wit None min<=k True min<=k-1 False its 16 6 0.1s 
+13 m 3 sizes [2, 1, 1] n 16 k 11 univ True wit None min<=k True min<=k-1 False its 51 12 2.0s 
+14 m 2 sizes [3, 3] n 24 k 15 univ True wit None min<=k True min<=k-1 False its 79 16 12.6s 
+SUMMARY (universal, min<=k, min<=k-1): {(False, False, False): 5, (True, True, False): 10}

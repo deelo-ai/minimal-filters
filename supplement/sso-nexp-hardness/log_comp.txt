@@ -1,0 +1,6 @@
+compressed 0 tiling True k+1 36 sat True 45.2
+compressed 1 tiling True k+1 36 sat True 40.1
+compressed 2 tiling True k+1 36 sat True 24.2
+compressed 3 tiling False k+1 36 sat False 27.4
+compressed 4 tiling True k+1 36 sat True 28.4
+compressed 5 tiling True k+1 36 sat True 28.8

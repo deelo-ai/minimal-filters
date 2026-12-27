@@ -1,0 +1,7 @@
+inf#1 {'0': '+', '000': '-'} sep 3 chi_f 2.00 |P| 112 clique 4 sat(8)= False 12.6s
+inf#2 {'0': '-', '000': '+'} sep 3 chi_f 2.00 |P| 112 clique 4 sat(8)= False 7.0s
+inf#3 {'e': '+', '0': '+', '000': '-'} sep 3 chi_f 2.00 |P| 126 clique 4 sat(8)= False 4.3s
+inf#4 {'e': '+', '0': '-', '000': '+'} sep 3 chi_f 2.00 |P| 126 clique 4 sat(8)= False 4.7s
+inf#5 {'e': '-', '0': '+', '000': '-'} sep 3 chi_f 2.00 |P| 126 clique 4 sat(8)= False 3.2s
+inf#6 {'e': '-', '0': '-', '000': '+'} sep 3 chi_f 2.00 |P| 126 clique 4 sat(8)= False 2.6s
+done unary 3 0 1

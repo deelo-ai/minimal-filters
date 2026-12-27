@@ -1,0 +1,4 @@
+'Pfdm.R1.no_edge_of_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.R1.edge_of_confined' depends on axioms: [propext, Quot.sound]
+'Pfdm.R1.rigid_confined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.R1.wildcard' depends on axioms: [propext, Classical.choice, Quot.sound]

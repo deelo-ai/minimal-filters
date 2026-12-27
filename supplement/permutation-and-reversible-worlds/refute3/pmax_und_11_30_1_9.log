@@ -1,0 +1,31 @@
+['*', '1'] h=1 #eps=1 Pmax=85 P_dir=89 P_und=152 ratio_und=1.79 VIOL
+['*', '0'] h=1 #eps=1 Pmax=85 P_dir=89 P_und=152 ratio_und=1.79 VIOL
+['*'] h=1 #eps=0 Pmax=83 P_dir=87 P_und=150 ratio_und=1.81 VIOL
+['*', '0'] h=1 #eps=1 Pmax=85 P_dir=89 P_und=152 ratio_und=1.79 VIOL
+['1'] h=1 #eps=1 Pmax=85 P_dir=87 P_und=150 ratio_und=1.76 VIOL
+['*', '0'] h=1 #eps=1 Pmax=85 P_dir=89 P_und=152 ratio_und=1.79 VIOL
+['*', '0', '1'] h=2 #eps=2 Pmax=89 P_dir=96 P_und=161 ratio_und=1.81 VIOL
+['*', '0'] h=1 #eps=1 Pmax=85 P_dir=89 P_und=152 ratio_und=1.79 VIOL
+['*', '0', '1'] h=2 #eps=2 Pmax=89 P_dir=96 P_und=161 ratio_und=1.81 VIOL
+['0'] h=1 #eps=1 Pmax=85 P_dir=87 P_und=150 ratio_und=1.76 VIOL
+['*'] h=1 #eps=0 Pmax=83 P_dir=87 P_und=150 ratio_und=1.81 VIOL
+['1'] h=1 #eps=1 Pmax=85 P_dir=87 P_und=150 ratio_und=1.76 VIOL
+['0', '1'] h=2 #eps=2 Pmax=89 P_dir=96 P_und=161 ratio_und=1.81 VIOL
+['*', '0', '1'] h=2 #eps=2 Pmax=89 P_dir=96 P_und=161 ratio_und=1.81 VIOL
+['*'] h=1 #eps=0 Pmax=83 P_dir=87 P_und=150 ratio_und=1.81 VIOL
+['1'] h=1 #eps=1 Pmax=85 P_dir=87 P_und=150 ratio_und=1.76 VIOL
+['*', '0', '1'] h=2 #eps=2 Pmax=89 P_dir=96 P_und=161 ratio_und=1.81 VIOL
+['*', '0', '1'] h=2 #eps=2 Pmax=89 P_dir=96 P_und=161 ratio_und=1.81 VIOL
+['*', '0', '1'] h=2 #eps=2 Pmax=89 P_dir=96 P_und=161 ratio_und=1.81 VIOL
+['*', '0', '1'] h=2 #eps=2 Pmax=89 P_dir=96 P_und=161 ratio_und=1.81 VIOL
+['0', '1'] h=2 #eps=2 Pmax=89 P_dir=96 P_und=161 ratio_und=1.81 VIOL
+['*'] h=1 #eps=0 Pmax=83 P_dir=87 P_und=150 ratio_und=1.81 VIOL
+['0'] h=1 #eps=1 Pmax=85 P_dir=87 P_und=150 ratio_und=1.76 VIOL
+['0'] h=1 #eps=1 Pmax=85 P_dir=87 P_und=150 ratio_und=1.76 VIOL
+['*', '1'] h=1 #eps=1 Pmax=85 P_dir=89 P_und=152 ratio_und=1.79 VIOL
+['*', '0'] h=1 #eps=1 Pmax=85 P_dir=89 P_und=152 ratio_und=1.79 VIOL
+['*', '0', '1'] h=2 #eps=2 Pmax=89 P_dir=96 P_und=161 ratio_und=1.81 VIOL
+['0', '1'] h=2 #eps=2 Pmax=89 P_dir=96 P_und=161 ratio_und=1.81 VIOL
+['*', '0'] h=1 #eps=1 Pmax=85 P_dir=89 P_und=152 ratio_und=1.79 VIOL
+['*'] h=1 #eps=0 Pmax=83 P_dir=87 P_und=150 ratio_und=1.81 VIOL
+SUMMARY violations 30 of 30 worst ratio 1.81

@@ -1,0 +1,19 @@
+== ti:DFA AND abs:approximation total 3
+   2301.05338v1 Computing matching statistics on Wheeler DFAs
+   0801.3675v1 Faster exact Markovian probability functions for motif occurrences: a DFA-only approach
+   1408.0828v1 Pre-Reduction Graph Products: Hardnesses of Properly Learning DFAs and Approximating EDP on DAGs
+== abs:"combinatorial filters" total 8
+   2002.07153v4 Cover Combinatorial Filters and their Minimization Problem (Extended Version)
+   1703.00812v1 Improper Filter Reduction
+   2011.03471v1 Accelerating combinatorial filter reduction through constraints
+   2107.07111v2 On nondeterminism in combinatorial filters
+   2209.04567v2 A general class of combinatorial filters that can be minimized efficiently
+   1807.08856v1 Toward a language-theoretic foundation for planning and filtering
+   2309.06664v4 A fixed-parameter tractable algorithm for combinatorial filter reduction
+   2601.17570v1 Quantum-Inspired Episode Selection for Monte Carlo Reinforcement Learning via QUBO Optimization
+== abs:"minimal DFA" AND abs:NFA AND abs:hard total 1
+   1704.07856v2 Separability by Piecewise Testable Languages is PTime-Complete
+== abs:succinct AND abs:inapproximability total 3
+   1912.00143v1 Inapproximability of Additive Weak Contraction under SSEH and Strong UGC
+   2611.22531v1 Inapproximability of L1-&gt;L2 Subspace Distortion
+   1112.0278v2 Computing on Binary Strings

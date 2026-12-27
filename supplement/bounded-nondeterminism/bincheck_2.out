@@ -1,0 +1,61 @@
+trial 0: r=1 |Y|=2 min(G)=1 D(G)=3 -> Bin: comps=1 width=1 amb=1 D=20 min=4 (SAT at 4, UNSAT at 3)
+trial 1: r=1 |Y|=3 min(G)=1 D(G)=4 -> Bin: comps=1 width=1 amb=1 D=34 min=5 (SAT at 5, UNSAT at 4)
+trial 2: r=2 |Y|=2 min(G)=1 D(G)=4 -> Bin: comps=2 width=2 amb=2 D=28 min=4 (SAT at 4, UNSAT at 3)
+trial 3: r=1 |Y|=3 min(G)=2: predicted min 9 > 8, structure checked (comps=1 width=1 amb=1 D=18), SAT skipped
+trial 4: r=1 |Y|=3 min(G)=1 D(G)=2 -> Bin: comps=1 width=1 amb=1 D=18 min=5 (SAT at 5, UNSAT at 4)
+trial 5: r=1 |Y|=3 min(G)=2: predicted min 9 > 8, structure checked (comps=1 width=1 amb=1 D=18), SAT skipped
+trial 6: r=3 |Y|=2 min(G)=3: predicted min 10 > 8, structure checked (comps=3 width=3 amb=3 D=50), SAT skipped
+trial 7: r=1 |Y|=3 min(G)=2: predicted min 9 > 8, structure checked (comps=1 width=1 amb=1 D=18), SAT skipped
+trial 8: r=2 |Y|=2 min(G)=2 D(G)=3 -> Bin: comps=2 width=2 amb=2 D=22 min=7 (SAT at 7, UNSAT at 6)
+trial 9: r=2 |Y|=2 min(G)=5: predicted min 16 > 8, structure checked (comps=2 width=2 amb=2 D=48), SAT skipped
+trial 10: r=2 |Y|=2 min(G)=2 D(G)=5 -> Bin: comps=2 width=2 amb=2 D=34 min=7 (SAT at 7, UNSAT at 6)
+trial 11: r=3 |Y|=2 min(G)=1 D(G)=3 -> Bin: comps=3 width=3 amb=3 D=22 min=4 (SAT at 4, UNSAT at 3)
+trial 12: r=3 |Y|=3 min(G)=3: predicted min 13 > 8, structure checked (comps=3 width=3 amb=3 D=152), SAT skipped
+trial 13: r=1 |Y|=2 min(G)=3: predicted min 10 > 8, structure checked (comps=1 width=1 amb=1 D=26), SAT skipped
+trial 14: r=2 |Y|=2 min(G)=2 D(G)=5 -> Bin: comps=2 width=2 amb=2 D=36 min=7 (SAT at 7, UNSAT at 6)
+trial 15: r=1 |Y|=3 min(G)=3: predicted min 13 > 8, structure checked (comps=1 width=1 amb=1 D=26), SAT skipped
+trial 16: r=2 |Y|=2 min(G)=3: predicted min 10 > 8, structure checked (comps=2 width=2 amb=2 D=48), SAT skipped
+trial 17: r=1 |Y|=2 min(G)=2 D(G)=4 -> Bin: comps=1 width=1 amb=1 D=26 min=7 (SAT at 7, UNSAT at 6)
+trial 18: r=2 |Y|=2 min(G)=2 D(G)=5 -> Bin: comps=2 width=2 amb=2 D=34 min=7 (SAT at 7, UNSAT at 6)
+trial 19: r=3 |Y|=2 min(G)=5: predicted min 16 > 8, structure checked (comps=3 width=3 amb=3 D=84), SAT skipped
+trial 20: r=2 |Y|=3 min(G)=4: predicted min 17 > 8, structure checked (comps=2 width=2 amb=2 D=78), SAT skipped
+trial 21: r=2 |Y|=3 min(G)=5: predicted min 21 > 8, structure checked (comps=2 width=2 amb=2 D=92), SAT skipped
+trial 22: r=1 |Y|=2 min(G)=1 D(G)=1 -> Bin: comps=1 width=1 amb=1 D=8 min=4 (SAT at 4, UNSAT at 3)
+trial 23: r=2 |Y|=2 min(G)=1 D(G)=2 -> Bin: comps=2 width=2 amb=2 D=14 min=4 (SAT at 4, UNSAT at 3)
+trial 24: r=1 |Y|=2 min(G)=2 D(G)=2 -> Bin: comps=1 width=1 amb=1 D=14 min=7 (SAT at 7, UNSAT at 6)
+trial 25: r=3 |Y|=3 min(G)=1 D(G)=4 -> Bin: comps=3 width=3 amb=3 D=36 min=5 (SAT at 5, UNSAT at 4)
+trial 26: r=3 |Y|=3 min(G)=3: predicted min 13 > 8, structure checked (comps=3 width=3 amb=3 D=104), SAT skipped
+trial 27: r=1 |Y|=3 min(G)=3: predicted min 13 > 8, structure checked (comps=1 width=1 amb=1 D=34), SAT skipped
+trial 28: r=3 |Y|=3 min(G)=1 D(G)=6 -> Bin: comps=3 width=3 amb=3 D=54 min=5 (SAT at 5, UNSAT at 4)
+trial 29: r=2 |Y|=2 min(G)=3: predicted min 10 > 8, structure checked (comps=2 width=2 amb=2 D=36), SAT skipped
+trial 30: r=2 |Y|=2 min(G)=2 D(G)=6 -> Bin: comps=2 width=2 amb=2 D=40 min=7 (SAT at 7, UNSAT at 6)
+trial 31: r=3 |Y|=2 min(G)=3: predicted min 10 > 8, structure checked (comps=3 width=3 amb=3 D=36), SAT skipped
+trial 32: r=3 |Y|=2 min(G)=3: predicted min 10 > 8, structure checked (comps=3 width=3 amb=3 D=56), SAT skipped
+trial 33: r=1 |Y|=2 min(G)=3: predicted min 10 > 8, structure checked (comps=1 width=1 amb=1 D=26), SAT skipped
+trial 34: r=3 |Y|=3 min(G)=1 D(G)=3 -> Bin: comps=3 width=3 amb=3 D=26 min=5 (SAT at 5, UNSAT at 4)
+trial 35: r=2 |Y|=2 min(G)=1 D(G)=3 -> Bin: comps=2 width=2 amb=2 D=22 min=4 (SAT at 4, UNSAT at 3)
+trial 36: r=1 |Y|=2 min(G)=1 D(G)=1 -> Bin: comps=1 width=1 amb=1 D=8 min=4 (SAT at 4, UNSAT at 3)
+trial 37: r=1 |Y|=3 min(G)=4: predicted min 17 > 8, structure checked (comps=1 width=1 amb=1 D=34), SAT skipped
+trial 38: r=1 |Y|=3 min(G)=2: predicted min 9 > 8, structure checked (comps=1 width=1 amb=1 D=18), SAT skipped
+trial 39: r=2 |Y|=2 min(G)=4: predicted min 13 > 8, structure checked (comps=2 width=2 amb=2 D=42), SAT skipped
+trial 40: r=1 |Y|=2 min(G)=2 D(G)=2 -> Bin: comps=1 width=1 amb=1 D=14 min=7 (SAT at 7, UNSAT at 6)
+trial 41: r=3 |Y|=2 min(G)=1 D(G)=3 -> Bin: comps=3 width=3 amb=3 D=22 min=4 (SAT at 4, UNSAT at 3)
+trial 42: r=1 |Y|=2 min(G)=2 D(G)=3 -> Bin: comps=1 width=1 amb=1 D=20 min=7 (SAT at 7, UNSAT at 6)
+trial 43: r=1 |Y|=3 min(G)=3: predicted min 13 > 8, structure checked (comps=1 width=1 amb=1 D=26), SAT skipped
+trial 44: r=2 |Y|=2 min(G)=2 D(G)=3 -> Bin: comps=2 width=2 amb=2 D=20 min=7 (SAT at 7, UNSAT at 6)
+trial 45: r=2 |Y|=2 min(G)=2 D(G)=4 -> Bin: comps=2 width=2 amb=2 D=28 min=7 (SAT at 7, UNSAT at 6)
+trial 46: r=1 |Y|=2 min(G)=2 D(G)=2 -> Bin: comps=1 width=1 amb=1 D=14 min=7 (SAT at 7, UNSAT at 6)
+trial 47: r=1 |Y|=2 min(G)=2 D(G)=3 -> Bin: comps=1 width=1 amb=1 D=20 min=7 (SAT at 7, UNSAT at 6)
+trial 48: r=1 |Y|=2 min(G)=4: predicted min 13 > 8, structure checked (comps=1 width=1 amb=1 D=32), SAT skipped
+trial 49: r=3 |Y|=2 min(G)=4: predicted min 13 > 8, structure checked (comps=3 width=3 amb=3 D=82), SAT skipped
+trial 50: r=3 |Y|=2 min(G)=3: predicted min 10 > 8, structure checked (comps=3 width=3 amb=3 D=80), SAT skipped
+trial 51: r=1 |Y|=2 min(G)=2 D(G)=2 -> Bin: comps=1 width=1 amb=1 D=14 min=7 (SAT at 7, UNSAT at 6)
+trial 52: r=2 |Y|=2 min(G)=3: predicted min 10 > 8, structure checked (comps=2 width=2 amb=2 D=36), SAT skipped
+trial 53: r=1 |Y|=3 min(G)=5: predicted min 21 > 8, structure checked (comps=1 width=1 amb=1 D=42), SAT skipped
+trial 54: r=3 |Y|=2 min(G)=1 D(G)=3 -> Bin: comps=3 width=3 amb=3 D=20 min=4 (SAT at 4, UNSAT at 3)
+trial 55: r=1 |Y|=2 min(G)=2 D(G)=3 -> Bin: comps=1 width=1 amb=1 D=20 min=7 (SAT at 7, UNSAT at 6)
+trial 56: r=3 |Y|=3 min(G)=2: predicted min 9 > 8, structure checked (comps=3 width=3 amb=3 D=76), SAT skipped
+trial 57: r=2 |Y|=2 min(G)=2 D(G)=2 -> Bin: comps=2 width=2 amb=2 D=16 min=7 (SAT at 7, UNSAT at 6)
+trial 58: r=1 |Y|=3 min(G)=3: predicted min 13 > 8, structure checked (comps=1 width=1 amb=1 D=42), SAT skipped
+trial 59: r=1 |Y|=2 min(G)=2 D(G)=4 -> Bin: comps=1 width=1 amb=1 D=26 min=7 (SAT at 7, UNSAT at 6)
+all trials agree: {'ok': 31, 'skipped_sat': 29}

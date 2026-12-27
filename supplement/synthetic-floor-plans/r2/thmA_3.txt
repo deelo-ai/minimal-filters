@@ -1,0 +1,2 @@
+{"no_P_with_cdoor": 760, "(2, 'witness_ok', 'exact_ok')": 1810, "(3, 'witness_ok', 'exact_ok')": 430}
+bad 0 []

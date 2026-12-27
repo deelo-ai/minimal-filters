@@ -1,0 +1,6 @@
+n 7 chains 94585 orbits 13513 0.2s
+encoded 1.9s
+rot+notzero 7 id k=86 SAT 28.6s
+n 7 chains 94585 orbits 13513 0.1s
+encoded 1.8s
+rot+notzero 7 id k=85 SAT 25.7s

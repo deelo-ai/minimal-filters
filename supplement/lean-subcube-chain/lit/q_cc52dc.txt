@@ -1,0 +1,8 @@
+<id>https://arxiv.org/api/Uf4+x1JD//eV71IxxSfh4+lY/jY</id>
+<title>arXiv Query: search_query=abs:"machine-checked" AND abs:"NP-complete"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+<id>http://arxiv.org/abs/2612.33260v1</id>
+<title>Fewest Edge Counters for Exact Block Profiles: Settling the 1994 Conjecture of Ball and Larus</title>
+<id>http://arxiv.org/abs/2612.18218v1</id>
+<title>NP-Completeness of Recognizing Planar B_2-CPG Graphs</title>
+<id>http://arxiv.org/abs/2612.16741v1</id>
+<title>Orbit-Averaged Gradients for Neuro-Symbolic Learning under Reward Symmetry</title>

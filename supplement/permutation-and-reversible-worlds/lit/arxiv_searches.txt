@@ -1,0 +1,37 @@
+== all:%22combinatorial%20filter%22%20AND%20all:reversible
+  https://arxiv.org/api/LyO6wGz5zCISoT0WITF8jvkot1o
+  arXiv Query: search_query=all:"combinatorial filter" AND all:reversible&amp;id_list=&amp;start=0&amp;max_results=8
+== all:%22filter%20minimization%22%20AND%20all:group
+  https://arxiv.org/api/gzO8vM6OoY32sfiH2m6T9RPUWCs
+  arXiv Query: search_query=all:"filter minimization" AND all:group&amp;id_list=&amp;start=0&amp;max_results=8
+== all:%22incompletely%20specified%22%20AND%20all:%22permutation%20automata%22
+  https://arxiv.org/api/nQweljGJbJPGfU/p4c0unK2ltJc
+  arXiv Query: search_query=all:"incompletely specified" AND all:"permutation automata"&amp;id_list=&amp;start=0&amp;max_results=8
+== all:%22inverse%20automata%22%20AND%20all:minimization
+  https://arxiv.org/api/YlGFZzcUUXp2UBEIG9MN2+I2usQ
+  arXiv Query: search_query=all:"inverse automata" AND all:minimization&amp;id_list=&amp;start=0&amp;max_results=8
+== all:%22minimal%20filter%22%20AND%20all:robot
+  https://arxiv.org/api/ax+LW3rw5UQb7qBOcJY8nrYijCs
+  arXiv Query: search_query=all:"minimal filter" AND all:robot&amp;id_list=&amp;start=0&amp;max_results=8
+== abs:%22combinatorial%20filter%22
+    Improper Filter Reduction
+    Cover Combinatorial Filters and their Minimization Problem (Extended Version)
+    Accelerating combinatorial filter reduction through constraints
+    On nondeterminism in combinatorial filters
+    Toward a language-theoretic foundation for planning and filtering
+    Quantum-Inspired Episode Selection for Monte Carlo Reinforcement Learning via QUBO Optimization
+    A general class of combinatorial filters that can be minimized efficiently
+    A fixed-parameter tractable algorithm for combinatorial filter reduction
+== abs:%22permutation%20automata%22%20AND%20abs:minimization
+    A Unary-to-Nonunary Transition in the Accepting-State Spectrum of Right Quotient for Permutation Automata
+== abs:%22group%20automata%22%20AND%20abs:%22don%27t%20care%22
+== abs:%22reversible%20automata%22%20AND%20abs:minimal
+    Minimal and Reduced Reversible Automata
+    Reversible Languages Having Finitely Many Reduced Automata
+    Graph-based automata
+== abs:%22filter%20reduction%22%20AND%20abs:robot
+    Accelerating combinatorial filter reduction through constraints
+    Improper Filter Reduction
+    On nondeterminism in combinatorial filters
+    A fixed-parameter tractable algorithm for combinatorial filter reduction
+    Cover Combinatorial Filters and their Minimization Problem (Extended Version)

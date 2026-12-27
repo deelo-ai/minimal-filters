@@ -1,0 +1,2 @@
+0 table l 2 L 1 r 3 k 1 tau 2 tau^k 2 m 6 simF 9
+1 table l 2 L 1 r 2 k 1 tau 2 tau^k 2 m 6 simF 9

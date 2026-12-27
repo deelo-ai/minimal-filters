@@ -1,0 +1,4 @@
+seed 2 ok 150 mismatch 0 struct-viol 0 max orbit 3024
+seed 1 ok 150 mismatch 0 struct-viol 0 max orbit 3024
+seed 3 ok 150 mismatch 0 struct-viol 0 max orbit 3024
+seed 4 ok 150 mismatch 0 struct-viol 0 max orbit 3024

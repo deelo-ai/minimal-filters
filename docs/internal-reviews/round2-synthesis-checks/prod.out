@@ -1,0 +1,11 @@
+'ProductHit.packing_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductHit.hit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductHit.heavy_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductHit.cover_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductHit.floor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductHit.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductHit.ratio_bound_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.420s
+user	0m5.148s
+sys	0m1.982s

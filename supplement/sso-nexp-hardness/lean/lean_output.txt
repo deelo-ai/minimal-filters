@@ -1,0 +1,13 @@
+<workdir>/deep/sso-hard/lean/SSO.lean:487:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<workdir>/deep/sso-hard/lean/SSO.lean:494:19: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Pfdm.sso_pfdmDec_iff_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.cover_no_conflict' depends on axioms: [propext]
+'Pfdm.cover_index_ne_of_conflict' depends on axioms: [propext]
+'Pfdm.F2_sso' depends on axioms: [propext, Quot.sound]
+'Pfdm.compress_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

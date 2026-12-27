@@ -1,0 +1,4 @@
+0 m 2 sizes [3, 2] n 20 k 13 univ False wit bab min<=k False min<=k-1 False its 70 14 6.9s 
+1 m 2 sizes [2, 3] n 20 k 13 univ False wit aabaa min<=k False min<=k-1 False its 69 14 3.8s 
+2 m 3 sizes [2, 1, 2] n 22 k 13 univ False wit bab min<=k False min<=k-1 False its 73 14 3.9s 
+3 m 3 sizes [1, 2, 2] n 22 k 13 univ False wit aba min<=k False min<=k-1 False its 73 14 4.3s 

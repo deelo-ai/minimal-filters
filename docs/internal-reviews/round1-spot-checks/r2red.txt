@@ -1,0 +1,1 @@
+instances 30 universal 22 agree (min<=k iff universal, and min>k-1) 30

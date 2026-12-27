@@ -1,0 +1,5 @@
+office_e n 32 doors 62 P 62 t 58 triangles 26 reach pred 95
+office_e k 33 UNSAT reach 95 3.6s
+office_e k 34 UNSAT reach 95 3.6s
+office_e k 35 UNSAT reach 95 7.5s
+office_e k 36 UNSAT reach 95 25.7s

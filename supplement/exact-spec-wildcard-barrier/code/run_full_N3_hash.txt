@@ -1,0 +1,13 @@
+it=0 N=3 A=8 B=4 m=15 |fam|=76 h=16 2A+tau_min=16
+it=1 N=3 A=8 B=4 m=15 |fam|=80 h=17 2A+tau_min=17
+it=2 N=3 A=8 B=4 m=15 |fam|=64 h=17 2A+tau_min=17
+it=3 N=3 A=8 B=4 m=15 |fam|=73 h=17 2A+tau_min=17
+it=4 N=3 A=8 B=4 m=15 |fam|=67 h=17 2A+tau_min=17
+it=5 N=3 A=8 B=4 m=15 |fam|=69 h=16 2A+tau_min=16
+it=6 N=3 A=8 B=4 m=15 |fam|=78 h=18 2A+tau_min=18
+it=7 N=3 A=8 B=4 m=15 |fam|=59 h=16 2A+tau_min=16
+it=8 N=3 A=8 B=4 m=15 |fam|=59 h=16 2A+tau_min=16
+it=9 N=3 A=8 B=4 m=15 |fam|=68 h=16 2A+tau_min=16
+it=10 N=3 A=8 B=4 m=15 |fam|=73 h=16 2A+tau_min=16
+it=11 N=3 A=8 B=4 m=15 |fam|=72 h=17 2A+tau_min=17
+SUMMARY {'ok': 12, 'gap>0': 6, 'unhittable': 0} max extra 2

@@ -1,0 +1,2 @@
+undecided 3 3 True None
+seed 14 decided 19 mismatches 0 undecided 1 [((1, 2), 2), ((2, 2), 10), ((2, 3), 3), ((3, 2), 4)] time 156

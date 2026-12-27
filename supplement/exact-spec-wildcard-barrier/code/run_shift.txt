@@ -1,0 +1,11 @@
+shift m=2 h=1 ceil(log2 m)=1 tau*=1.0000 ratio=1.000
+shift m=3 h=2 ceil(log2 m)=2 tau*=2.0000 ratio=1.000
+shift m=4 h=2 ceil(log2 m)=2 tau*=2.0000 ratio=1.000
+shift m=5 h=3 ceil(log2 m)=3 tau*=2.5000 ratio=1.200
+shift m=6 h=3 ceil(log2 m)=3 tau*=2.5000 ratio=1.200
+shift m=7 h=3 ceil(log2 m)=3 tau*=2.6667 ratio=1.125
+shift m=8 h=3 ceil(log2 m)=3 tau*=2.7500 ratio=1.091
+shift m=9 h=4 ceil(log2 m)=4 tau*=2.8462 ratio=1.405
+shift m=10 h=4 ceil(log2 m)=4 tau*=2.8889 ratio=1.385
+shift m=11 h=4 ceil(log2 m)=4 tau*=2.9677 ratio=1.348
+shift m=12 h=4 ceil(log2 m)=4 tau*=3.0000 ratio=1.333

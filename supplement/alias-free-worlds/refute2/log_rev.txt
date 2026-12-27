@@ -1,0 +1,1 @@
+mode=rev seed=2 tested=240 skipped=0 mismatches=0 maxorbit=840

@@ -1,0 +1,4 @@
+C5 box LP 2.5000 chi_f(G) 2.5000
+C7 box LP 2.3333 chi_f(G) 2.3333
+K4 box LP 4.0000 chi_f(G) 4.0000
+Petersen box LP 2.5000 chi_f(G) 2.5000

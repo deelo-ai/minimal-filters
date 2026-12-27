@@ -1,0 +1,1 @@
+sample 3 sep(A) 3 free D2 nodes 1788 states 8 UNSAT 422.9s

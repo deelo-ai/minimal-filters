@@ -1,0 +1,4 @@
+n=2 |R|=14 cells=13 kappa=3 minsep(closed-cover SAT)=3
+n=3 |R|=24 cells=23 kappa=3 minsep(closed-cover SAT)=4
+n=4 |R|=37 cells=41 kappa=3 minsep(closed-cover SAT)=5
+n=5 |R|=53 cells=75 kappa=3 minsep(closed-cover SAT)=6

@@ -1,0 +1,1 @@
+m=1 n=2 fam=['0'] h=1 T=7 Pmax=4 |V|=23 cells=19 UNSAT@hT+2=True min=10 P=1 floor((min-3)/T)=1 22s

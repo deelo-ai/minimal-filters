@@ -1,0 +1,5 @@
+n=2 |V|=14 letters=9 cells=13 kappa=3 minsep=3 (theory: kappa=3, n+1 <= minsep <= n+3)
+n=3 |V|=24 letters=18 cells=23 kappa=3 minsep=4 (theory: kappa=3, n+1 <= minsep <= n+3)
+n=4 |V|=37 letters=31 cells=41 kappa=3 minsep=5 (theory: kappa=3, n+1 <= minsep <= n+3)
+n=5 |V|=53 letters=48 cells=75 kappa=3 minsep=6 (theory: kappa=3, n+1 <= minsep <= n+3)
+n=6 |V|=72 letters=69 cells=141 kappa=3 minsep=7 (theory: kappa=3, n+1 <= minsep <= n+3)

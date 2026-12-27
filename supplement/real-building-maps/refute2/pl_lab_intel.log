@@ -1,0 +1,5 @@
+lab_intel id place reach 51
+lab_intel id place k 8 UNSAT 1.4s
+lab_intel id place k 9 UNSAT 2.7s
+lab_intel id place k 10 UNSAT 17.9s
+lab_intel id place k 11 UNSAT 76.4s

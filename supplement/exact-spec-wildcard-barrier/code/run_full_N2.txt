@@ -1,0 +1,10 @@
+it=23 N=2 A=4 B=4 m=14 |fam|=40 h=9 2A+tau_min=9
+it=24 N=2 A=4 B=4 m=14 |fam|=38 h=9 2A+tau_min=9
+it=25 N=2 A=4 B=4 m=14 |fam|=29 h=8 2A+tau_min=8
+it=26 N=2 A=4 B=4 m=14 |fam|=30 h=8 2A+tau_min=8
+it=27 N=2 A=4 B=4 m=14 |fam|=32 h=8 2A+tau_min=8
+it=28 N=2 A=4 B=4 m=14 |fam|=40 h=8 2A+tau_min=8
+it=29 N=2 A=4 B=4 m=14 |fam|=39 h=8 2A+tau_min=8
+SUMMARY {'ok': 30, 'gap>0': 14, 'unhittable': 0} max extra 2
+
+[exited with code 0]

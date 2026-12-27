@@ -1,0 +1,5 @@
+t=3 m=4 |F|=32 h=8 tau*=8.0000 h/tau*=1.000  greedy bound (1+ln Delta)tau*=19.09
+t=3 m=5 |F|=80 h=10 tau*=8.0000 h/tau*=1.250  greedy bound (1+ln Delta)tau*=26.42
+t=3 m=6 |F|=160 h=12 tau*=8.0000 h/tau*=1.500  greedy bound (1+ln Delta)tau*=31.97
+t=3 m=7 |F|=280 h=12 tau*=8.0000 h/tau*=1.500  greedy bound (1+ln Delta)tau*=36.44
+exit 0

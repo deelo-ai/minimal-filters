@@ -1,0 +1,1 @@
+n=4 d=2 b=1 m=20 |fam|=2753 NFA states=832 K=512 h=640 tiling=False

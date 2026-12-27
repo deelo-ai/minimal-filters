@@ -1,0 +1,1 @@
+G 6 id k= 62 cands= 9365 UNSAT 30.8s

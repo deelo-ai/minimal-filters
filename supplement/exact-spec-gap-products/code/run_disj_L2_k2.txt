@@ -1,0 +1,36 @@
+row 0 2 4 16 0.0
+row 1 2 4 32 0.0
+row 2 3 5 32 0.1
+SUB 3 5 {(0, 0): True, (0, 1): True, (1, 0): False, (1, 1): False}
+row 3 1 1 32 0.1
+row 4 1 1 32 0.1
+row 5 3 5 32 0.1
+SUB 3 5 {(1, 1): True, (1, 0): True, (0, 0): False, (0, 1): False}
+row 6 2 4 32 0.1
+row 7 3 5 32 0.2
+SUB 3 5 {(0, 0): True, (0, 1): True, (1, 0): False, (1, 1): False}
+row 8 2 4 32 0.2
+row 9 1 1 32 0.2
+row 10 2 4 32 0.2
+row 11 1 1 32 0.2
+row 12 2 4 32 0.2
+row 13 2 4 32 0.2
+row 14 2 4 32 0.2
+row 15 2 4 16 0.2
+row 16 2 4 24 0.2
+row 17 2 4 32 0.2
+row 18 2 4 32 0.2
+row 19 2 4 16 0.3
+row 20 2 4 32 0.3
+row 21 2 4 24 0.3
+row 22 2 4 32 0.3
+row 23 2 4 32 0.3
+row 24 2 4 32 0.3
+row 25 3 5 32 0.3
+SUB 3 5 {(1, 0): True, (1, 1): True, (0, 0): False, (0, 1): False}
+row 26 2 4 16 0.3
+row 27 1 1 32 0.3
+row 28 2 4 32 0.3
+row 29 2 4 32 0.3
+disj k 2 L 2 all seed 2 N 30 time 0.3
+(sep(A), sep(D_k A)) counts: [((1, 1), 5), ((2, 4), 21), ((3, 5), 4)]

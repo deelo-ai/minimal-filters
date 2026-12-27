@@ -1,0 +1,5 @@
+total 26 forced_by_P 22 informative 4
+informative (3.0, 2.0, 2.0, 9.0)
+informative (3.0, 2.0, 2.0, 9.0)
+informative (3.0, 2.0, 2.0, 9.0)
+informative (3.0, 2.0, 2.0, 9.0)

@@ -1,0 +1,13 @@
+trial 0: r=2 L=12 |positions tested|=4096 |E(H)|=1 (ordered tuples needing w!=0: 0) answer sets OK, carried edges = E(H), tau = chi = 2
+trial 1: r=2 L=12 |positions tested|=4096 |E(H)|=6 (ordered tuples needing w!=0: 6) answer sets OK, carried edges = E(H), tau = chi = 4
+trial 2: r=2 L=12 |positions tested|=4096 |E(H)|=5 (ordered tuples needing w!=0: 6) answer sets OK, carried edges = E(H), tau = chi = 3
+trial 3: r=2 L=13 |positions tested|=8192 |E(H)|=6 (ordered tuples needing w!=0: 0) answer sets OK, carried edges = E(H), tau = chi = 4
+trial 4: r=2 L=12 |positions tested|=4096 |E(H)|=3 (ordered tuples needing w!=0: 0) answer sets OK, carried edges = E(H), tau = chi = 2
+trial 5: r=2 L=13 |positions tested|=8192 |E(H)|=6 (ordered tuples needing w!=0: 6) answer sets OK, carried edges = E(H), tau = chi = 4
+trial 6: r=2 L=12 |positions tested|=4096 |E(H)|=6 (ordered tuples needing w!=0: 0) answer sets OK, carried edges = E(H), tau = chi = 4
+trial 7: r=2 L=13 |positions tested|=8192 |E(H)|=5 (ordered tuples needing w!=0: 0) answer sets OK, carried edges = E(H), tau = chi = 3
+trial 8: r=2 L=14 |positions tested|=16384 |E(H)|=6 (ordered tuples needing w!=0: 6) answer sets OK, carried edges = E(H), tau = chi = 4
+trial 9: r=2 L=12 |positions tested|=4096 |E(H)|=6 (ordered tuples needing w!=0: 0) answer sets OK, carried edges = E(H), tau = chi = 4
+trial 10: r=2 L=12 |positions tested|=4096 |E(H)|=6 (ordered tuples needing w!=0: 0) answer sets OK, carried edges = E(H), tau = chi = 4
+trial 11: r=2 L=14 |positions tested|=16384 |E(H)|=6 (ordered tuples needing w!=0: 0) answer sets OK, carried edges = E(H), tau = chi = 4
+ALL OK

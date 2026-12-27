@@ -1,0 +1,6 @@
+0 m 2 sizes [2, 2] n 18 k 11 univ True wit None min<=k True min<=k-1 False its 59 12 2.9s 
+1 m 2 sizes [2, 2] n 18 k 11 univ True wit None min<=k True min<=k-1 False its 58 12 2.8s 
+2 m 2 sizes [2, 2] n 18 k 11 univ True wit None min<=k True min<=k-1 False its 60 12 2.7s 
+3 m 2 sizes [2, 2] n 18 k 11 univ True wit None min<=k True min<=k-1 False its 58 12 2.1s 
+4 m 2 sizes [2, 2] n 18 k 11 univ True wit None min<=k True min<=k-1 False its 59 12 2.0s 
+5 m 2 sizes [2, 2] n 18 k 11 univ True wit None min<=k True min<=k-1 False its 58 12 2.1s 

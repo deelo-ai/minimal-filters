@@ -1,0 +1,101 @@
+0 dir multi minF 1 res [True] states 18 cross 4 T 7 OK
+0 dir single minF 1 res [True] states 14 cross 2 T 5 OK
+0 und multi minF 1 res [True] states 50 cross 9 T 23 OK
+0 und single minF 1 res [True] states 38 cross 8 T 17 OK
+1 dir multi minF 1 res [True] states 1067 cross 49 T 31 OK
+1 und multi minF 1 res [True] states 2083 cross 62 T 67 OK
+2 dir multi minF 3 res [False, True] states 74 cross 4 T 8 OK
+2 und multi minF 3 res [False, True] states 45 cross 1 T 5 OK
+3 dir multi minF 2 res [False, True] states 141 cross 4 T 8 OK
+3 dir single minF 2 res [False, True] states 147 cross 6 T 8 OK
+3 und multi minF 2 res [False, True] states 280 cross 9 T 17 OK
+3 und single minF 2 res [False, True] states 445 cross 9 T 31 OK
+4 dir multi minF 1 res [True] states 13 cross 0 T 2 OK
+4 und multi minF 1 res [True] states 13 cross 0 T 2 OK
+5 dir multi minF 1 res [True] states 31 cross 2 T 5 OK
+5 und multi minF 1 res [True] states 31 cross 1 T 5 OK
+6 dir multi minF 1 res [True] states 280 cross 27 T 28 OK
+6 dir single minF 1 res [True] states 220 cross 27 T 20 OK
+6 und multi minF 1 res [True] states 274 cross 20 T 31 OK
+6 und single minF 1 res [True] states 322 cross 23 T 39 OK
+7 dir multi minF 2 res [False, True] states 42 cross 1 T 4 OK
+7 und multi minF 2 res [False, True] states 82 cross 2 T 9 OK
+8 dir multi minF 1 res [True] states 170 cross 11 T 12 OK
+8 und multi minF 1 res [True] states 138 cross 7 T 11 OK
+9 dir multi minF 1 res [True] states 370 cross 8 T 11 OK
+9 und multi minF 1 res [True] states 578 cross 9 T 19 OK
+10 dir multi minF 1 res [True] states 60 cross 2 T 6 OK
+10 und multi minF 1 res [True] states 53 cross 2 T 5 OK
+11 dir multi minF 1 res [True] states 195 cross 59 T 28 OK
+11 und multi minF 1 res [True] states 445 cross 83 T 79 OK
+12 dir multi minF 1 res [True] states 107 cross 5 T 10 OK
+12 und multi minF 1 res [True] states 162 cross 6 T 17 OK
+13 dir multi minF 1 res [True] states 26 cross 0 T 2 OK
+13 und multi minF 1 res [True] states 26 cross 0 T 2 OK
+14 dir multi minF 1 res [True] states 640 cross 23 T 17 OK
+14 und multi minF 1 res [True] states 1444 cross 40 T 43 OK
+15 dir multi minF 1 res [True] states 1264 cross 54 T 27 OK
+15 und multi minF 1 res [True] states 2659 cross 69 T 69 OK
+16 dir multi minF 1 res [True] states 667 cross 51 T 23 OK
+16 und multi minF 1 res [True] states 1423 cross 71 T 67 OK
+17 dir multi minF 1 res [True] states 23 cross 4 T 8 OK
+17 und multi minF 1 res [True] states 20 cross 2 T 7 OK
+18 dir multi minF 1 res [True] states 16 cross 0 T 2 OK
+18 und multi minF 1 res [True] states 16 cross 0 T 2 OK
+19 dir multi minF 1 res [True] states 15 cross 0 T 2 OK
+19 und multi minF 1 res [True] states 31 cross 1 T 5 OK
+20 dir multi minF 1 res [True] states 118 cross 7 T 12 OK
+20 und multi minF 1 res [True] states 248 cross 9 T 31 OK
+21 dir multi minF 1 res [True] states 7 cross 0 T 2 OK
+21 und multi minF 1 res [True] states 7 cross 0 T 2 OK
+22 dir multi minF 1 res [True] states 802 cross 55 T 28 OK
+22 und multi minF 1 res [True] states 1690 cross 82 T 65 OK
+23 dir multi minF 1 res [True] states 403 cross 12 T 18 OK
+23 dir single minF 1 res [True] states 249 cross 8 T 10 OK
+23 und multi minF 1 res [True] states 663 cross 19 T 31 OK
+23 und single minF 1 res [True] states 344 cross 9 T 15 OK
+24 dir multi minF 1 res [True] states 12 cross 0 T 2 OK
+24 dir single minF 1 res [True] states 12 cross 0 T 2 OK
+24 und multi minF 1 res [True] states 12 cross 0 T 2 OK
+24 und single minF 1 res [True] states 12 cross 0 T 2 OK
+25 dir multi minF 1 res [True] states 381 cross 59 T 30 OK
+25 und multi minF 1 res [True] states 738 cross 69 T 71 OK
+26 dir multi minF 2 res [False, True] states 263 cross 25 T 19 OK
+26 und multi minF 2 res [False, True] states 487 cross 24 T 47 OK
+27 dir multi minF 1 res [True] states 171 cross 6 T 12 OK
+27 und multi minF 1 res [True] states 135 cross 3 T 9 OK
+28 dir multi minF 1 res [True] states 16 cross 0 T 2 OK
+28 dir single minF 1 res [True] states 66 cross 5 T 9 OK
+28 und multi minF 1 res [True] states 79 cross 4 T 13 OK
+28 und single minF 1 res [True] states 56 cross 2 T 9 OK
+29 dir multi minF 1 res [True] states 1026 cross 66 T 31 OK
+29 und multi minF 1 res [True] states 1135 cross 45 T 43 OK
+30 dir multi minF 1 res [True] states 158 cross 5 T 10 OK
+30 dir single minF 1 res [True] states 151 cross 5 T 9 OK
+30 und multi minF 1 res [True] states 192 cross 6 T 13 OK
+30 und single minF 1 res [True] states 310 cross 8 T 23 OK
+31 dir multi minF 1 res [True] states 41 cross 2 T 6 OK
+31 und multi minF 1 res [True] states 72 cross 3 T 11 OK
+32 dir multi minF 1 res [True] states 13 cross 0 T 2 OK
+32 und multi minF 1 res [True] states 13 cross 0 T 2 OK
+33 dir multi minF 1 res [True] states 13 cross 0 T 2 OK
+33 dir single minF 1 res [True] states 29 cross 2 T 6 OK
+33 und multi minF 1 res [True] states 25 cross 1 T 5 OK
+33 und single minF 1 res [True] states 25 cross 1 T 5 OK
+34 dir multi minF 1 res [True] states 241 cross 11 T 14 OK
+34 und multi minF 1 res [True] states 283 cross 7 T 19 OK
+35 dir multi minF 1 res [True] states 25 cross 0 T 2 OK
+35 und multi minF 1 res [True] states 25 cross 0 T 2 OK
+36 dir multi minF 1 res [True] states 8 cross 0 T 2 OK
+36 dir single minF 1 res [True] states 16 cross 2 T 6 OK
+36 und multi minF 1 res [True] states 8 cross 0 T 2 OK
+36 und single minF 1 res [True] states 14 cross 1 T 5 OK
+37 dir multi minF 1 res [True] states 66 cross 2 T 6 OK
+37 und multi minF 1 res [True] states 94 cross 3 T 9 OK
+38 dir multi minF 1 res [True] states 2348 cross 64 T 31 OK
+38 und multi minF 1 res [True] states 2790 cross 53 T 41 OK
+39 dir multi minF 1 res [True] states 26 cross 0 T 2 OK
+39 dir single minF 1 res [True] states 72 cross 3 T 6 OK
+39 und multi minF 1 res [True] states 94 cross 2 T 9 OK
+39 und single minF 1 res [True] states 98 cross 2 T 9 OK
+stats {('dir', False): 40, ('dir', True): 10, ('und', False): 40, ('und', True): 10} bad 0

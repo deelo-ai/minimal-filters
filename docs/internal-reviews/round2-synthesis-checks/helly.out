@@ -1,0 +1,6 @@
+'subcube_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'hitting_le_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m5.996s
+user	0m4.328s
+sys	0m1.590s

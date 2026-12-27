@@ -1,0 +1,1 @@
+mode=permhole seed=12 tested=400 skipped=0 mismatches=0 maxorbit=56

@@ -1,0 +1,6 @@
+N=2 |Q|=15 words=8 letters=6 cells=15 kappa=3 minsep=3 lower(2sqrtN)=2.83 ceil-bound=3
+N=3 |Q|=31 words=18 letters=10 cells=31 kappa=3 minsep=4 lower(2sqrtN)=3.46 ceil-bound=4
+N=4 |Q|=53 words=32 letters=15 cells=53 kappa=3 minsep=4 lower(2sqrtN)=4.00 ceil-bound=4
+N=5 |Q|=81 words=50 letters=21 cells=81 kappa=3 minsep=5 lower(2sqrtN)=4.47 ceil-bound=5
+N=6 |Q|=115 words=72 letters=28 cells=115 kappa=3 minsep=5 lower(2sqrtN)=4.90 ceil-bound=5
+N=7 |Q|=155 words=98 letters=36 cells=155 kappa=3 minsep=6 lower(2sqrtN)=5.29 ceil-bound=6

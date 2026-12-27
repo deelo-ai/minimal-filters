@@ -1,0 +1,11 @@
+300 nR 3 |V| 112 k 59 HCT True SAT True family (True, 59) agree True 59.7s
+301 nR 2 |V| 98 k 59 HCT False SAT False family None agree True 50.7s
+302 nR 3 |V| 112 k 59 HCT True SAT True family (True, 59) agree True 64.3s
+303 nR 1 |V| 84 k 59 HCT False SAT False family None agree True 63.1s
+304 nR 1 |V| 84 k 59 HCT False SAT False family None agree True 46.3s
+305 nR 1 |V| 84 k 59 HCT True SAT True family (True, 59) agree True 48.9s
+306 nR 2 |V| 98 k 59 HCT False SAT False family None agree True 51.7s
+307 nR 3 |V| 112 k 59 HCT True SAT True family (True, 59) agree True 57.9s
+308 nR 1 |V| 84 k 59 HCT True SAT True family (True, 59) agree True 51.4s
+309 nR 1 |V| 84 k 59 HCT False SAT False family None agree True 49.6s
+{(True, True): 5, (False, True): 5}

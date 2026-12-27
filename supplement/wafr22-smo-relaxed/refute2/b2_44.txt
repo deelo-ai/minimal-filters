@@ -1,0 +1,11 @@
+0 [2, 2] univ True some single univ False (smo,sso,det)<=k (True, False, False) 1.0s 
+1 [2, 2] univ True some single univ False (smo,sso,det)<=k (True, False, False) 1.1s 
+2 [2, 2] univ True some single univ False (smo,sso,det)<=k (True, False, False) 1.1s 
+3 [2, 2] univ True some single univ False (smo,sso,det)<=k (True, False, False) 1.1s 
+4 [2, 2] univ True some single univ False (smo,sso,det)<=k (True, False, False) 1.1s 
+5 [2, 2] univ True some single univ False (smo,sso,det)<=k (True, False, False) 0.8s 
+6 [2, 2] univ True some single univ False (smo,sso,det)<=k (True, False, False) 0.7s 
+7 [2, 2] univ True some single univ False (smo,sso,det)<=k (True, False, False) 0.4s 
+8 [2, 2] univ True some single univ False (smo,sso,det)<=k (True, False, False) 0.4s 
+9 [2, 2] univ True some single univ False (smo,sso,det)<=k (True, False, False) 0.4s 
+SUMMARY (univ, single_univ, smo, sso, det): {(True, False, True, False, False): 10}

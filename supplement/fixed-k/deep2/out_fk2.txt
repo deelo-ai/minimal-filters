@@ -1,0 +1,2 @@
+trials 150 3-colourable 107 not 43 bad 0
+max |V| ratio binary/ternary-n: 13.142857142857142 example sizes (n,|V|,|Vbin|): [(2, 7, 15), (2, 8, 17), (3, 11, 27), (3, 13, 32), (7, 27, 75), (7, 33, 92)]

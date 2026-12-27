@@ -1,0 +1,4 @@
+0 H [(1, 1), (2, 1), (2, 2)] V [(1, 2), (2, 2)] t0 1 |K|greedy 80 k 83 tileable True SAT True agree True 130.0s
+1 H [(1, 1), (1, 2), (2, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 2 |K|greedy 80 k 83 tileable True SAT True agree True 119.9s
+2 H [(1, 1), (2, 1), (2, 2)] V [(1, 2), (2, 1)] t0 2 |K|greedy 80 k 83 tileable True SAT True agree True 84.5s
+3 H [] V [] t0 1 |K|greedy 80 k 83 tileable False SAT False agree True 92.4s

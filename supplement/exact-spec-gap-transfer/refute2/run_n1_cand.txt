@@ -1,0 +1,15 @@
+0 m 14 d 2 |F| 39 K 8 tiling False h 10 tau* 8.25 h/K 1.25 tau/K 1.0312 cheat True OK
+1 m 27 d 4 |F| 102 K 16 tiling False h 17 tau* 16.0 h/K 1.0625 tau/K 1.0 cheat True OK
+2 m 27 d 4 |F| 92 K 16 tiling True h 16 tau* 16.0 h/K 1.0 tau/K 1.0 cheat True OK
+3 m 14 d 1 |F| 34 K 8 tiling False h 10 tau* 9.0 h/K 1.25 tau/K 1.125 cheat True OK
+4 m 27 d 4 |F| 76 K 16 tiling True h 16 tau* 16.0 h/K 1.0 tau/K 1.0 cheat True OK
+5 m 14 d 2 |F| 37 K 8 tiling False h 10 tau* 8.25 h/K 1.25 tau/K 1.0312 cheat True OK
+6 m 14 d 2 |F| 31 K 8 tiling True h 8 tau* 8.0 h/K 1.0 tau/K 1.0 cheat True OK
+7 m 14 d 2 |F| 39 K 8 tiling False h 9 tau* 8.25 h/K 1.125 tau/K 1.0312 cheat True OK
+8 m 27 d 3 |F| 70 K 16 tiling True h 16 tau* 16.0 h/K 1.0 tau/K 1.0 cheat True OK
+9 m 14 d 1 |F| 32 K 8 tiling True h 8 tau* 8.0 h/K 1.0 tau/K 1.0 cheat True OK
+10 m 27 d 3 |F| 88 K 16 tiling False h 18 tau* 16.0 h/K 1.125 tau/K 1.0 cheat True OK
+11 m 27 d 3 |F| 90 K 16 tiling False h 18 tau* 16.0 h/K 1.125 tau/K 1.0 cheat True OK
+12 m 27 d 4 |F| 72 K 16 tiling True h 16 tau* 16.0 h/K 1.0 tau/K 1.0 cheat True OK
+13 m 14 d 2 |F| 39 K 8 tiling False h 10 tau* 8.25 h/K 1.25 tau/K 1.0312 cheat True OK
+14 m 27 d 4 |F| 88 K 16 tiling True h 16 tau* 16.0 h/K 1.0 tau/K 1.0 cheat True OK

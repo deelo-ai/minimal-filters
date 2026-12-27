@@ -1,0 +1,35 @@
+== gap-lp weight_class b N2 (fresh seed 7)
+exit 0
+part b seed=7 N=2: instances 200, with bad address 40, violations 0, max mu without bad address 0.5
+== gap-lp wildcard full seed 9
+exit 0
+it=27 N=2 A=4 B=4 m=14 |fam|=35 h=9 2A+tau_min=9
+it=28 N=2 A=4 B=4 m=14 |fam|=32 h=8 2A+tau_min=8
+it=29 N=2 A=4 B=4 m=14 |fam|=36 h=8 2A+tau_min=8
+SUMMARY {'ok': 30, 'gap>0': 15, 'unhittable': 0} max extra 2
+== gap-lp verify CA70
+N=70 k=10 t=5 uncovered t-sets=0 -> CA: True
+== gap-lc compactfam 5
+exit 0
+n=2 |V|=11 letters=11 cells=15 kappa=3 no_2_state_sep=True explicit_3_state_DFA_separates=True t=0.0s
+n=3 |V|=15 letters=22 cells=35 kappa=3 no_3_state_sep=True explicit_4_state_DFA_separates=True t=0.0s
+n=4 |V|=19 letters=37 cells=91 kappa=3 no_4_state_sep=True explicit_5_state_DFA_separates=True t=0.1s
+n=5 |V|=23 letters=56 cells=255 kappa=3 no_5_state_sep=True explicit_6_state_DFA_separates=True t=0.8s
+== rev-polyk certcheck seed 41
+exit 0
+oneway 41 150 {'pairs': 150, 'nonsim': 125, 'comp_certs': 296, 'comp_fail': 0, 'rand_certs': 900, 'rand_acc': 287, 'sound_fail': 0, 'word_fail': 0, 'word_checked': 279, 'nonmember_tried': 70, 'maxorder': 362880}
+== sso-r1 par2 rest/full
+ k 16 False it 3 2s
+ k 17 True it 4 4s
+ indep check (True, True, True, True)
+ k 16 False it 2 2s
+ k 17 False it 3 4s
+ k 18 True it 5 10s
+ indep check (True, True, True, True)
+== gap-closure nolo K2,C4
+  k 3 False
+  k 4 True
+K2 free(lo=1) chi_f=2.00 sep(A)=2 chi(G*G)=4 sep(D2)=4 P(c)ok=True P(b)ok=True 0.8s
+  k 3 False
+  k 4 True
+C4 free(lo=1) chi_f=2.00 sep(A)=2 chi(G*G)=4 sep(D2)=4 P(c)ok=True P(b)ok=True 3.0s

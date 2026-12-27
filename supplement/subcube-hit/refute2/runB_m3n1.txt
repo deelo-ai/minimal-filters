@@ -1,0 +1,8 @@
+['10*', '110'] h 2 T 3 Pmax 40 |V| 53 cells 20 min 10 P 2 ok 0.2s
+['*11', '0*0'] h 2 T 3 Pmax 40 |V| 53 cells 21 min 10 P 2 ok 0.2s
+['00*'] h 1 T 3 Pmax 40 |V| 38 cells 15 min 6 P 1 ok 0.1s
+['**1', '0*1'] h 1 T 3 Pmax 40 |V| 53 cells 21 min 6 P 1 ok 0.1s
+['*0*', '110'] h 2 T 3 Pmax 40 |V| 53 cells 21 min 10 P 2 ok 0.2s
+['11*'] h 1 T 3 Pmax 40 |V| 38 cells 15 min 6 P 1 ok 0.0s
+['*00', '1*0', '11*', '110'] h 2 T 3 Pmax 40 |V| 83 cells 30 min 10 P 2 ok 0.3s
+['***', '110'] h 1 T 3 Pmax 40 |V| 53 cells 18 min 6 P 1 ok 0.0s

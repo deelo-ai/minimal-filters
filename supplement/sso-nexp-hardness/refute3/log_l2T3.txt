@@ -1,0 +1,12 @@
+2 3 2 0.4 0.4 300 82 47 SSO True fool True HCT True fam (True, 47) SAT@k True 36.8s
+2 3 1 0.25 0 301 67 47 SSO True fool None HCT True fam (True, 47) SAT@k True 31.7s
+2 3 1 0.25 0.2 302 67 47 SSO True fool None HCT True fam (True, 47) SAT@k True 38.7s
+2 3 2 0.6 0.2 303 82 47 SSO True fool True HCT False fam None SAT@k False 46.4s
+2 3 2 0.25 0 304 82 47 SSO True fool None HCT True fam (True, 47) SAT@k True 44.8s
+2 3 1 0.1 0.2 305 67 47 SSO True fool None HCT True fam (True, 47) SAT@k True 25.6s
+2 3 2 0.6 0.2 306 82 47 SSO True fool True HCT False fam None SAT@k False 23.0s
+2 3 1 0.4 0.2 307 67 47 SSO True fool None HCT False fam None SAT@k False 13.3s
+2 3 2 0.25 0 308 82 47 SSO True fool None HCT True fam (True, 47) SAT@k True 21.5s
+2 3 1 0.6 0.2 309 67 47 SSO True fool True HCT True fam (True, 47) SAT@k True 14.9s
+2 3 2 0.1 0.2 310 82 47 SSO True fool None HCT False fam None SAT@k False 14.3s
+2 3 1 0.25 0.2 311 67 47 SSO True fool None HCT True fam (True, 47) SAT@k True 11.6s

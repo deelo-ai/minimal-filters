@@ -1,0 +1,29 @@
+== all:unambiguous+AND+all:separating+AND+all:automata
+  2109.09155v2 Lower Bounds for Unambiguous Automata via Communication Complexity
+  1910.02164v1 Unambiguous separators for tropical tree automata
+  2307.11483v1 On the Succinctness of Good-for-MDPs Automata
+  2202.07629v5 On Good-for-MDPs Automata
+  1303.5956v2 Effective Characterizations of Simple Fragments of Temporal Logic Using Carton--Michel Automata
+  1304.6734v1 Separating regular languages by piecewise testable and unambiguous languages
+  2111.05000v1 Behavioral Strengths and Weaknesses of Various Models of Limited Automata
+  2205.12703v4 All about unambiguous polynomial closure
+  2609.26047v2 Recognizable Picture Languages: Separating UREC from coUREC via Communication Complexity
+  2611.33838v1 Higher-Dimensional Automata in Geometric Logic
+  1610.07175v2 Not All Multi-Valued Partial CFL Functions Are Refined by Single-Valued Functions
+  2612.32138v1 d-DNNF is Not Polynomially Closed Under Negation
+  1911.05672v2 Resolvable Ambiguity
+== all:%22don%27t+care%22+AND+all:automata+AND+all:minimization
+  2211.08787v6 On Minimization and Learning of Deterministic $ω$-Automata in the Presence of Don't Care Words
+  2405.18871v1 DFAMiner: Mining minimal separating DFAs from labelled samples
+  1409.2398v1 A Parameterized Study of Maximum Generalized Pattern Matching Problems
+== all:unambiguous+AND+all:DFA+AND+all:NEXPTIME
+== all:%22minimal+separating%22+AND+all:automaton
+== all:%22separating+DFA%22
+  2405.18871v1 DFAMiner: Mining minimal separating DFAs from labelled samples
+  2605.15294v1 An $L^{\#}$ Based Algorithm for Active Learning of Minimal Separating Automata
+  2411.08815v2 Learning real-time one-counter automata using polynomially many queries
+  1706.07982v2 The nature of three-body interactions in DFT: exchange and polarization effects
+== all:unambiguous+AND+all:%22minimal+DFA%22+AND+all:complexity
+  1907.12713v1 Lecture Notes on Automata, Languages, and Grammars
+== all:%22incompletely+specified%22+AND+all:automata
+  2206.10228v1 Effective Reductions of Mealy Machines

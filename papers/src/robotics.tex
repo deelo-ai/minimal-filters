@@ -1,0 +1,1772 @@
+\documentclass[10pt]{article}
+\usepackage[margin=1in,top=0.8in,bottom=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[final]{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[hyphens]{url}
+\definecolor{linkblue}{RGB}{20,60,140}
+\usepackage[colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue]{hyperref}
+\hypersetup{pdftitle={What does a minimal estimator cost? Semantics, aliasing and certified minimisation of combinatorial filters on real buildings}}
+
+\setlist{itemsep=1pt,topsep=3pt}
+\emergencystretch=2em
+\setlength{\textfloatsep}{12pt plus 2pt minus 4pt}
+\makeatletter
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{2.0ex \@plus 1ex \@minus .2ex}%
+  {-1em}{\normalfont\normalsize\bfseries}}
+\makeatother
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{observation}[theorem]{Observation}
+
+% status line printed under a statement
+\newcommand{\status}[1]{\par\smallskip\noindent{\small\textsf{Status.} #1}\par\smallskip}
+
+\newcommand{\cls}[1]{\mathsf{#1}}
+\newcommand{\NEXP}{\cls{NEXP}}
+\newcommand{\PSPACE}{\cls{PSPACE}}
+\newcommand{\NP}{\cls{NP}}
+\newcommand{\coNP}{\cls{coNP}}
+\newcommand{\Ptime}{\cls{P}}
+\newcommand{\SigmaTwo}{\Sigma_2^{\mathsf p}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\post}{\mathrm{post}}
+\newcommand{\Udet}{U_{\det}}
+\newcommand{\LI}{L}
+\newcommand{\Lst}{L_{\mathrm{st}}}
+\newcommand{\fm}[1]{\mathrm{fm}(\mathrm{df}\!\to\!\mathrm{#1})}
+\newcommand{\Rone}{\textup{R1}}
+\newcommand{\Rtwo}{\textup{R2}}
+\newcommand{\sym}[1]{\mathtt{#1}}
+% paths into the supplement folder of the repository
+\newcommand{\supp}[1]{\path{supplement/#1}}
+\Urlmuskip=0mu plus 2mu
+
+\definecolor{fred}{RGB}{214,69,65}
+\definecolor{fblue}{RGB}{52,120,198}
+\definecolor{fgrey}{RGB}{120,120,120}
+\tikzset{
+  >={Stealth[length=2mm]},
+  room/.style={draw,rounded corners=2pt,minimum width=11mm,minimum height=8mm,font=\small,fill=fblue!8},
+  vtx/.style={circle,draw,minimum size=6.5mm,inner sep=0pt,font=\small,line width=0.6pt},
+  el/.style={font=\scriptsize,inner sep=1pt},
+}
+
+\title{What does a minimal estimator cost?\\[3pt]
+\large Semantics, aliasing and certified minimisation of combinatorial filters on real buildings}
+\author{Dylan Lowry\thanks{I used Claude (Anthropic) for all of this work: it did the research and wrote the proofs, code and text, acting as a
+research team. Proofs were cross-checked by separate AI agents of the same model family that had not written them
+(\emph{checking agents}), by computation on
+small instances, and partly in Lean~4. No human expert has checked it. Code, data derived by us, logs and Lean
+sources are in the accompanying repository; file paths in this paper are relative to its root.
+Appendix~\ref{app:status} gives the verification status of every numbered result and
+Appendix~\ref{app:repro} the commands that reproduce the computations.}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Minimising a deterministic combinatorial filter by a possibly nondeterministic one under union semantics
+(Zhang and Shell's problem $\fm{smo}$) is $\PSPACE$-complete under both readings of their output-simulation
+definition. On 20 annotated building maps and 1,000 HouseExpo floor plans, certified minimal deterministic
+estimators save only about one bit of memory over the belief tracker, and for unique doorway beams they are
+given by a closed form: in a connected building, $n$ states suffice exactly when the room graph has no
+triangle.
+
+The $\PSPACE$-hardness proof covers the smo half of Zhang and Shell's Theorem~2, whose published proof shows
+only that checking a given candidate is hard. Under the relaxed reading it holds even when every colour set is
+a singleton. For the string-single-output half ($\fm{sso}$) we show why exact-budget reductions of the known
+kind collapse to a deterministic, $\NP$ question; its complexity remains open.
+
+We then ask how aliasing in robot worlds changes the picture. When every motion is a partial injection (no
+two same-labelled gates enter a region; dead ends allowed), checking a candidate estimator is in $\coNP$ via
+group-theoretic certificates, and deciding whether a $k$-state estimator exists ($k$ in unary) is in
+$\SigmaTwo$. One-state estimation is then $\coNP$-complete, whereas with entry aliasing it is
+$\PSPACE$-complete. In permutation worlds the optimal estimators are coset automata of least index. With
+budgets written in binary, reversible alias-free beam worlds are $\NEXP$-complete; the corrected proof of
+this result has not been re-checked by an independent checking agent.
+
+The core of the triangle-free characterisation is checked in Lean. We also give the exact
+value for every partially instrumented building in which no three zones are pairwise joined by beams, and for
+the localisation-status reporter. The certified minima (8 of the 20 maps are laser scans) agree with these
+closed forms. For unique beams in connected buildings there is no saving over the given $n$-vertex filter. A
+random-rewiring control, under a crude degree-preserving null model, suggests that the ease of certification
+comes from the sensing models and instance sizes rather than from building topology. No robot was run and no
+sensor noise is modelled. Every result is stated with its verification status.
+\end{abstract}
+
+\clearpage
+\tableofcontents
+
+%======================================================================
+\section{Introduction}\label{sec:intro}
+
+A \emph{combinatorial filter} is a finite transition system that turns a stream of discrete sensor
+observations into an output: a room, a yes/no answer, a localisation status~\cite{LaV10,TCBCL14,OS17}. When
+the world model is nondeterministic, for instance because the start pose is unknown or because two beams
+carry the same label, the natural estimator is the \emph{belief tracker}: it stores the set of world states
+consistent with the history. Zhang and Shell~\cite{ZS22,ZS22b} observed that \emph{union semantics}, under
+which any colour of any consistent state is an admissible answer, allows estimators far smaller than the
+tracker, and asked what it costs to find a smallest one.
+
+Zhang and Shell asked whether their decision problem PFDM-DEC lies in $\PSPACE$~\cite{ZS22}. The companion
+paper~\cite{CompanionI} answers this: with the budget $k$ polynomially bounded it is $\PSPACE$-complete, and
+with $k$ in binary it is $\NEXP$-complete, so it lies in $\PSPACE$ if and only if $\PSPACE=\NEXP$. This
+paper is the robotics-facing half of the project. It asks three things: what Zhang and Shell's minimisation
+problems mean and how hard they are; how aliasing and reversibility in robot worlds change that complexity;
+and how large minimal estimators are on real buildings.
+
+We use Zhang and Shell's names for the problems~\cite{ZS22b}: the input filter is deterministic (df), and the
+minimiser is either an arbitrary nondeterministic filter ($\fm{smo}$) or a \emph{string-single-output} one
+($\fm{sso}$). Their definition of output simulation has a literal reading, \Rtwo, and a relaxed reading,
+\Rone, which is the convention of O'Kane and Shell~\cite{OS17} (Section~\ref{sec:sem}).
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{scope}
+\node[room] (a) at (0,0) {$a$};
+\node[room] (b) at (2.2,0) {$b$};
+\node[room] (c) at (1.1,1.6) {$c$};
+\node[room] (d) at (4.4,0) {$d$};
+\draw (a) -- (b) (a) -- (c) (b) -- (c) (b) -- (d);
+\foreach \u/\v/\l/\side in {a/b/1/below, a/c/2/left, b/c/3/right, b/d/4/below}{
+  \path (\u) -- (\v) coordinate[pos=0.5] (m);
+  \draw[very thick,fred] ($(m)!0.3cm!90:(\v)$) -- ($(m)!0.3cm!-90:(\v)$);
+  \node[font=\scriptsize,\side=5pt] at (m) {$\l$};
+}
+\node[font=\small] at (2.2,-1.0) {(a) rooms and identity beams};
+\end{scope}
+\begin{scope}[xshift=7.6cm]
+\node[vtx] (A) at (0,0) {$a$};
+\node[vtx] (B) at (2.0,0) {$b$};
+\node[vtx] (Cc) at (1.0,1.5) {$c$};
+\node[vtx] (D) at (4.0,0) {$d$};
+\draw[<->] (A) -- node[el,below]{$1$} (B);
+\draw[<->] (A) -- node[el,left]{$2$} (Cc);
+\draw[<->] (B) -- node[el,right]{$3$} (Cc);
+\draw[<->] (B) -- node[el,below]{$4$} (D);
+\node[font=\small,align=center] at (2.0,-1.0) {(b) the filter $F_{\mathrm{id}}$: all vertices initial,\\ colour of $x$ is $\{x\}$};
+\end{scope}
+\end{tikzpicture}
+\caption[Running example]{Running example. (a) Four rooms with a unique beam in each doorway; the start room is
+unknown. After beam~$1$ the belief is $\{a,b\}$; after $1\,4$ it is $\{d\}$. (b) The derived filter
+$F_{\mathrm{id}}$. The belief tracker has 9 states; the smallest deterministic estimator has $\Udet=6=n+2$
+(Theorem~\ref{thm:id1} gives $5\le\Udet\le 8$). Walling up door~$2$ removes the triangle $a,b,c$ and gives
+$\Udet=n=4$. Keeping door~$2$ but removing its beam merges $a$ and $c$ into one zone and gives $\Udet=3$
+(Corollary~\ref{cor:partial}). Exact values from the repository's SAT minimiser; the first two are printed
+by \path{papers/src/fig/example_fig1.py}.}
+\label{fig:example}
+\end{figure}
+\paragraph{A running example.} Figure~\ref{fig:example} shows four rooms with a unique beam in each doorway.
+The start room is unknown, and after each crossing the robot must name a room it could be in. The belief
+tracker needs 9 states: the initial belief, the four adjacent pairs and the four singletons. The given filter
+has only 4 vertices, but it is nondeterministic. The smallest deterministic estimator needs 6 states. If
+door~$2$ is walled up, the triangle $a,b,c$ disappears and 4 states suffice; if door~$2$ is kept but its beam
+is removed, 3 suffice. Section~\ref{sec:idbeams} explains all three numbers: triangles are what cost states
+(Example~\ref{ex:triangle} works through the details).
+
+\paragraph{Contributions.} Table~\ref{tab:summary} lists the main results, grouped by question; the last
+column says how each relates to prior work. Appendix~\ref{app:status} gives the full verification record,
+including the counts of computational checks.
+
+\begin{table}[p]
+\centering\footnotesize
+\caption{Main results. ``Lean core'' means that the stated lemmas are proved in Lean~4 with Mathlib, while
+the assembly of the theorem is a paper proof. Details are in Appendix~\ref{app:status}.}\label{tab:summary}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.05cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.3cm} >{\raggedright\arraybackslash}p{3.0cm}@{}}
+\toprule
+Result & Statement & Verification & Prior work\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{What output simulation means (Section~\ref{sec:sem})}}\\
+Thm~\ref{thm:P}, \ref{thm:T1} & $\fm{smo}$ is $\PSPACE$-complete under \Rtwo{} and under \Rone & paper; Lean core; computation & possible overlap with~\cite{MPR15,MPR17} (Rem.~\ref{rem:MPR})\\
+Thm~\ref{thm:A} & the same under \Rone{} with singleton colour sets & paper; computation (thin on the NO side) & as above\\
+Prop.~\ref{prop:B2}, Thm~\ref{thm:probe} & for $\fm{sso}$, exact-budget reductions whose fooling pairs are colour- or probe-separated collapse to an $\NP$ question & Lean core & --\\
+Problem~\ref{prob:sso} & $\fm{sso}$ under \Rone: open between $\NP$ and $\PSPACE$ & -- & --\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Aliasing and reversibility (Sections~\ref{sec:beam} and~\ref{sec:alias})}}\\
+Thm~\ref{thm:universal}, Cor.~\ref{cor:transfer} & every filter is a planar beam world with the same minimum; hence $\PSPACE$-c.\ for fixed $k$, $\NEXP$-c.\ for binary $k$ & paper; computation & $\PSPACE$ part essentially in~\cite{ZS22}; $\NEXP$ part from~\cite{CompanionI}\\
+Thm~\ref{thm:R} & one-state estimation: classification by aliasing and one-way/two-way motion & paper; Lean (probing lemma); computation & --\\
+Thm~\ref{thm:V}, Cor.~\ref{cor:sigma2}--\ref{cor:C2} & injective worlds: verification in $\coNP$; $k$ in unary in $\SigmaTwo$; $k=1$ $\coNP$-complete; acyclic dock components in $\Ptime$ & paper; generic Lean lemmas; certificate checker & group lemma classical; $\NP$-hardness on trees in~\cite{SMRO17}\\
+Thm~\ref{thm:G} & permutation worlds: least-index coherent coset automata are optimal & paper; computation & --\\
+Thm~\ref{thm:B} & reversible alias-free worlds, binary $k$: $\NEXP$-complete & paper (corrected; \textbf{not re-checked by a checking agent}); computation & relies on~\cite{CompanionI}\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Closed forms (Sections~\ref{sec:corr} and~\ref{sec:idbeams})}}\\
+Thm~\ref{thm:C}, Prop.~\ref{prop:Cstar} & monotone corridors need at most $2^{n-1}$ states; tight for $n\le 28$ and $n=30$ & paper; computer-assisted (one uncertified C program for $n\ge 20$) & --\\
+Thm~\ref{thm:ring} & a two-letter ring needs $2^n-1$ states & paper; Lean (arithmetic); SAT for $n\le 6$ & --\\
+Thm~\ref{thm:offices} & corridors with offices and anonymous detectors: minimum 1, 2 or 3 & paper; Lean (parts 1--2); exhaustive and random checks & --\\
+Thm~\ref{thm:id1}, \ref{thm:id3}, Cor.~\ref{cor:partial} & unique beams: $\Udet=n$ iff triangle-free (connected); any multigraph; partial instrumentation & Lean (all but the upper bound $n+t+1$); computation & elementary\\
+Thm~\ref{thm:L} & localisation-status reporter: $\Lst=N_3+\chi'_s(G_3)+1$ & paper; computation & lower bound by the method of~\cite{OS17}\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Real buildings (Section~\ref{sec:data})}}\\
+Sec.~\ref{sec:data} & certified minima on 20 ipa maps and 1,000 HouseExpo plans; saving about one bit over the tracker; none over the given filter for unique beams; rewiring control & DRAT proofs and an independent checker & none found in the filter literature we could read\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{How the results were checked.} For each statement we say how it was verified: a paper proof, a
+Lean~4 proof of some lemmas, computation on small instances, or a computer-assisted proof. Several
+computations were repeated by \emph{independent re-implementations}: code written separately, without shared
+imports, by checking agents asked to find errors; we report their counts separately from our own.
+
+\paragraph{Scope and caveats.}
+\begin{itemize}
+\item No human expert has checked any proof. The $\NEXP$-completeness of reversible worlds
+  (Theorem~\ref{thm:B}) has a corrected proof that no independent checking agent has re-checked.
+\item Lean certifies the stated lemmas and the correctness of explicit constructions. It does not certify that
+  a construction is a reduction, and it does not certify the complexity statements.
+\item We could not read the full text of Moreira, Pighizzini and Reis~\cite{MPR15,MPR17}; Section~\ref{sec:sem}
+  may overlap with it (Remark~\ref{rem:MPR}).
+\item The quantity minimised in our experiments is the size of a smallest \emph{deterministic} estimator,
+  $\Udet$. Zhang and Shell also consider nondeterministic output filters; their minimum is at most the size
+  of the given filter (Remark~\ref{rem:nondet}).
+\item The practical saving we measure is small: about one bit of memory over the belief tracker, and for
+  unique beams in connected buildings none over the given filter.
+\item There are no robot runs and no sensor noise. Eight of the twenty ipa maps are laser scans; the other
+  twelve, and all HouseExpo plans, are drawn plans.
+\item The hardness results with binary budgets live in a regime where optimal estimators are exponentially
+  larger than the world.
+\item The closed-form theorems are elementary. Their value is that they are exact and explain the data.
+\end{itemize}
+
+\paragraph{Related work.}
+Combinatorial filters and their minimisation go back to LaValle's information-space
+view~\cite{LaV10} and to beam-based filters~\cite{TCBCL14}. O'Kane and Shell proved deterministic
+filter minimisation $\NP$-hard by a colouring reduction~\cite{OS17}; Saberifar, Mohades, Razzazi and
+O'Kane studied special cases (including hardness on trees), approximation and fixed-parameter
+tractability~\cite{SMRO17} and compared naive and reduced filters on synthetic beam worlds~\cite{SMRO17b}.
+Saberifar, Ghasemlou, O'Kane and Shell studied set-labelled filters and sensor
+transformations~\cite{SGOS16} and a language-theoretic foundation for planning and filtering~\cite{SGOS18}.
+Rahmani and O'Kane gave integer linear programming formulations of filter minimisation~\cite{RO20} and
+compared equivalence notions for state-space minimisation~\cite{RO21}; Zhang, Rahmani, Shell and O'Kane
+accelerated filter reduction through constraints~\cite{ZRSO21}. Zhang and Shell introduced cover
+filters~\cite{ZS21}, nondeterministic filters with union semantics~\cite{ZS22}, nondeterministic output
+filters and the string-single-output class~\cite{ZS22b}, and gave an efficiently minimisable class and a
+fixed-parameter algorithm for filter reduction~\cite{ZS23,ZS24}. The state reduction of incompletely
+specified machines goes back to Paull and Unger~\cite{PU59} and was proved $\NP$-complete by
+Pfleeger~\cite{Pfl73}. Moreira, Pighizzini and Reis~\cite{MPR15,MPR17} study optimal state reductions of
+automata with partially specified behaviours (don't-care automata). We have not been able to read their full
+text. Their results may overlap with Section~\ref{sec:sem} (Remark~\ref{rem:MPR}) and with the
+$\NEXP$-hardness results of~\cite{CompanionI}, which we use in Theorem~\ref{thm:B}; this should be checked
+against the full text.
+Group-theoretic tools used in Section~\ref{sec:alias} are classical: Schreier--Sims~\cite{Sims70,FHL80}
+and the theory of strongly connected classes of transformation semigroups~\cite{LM90,LPRR98,LPRR02}.
+For the ``all tokens alive'' counterpart of our verification problem, intersection non-emptiness of inverse
+automata is $\PSPACE$-complete even with two states~\cite{FSTW25}. We found no prior certified minimal
+estimators on public annotated building maps in the arXiv filter literature we could read; we do not claim
+more than that.
+
+%======================================================================
+\section{Filters, estimators and minimisation}\label{sec:prelim}
+
+We use the definitions of~\cite{ZS22,ZS22b}.
+
+\begin{definition}[filter]\label{def:filter}
+A \emph{filter} is $F=(V,V_0,Y,\tau,C,c)$ with finite vertex set $V$, initial vertices $V_0\subseteq V$,
+observations $Y$, transitions $\tau:V\times V\to 2^Y$ (write $u\xrightarrow{y}v$ when $y\in\tau(u,v)$; equivalently $\tau\subseteq V\times Y\times V$, as
+in~\cite{CompanionI}),
+colours $C$ and $c:V\to 2^C\setminus\{\emptyset\}$. For $S\subseteq V$ let
+$\post(S,y)=\{v:\exists u\in S,\ u\xrightarrow{y}v\}$, and for strings $V_F(\eps)=V_0$,
+$V_F(sy)=\post(V_F(s),y)$. The \emph{language} is $\LI(F)=\{s:V_F(s)\ne\emptyset\}$; it is prefix-closed.
+The sets $V_F(s)$, $s\in L(F)$, are the \emph{information states} (beliefs). Under \emph{union semantics}
+the output of $s$ is $C(F,s)=\bigcup_{v\in V_F(s)}c(v)$. $F$ is \emph{deterministic} if $|V_0|=1$ and
+every vertex has at most one $y$-successor for every $y$.
+\end{definition}
+
+The \emph{belief tracker} of $F$ is its subset construction restricted to reachable non-empty beliefs;
+\emph{reach} denotes the number of its states. An \emph{estimator} for $F$ is a complete deterministic
+automaton $D=(Q,q_0,\delta,\mathrm{out})$ over $Y$ with one output colour per state.
+
+\begin{definition}[valid estimator; $\Udet$]\label{def:udet}
+$D$ is \emph{valid} for $F$ if $\mathrm{out}(\delta(q_0,s))\in C(F,s)$ for every $s\in L(F)$. We write
+$\Udet(F)$, or $\min(F)$, for the least number of states of a valid estimator. The decision problem ``is
+$\min(F)\le k$?'' is PFDM-DEC of~\cite{ZS22}.
+\end{definition}
+
+A valid estimator is exactly a deterministic filter that output simulates $F$ in the sense
+of~\cite{ZS22} (for deterministic filters, language inclusion and colour inclusion on $L(F)$ say that
+$\delta(q_0,s)$ is defined with an admissible colour). Strings outside $L(F)$ impose nothing
+(``crash freedom''), and after $s$ any colour of $C(F,s)$ may be reported (``union freedom''). For a
+deterministic filter we write $F=(Q,q_0,Y,\delta,C,c)$, with a partial transition function $\delta$.
+
+\begin{remark}[nondeterministic minimisers]\label{rem:nondet}
+Zhang and Shell also allow the \emph{output} filter to be nondeterministic~\cite{ZS22,ZS22b}. Every filter
+output simulates itself, so their nondeterministic minimum never exceeds $|V|$. A nondeterministic
+estimator, however, can only be run by tracking subsets of its vertices. In this paper ``estimator''
+means a deterministic estimator unless we say otherwise, and $\Udet$ is the deterministic minimum.
+\end{remark}
+
+Two string families give lower bounds. Two information states $S,T$ are \emph{incompatible} if some $w$
+has $Sw,Tw$ non-empty and $C(Sw)\cap C(Tw)=\emptyset$ (writing $Sw=\post(S,w)$). A valid estimator sends
+incompatible information states to different states. Hence:
+
+\begin{lemma}[clique bound; standard~\cite{OS17,SMRO17}]\label{lem:clique}
+If $s_1,\dots,s_m\in L(F)$ reach pairwise incompatible information states, then $\min(F)\ge m$. In
+particular, pairwise colour-disjoint reachable beliefs (witness $w=\eps$) give a lower bound.
+\end{lemma}
+
+\begin{example}[the running example]\label{ex:triangle}
+In Figure~\ref{fig:example} the start room is unknown and the robot reports a room consistent with the
+beams it has crossed. The belief tracker has $1+P+n=1+4+4=9$ states (the initial belief, the four adjacent
+pairs and the four singletons). Theorem~\ref{thm:id1} gives $n+1=5\le \Udet\le n+t+1=8$, where $t=3$ is the
+number of adjacent pairs lying in a triangle. The exact value is $6$. For the triangle $K_3$ alone the
+tracker has $7$ states and $\Udet=5$.
+\end{example}
+
+%======================================================================
+\section{What output simulation means, and the complexity of \texorpdfstring{$\fm{smo}$}{fm(df->smo)}}\label{sec:sem}
+
+\subsection{Two readings of Definition~3 of Zhang and Shell}
+
+Zhang and Shell~\cite[Def.~3]{ZS22b} define: $F'$ \emph{output simulates} $F$ if (1)~$L(F)\subseteq
+L(F')$ and (2)~$C(F',s)\subseteq C(F,s)$. The quantifier over $s$ in~(2) is not written.
+\begin{description}[leftmargin=1.3em]
+\item[\Rone{} (relaxed reading).] (2) is required only for $s\in L(F)$. This is the convention of
+  O'Kane--Shell~\cite{OS17} and of Definition~\ref{def:udet}.
+\item[\Rtwo{} (literal reading).] (2) holds for every string $s$. For $s\notin L(F)$ we have
+  $C(F,s)=\emptyset$, and since every vertex carries a non-empty colour set, (2) forces $s\notin L(F')$.
+  So \Rtwo{} means $L(F')=L(F)$ together with colour inclusion.
+\end{description}
+They study three problems for a deterministic input filter $F$~\cite[\S3.3]{ZS22b}: $\fm{df}$ (the
+minimiser is deterministic), $\fm{sso}$ (the minimiser must be \emph{string single-output},
+$|C(F',s)|=1$ for all $s\in L(F')$~\cite[Def.~4]{ZS22b}), and $\fm{smo}$ (the minimiser may be any
+nondeterministic filter). Their Theorem~2 states that $\fm{sso}$ and $\fm{smo}$ are $\PSPACE$-complete. Its
+hardness part, Lemma~9 there, reduces NFA universality to the question whether a \emph{given} candidate
+$F'$ output simulates $F$. This shows that checking a candidate is $\PSPACE$-hard; it does not show that
+deciding whether some small simulator exists is hard.
+
+\begin{observation}\label{obs:readings}
+The example filter $F_{\mathrm{nd}}$ of~\cite[\S3]{ZS22b} processes strings (``da'' and ``ea'') that the
+input filter does not, so it violates \Rtwo. So the examples of~\cite{ZS22b} are consistent with \Rone{}
+but not with the literal reading \Rtwo. We treat both.
+\end{observation}
+\status{a text comparison with arXiv:2204.00184; not a mathematical claim beyond the definitions.}
+
+Throughout this section $F=(Q,q_0,Y,\delta,C,c)$ is deterministic, and $\delta(s)$
+denotes the state reached by $s$. For a vertex $u$ of a simulator $F'$ let
+$Q(u)=\{\delta(s): s\in L(F),\ u\in V_{F'}(s)\}$ (the input states that $u$ ``hosts'').
+
+\begin{lemma}[saturation]\label{lem:sat}
+Let $\mathcal U$ be a family of subsets of $Q$. Let $N_{\mathcal U}$ be the filter whose vertices are the
+members and whose initial vertices are the members containing $q_0$, in which member $U$ outputs a colour in
+$\bigcap_{q\in U}c(q)$, and with an edge $U\xrightarrow{a}W$ iff $\emptyset\ne U\cdot a\subseteq W$
+(under \Rtwo{} additionally $\delta(q,a)$ must be defined for every $q\in U$). Call $\mathcal U$
+\emph{colour-consistent} if all these intersections are non-empty. If $F'$ simulates $F$, then
+$\{Q(u)\}$ is such a family and $N_{\{Q(u)\}}$ simulates $F$. Conversely, if $\mathcal U$ is
+colour-consistent and $N_{\mathcal U}$ is non-empty on every $s\in L(F)$, then $N_{\mathcal U}$
+simulates $F$. So the nondeterministic minimum is the least size of a colour-consistent family whose
+saturated filter survives on $L(F)$.
+\end{lemma}
+\begin{proof}
+If $U\in V_N(s)$ then $\delta(s)$ is defined and lies in $U$ (induction on $s$), which gives
+compatibility; survival on $L(F)$ gives $L(F)\subseteq L(N_{\mathcal U})$. Under \Rtwo{} every edge
+$U\xrightarrow{a}W$ needs $\delta(q,a)$ defined for all $q\in U$, in particular for $q=\delta(s)$, so also
+$L(N_{\mathcal U})\subseteq L(F)$. Conversely every edge $u\xrightarrow{a}w$ of $F'$ used by a run on $L(F)$ satisfies
+$Q(u)\cdot a\subseteq Q(w)$ (the \emph{step} property), and $c'(u)\subseteq\bigcap_{q\in Q(u)}c(q)$
+(\emph{colour\_sub}).
+\end{proof}
+\status{paper proof (\supp{wafr22-smo-literal/README.md} \S1).}
+
+\subsection{The literal reading}
+
+The source problem is UNION-UNIV: given partial DFAs $D_1,\dots,D_m$ over $\Sigma$, with
+$L(D_i)=\{w:\delta_i(\mathit{init}_i,w)\text{ defined}\}$, is $\bigcup_i L(D_i)=\Sigma^*$? It is
+$\PSPACE$-complete by Kozen's theorem on DFA intersection non-emptiness~\cite{Koz77} (add a sink entered by
+a fresh letter from non-final states).
+
+\begin{theorem}[$\fm{smo}$ under \Rtwo]\label{thm:P}
+Under \Rtwo, $\fm{smo}$ is $\PSPACE$-complete. Hardness holds already for the question
+``$\min\le|V(F)|-2$?'', with a polynomial alphabet.
+\end{theorem}
+\begin{proof}
+\emph{Construction.} Let $S_i$ be the state set of $D_i$. $F$ has states $q_0,z_0,z_*$ and $r_{i,p}$
+($p\in S_i$); transitions
+$q_0\xrightarrow{\#}z_0$, $q_0\xrightarrow{\nu_{i,p}}r_{i,p}$, $z_0,z_*\xrightarrow{a}z_*$ for $a\in\Sigma$,
+and $r_{i,p}\xrightarrow{a}r_{i,\delta_i(p,a)}$ when defined. Colours: $c(q_0)=\{\rho_0\}$,
+$c(r_{i,p})=\{\rho_{i,p}\}$, $c(z_*)=\{\rho_{i,p}:\text{all }i,p\}$,
+$c(z_0)=\{\rho_{i,\mathit{init}_i}\}_i$. Let $k=1+\sum_i|S_i|$, the number of \emph{rigid} states $q_0$ and
+$r_{i,p}$.
+
+\emph{$\min\ge k$.} Each rigid state is hosted by some vertex, and a vertex hosts at most one rigid state
+because rigid colour sets are pairwise disjoint singletons. If $|V(F')|=k$ this is a bijection
+$\rho$ from vertices to rigid states.
+
+\emph{NO $\Rightarrow\min>k$.} Let $w\notin\bigcup L(D_i)$ and $|V(F')|=k$. As $\#w\in L(F)\subseteq L(F')$
+there is a run $v_0\xrightarrow{\#}v_1\xrightarrow{w}v$. Under \Rtwo, every edge $u\xrightarrow{a}u'$ with
+$q\in Q(u)$ has $\delta(q,a)$ defined and in $Q(u')$ (here $L(F')\subseteq L(F)$ is used). So $z_0\in
+Q(v_1)$, the colour of $v_1$ lies in $c(z_0)$, and $\rho(v_1)=r_{i,\mathit{init}_i}$ for some $i$. Following
+the run, $\delta_i(\mathit{init}_i,w)$ is defined, a contradiction.
+
+\emph{YES $\Rightarrow\min\le k$.} The family $\{q_0\}$, $T_{i,p}=\{r_{i,p},z_*\}\cup(\{z_0\}$ if
+$p=\mathit{init}_i)$ is colour-consistent and its saturated filter survives on $L(F)$ exactly when the union
+is universal; Lemma~\ref{lem:sat} applies. Membership in $\PSPACE$: if $k\ge|V(F)|$, $F$ itself is a
+simulator; otherwise guess $F'$ with $k<|V(F)|$ vertices, check $L(F)\subseteq L(F')$ in $\PSPACE$
+(DFA-into-NFA inclusion), and check $L(F')\subseteq L(F)$ and colour compatibility in polynomial time on the
+product $F\times F'$.
+\end{proof}
+\status{paper proof (\supp{wafr22-smo-literal/README.md} \S2). Lean: the pigeonhole and track lemmas
+\texttt{rigid\_unique}, \texttt{rigid\_exists}, \texttt{step}, \texttt{track}
+(\supp{wafr22-smo-literal/lean/RigidTrack.lean}), for an arbitrary simulator and deterministic specification;
+the construction itself is not formalised. Exhaustive check over all colour-consistent families on 360
+random instances, 0 disagreements. Under \Rone{} the same construction fails: all 21 NO instances among 60
+have a $k$-vertex simulator.}
+
+\subsection{The relaxed reading}
+
+Under \Rone{} an undefined transition of $F$ costs the simulator nothing, so the argument above, which
+uses $L(F')\subseteq L(F)$, fails. The following construction replaces it by \emph{blockers}, a \emph{joker} and a
+\emph{padding} letter.
+
+\begin{theorem}[$\fm{smo}$ under \Rone]\label{thm:T1}
+Under \Rone, $\fm{smo}$ is $\PSPACE$-complete. Hardness holds for instances on which $\min(F)\ge k$
+always, so it is $\PSPACE$-hard to decide whether $\min(F)\le|V(F)|-(3+\#\text{non-final tracks})$ (tracks
+are defined in the proof).
+\end{theorem}
+\begin{proof}[Proof outline]
+Source: UNION-UNIV for complete DFAs $B_1,\dots,B_m$ over $\Gamma$ with final sets; $S_i$ is the state
+set of $B_i$, and the pairs $(i,p)$ with $p\in S_i$ (equivalently the states $r_{i,p}$ below) are called
+\emph{tracks}; a track is non-final if $p$ is. \emph{Padding}: add a
+letter $e$ that flips a parity bit in every state; then a NO-witness $w$ yields two NO-witnesses $w,we$
+whose end states differ in every $B_i$. The filter $F$ has rigid states $q_0$ (colour $\rho_0$),
+$r_{i,p}$ ($\rho_{i,p}$), $r_{\mathrm{acc}}$ (acc), $\beta$ ($\gamma$, the joker), non-rigid
+$z_0,z_*$ (colour sets of track colours), $z_\$$ (acc) and blockers $b_{i,p}$ for non-final $p$
+(colours $\{\rho_{i,p},\gamma\}$). Transitions: $q_0\xrightarrow{\#}z_0$, $q_0\xrightarrow{\nu_{i,p}}r_{i,p}$,
+$q_0\xrightarrow{\sigma_{i,p}}b_{i,p}$, $q_0\xrightarrow{\nu_{\mathrm{acc}}}r_{\mathrm{acc}}$,
+$q_0\xrightarrow{\nu_\beta}\beta$; $z_0,z_*\xrightarrow{c}z_*$ and $\xrightarrow{\$}z_\$$; tracks follow
+$B_i$ and $r_{i,p}\xrightarrow{\$}r_{\mathrm{acc}}$ iff $p$ is final; $b_{i,p}\xrightarrow{t}r_{i,p}$ and
+$b_{i,p}\xrightarrow{\$}\beta$. The budget is $k=3+\sum_i|S_i|$, the number of rigid states.
+
+The rigid labelling argument of Theorem~\ref{thm:P} applies: at budget $k$ every rigid state is hosted by
+exactly one vertex, its \emph{home}. The new ingredient is the \emph{wildcard lemma}: call a non-final track $(i,p)$
+\emph{open} if the home of $r_{i,p}$ hosts $z_0$ or $z_*$ and has a $\$$-edge. At most one track is open. Indeed, an open track's blocker cannot live in the track's home (its $\$$-successor would
+need colours $\gamma$ and acc), so it lives only in the joker's home; the letter $t$ then forces the
+joker's $t$-successor to host the open track's $r_{i,p}$; two open tracks would put two rigid states in one
+vertex. For a NO-witness $w$, padding lets us choose $w'\in\{w,we\}$ whose end states avoid the open track;
+then $\#w'\$$ dies in $F'$, contradicting $L(F)\subseteq L(F')$. For YES instances the explicit family
+$I=\{q_0\}$, $A=\{r_{\mathrm{acc}},z_\$\}$, $X=\{\beta\}\cup\{b_{i,p}\}$,
+$T_{i,p}=\{r_{i,p},z_*\}\cup(\{z_0\}$ if $p=\mathit{init}_i)\cup(\{b_{i,p}\}$ if $p$ non-final$)$ has exactly
+$k$ members and survives on $L(F)$. The full proof is in \supp{wafr22-smo-relaxed/README.md} \S2.
+\end{proof}
+\status{paper proof. Lean: \texttt{step}, \texttt{colour\_sub}, \texttt{no\_edge\_of\_conflict},
+\texttt{edge\_of\_confined}, \texttt{rigid\_unique}, \texttt{rigid\_confined} and \texttt{wildcard}
+(\supp{wafr22-smo-relaxed/lean/R1Core.lean}); not formalised are the host fact for the concrete construction (a
+two-line colour computation), the padding choice and Kozen's theorem. Computation: an exact SAT+CEGAR
+minimiser, validated against brute force over families and over all raw nondeterministic filters with
+$\le 2$ vertices, agrees with the theorem on 168 padded instances; three independent re-implementations
+(two raw-filter CEGAR solvers and a hosting enumerator) agree on 560 more; 0 disagreements. Instances are
+small ($\le 24$ filter states, $k\le 15$). Uses multi-colour input vertices and a polynomial alphabet.}
+
+\begin{observation}[computational: the padding is needed]\label{obs:nopad}
+Without the padding letter the construction of Theorem~\ref{thm:T1} is not a reduction: on random
+instances, 27 of 28 NO instances have $\min\le k$, via exactly one open track whose blocker hides in the
+joker.
+\end{observation}
+\status{computational, not a proof (\supp{wafr22-smo-relaxed/nopad_s4.txt}); reproduced by three independent
+re-implementations (8 of 9, 8 of 11, 22 of 27 NO instances wrongly at most $k$).}
+
+\begin{remark}[possible overlap with~\cite{MPR17}]\label{rem:MPR}
+Moreira, Pighizzini and Reis state, according to the abstract of~\cite{MPR17}, that minimisation of
+don't-care automata is $\PSPACE$-hard in the nondeterministic case; a listing of the conference
+version~\cite{MPR15} instead says that both the nondeterministic and the deterministic case are
+$\NP$-complete. A deterministic filter with don't-cares (strings outside $L(F)$ under \Rone) minimised by a
+nondeterministic one is close to such a problem. We could not read the full text, and we have not verified
+how the input and output forms of their problem relate to $\fm{smo}$ under \Rone{} and \Rtwo{} (in
+particular whether their hard inputs are deterministic). We therefore claim no priority for
+Theorems~\ref{thm:P}, \ref{thm:T1} and~\ref{thm:A} beyond what that comparison leaves.
+\end{remark}
+
+\begin{theorem}[singleton colours]\label{thm:A}
+Under \Rone, $\fm{smo}$ remains $\PSPACE$-complete on input filters all of whose colour sets are
+singletons. In the constructed instances $\min\ge k$ always and $\min\le k$ iff the union is universal.
+\end{theorem}
+\begin{proof}[Proof idea]
+The multi-colour states of Theorem~\ref{thm:T1} are replaced by probe letters $\pi$ leading from each
+track $r_{i,p}$ to a target $s_{i,p}$ with its own rigid colour, by a parity letter $e$ and by a start
+gadget $\omega$. A fooling set of size $k=4+2\sum_i|S_i|$ is pairwise incompatible, so
+$\min\ge k$; at budget $k$ every vertex is the ``middle'' of one fooling pair (Lemma~\ref{lem:Fset} below),
+which pins down the hosts of tracks; an injectivity argument for blockers shows that at most one track is
+open, and the padding argument finishes the NO direction as before. Full proof:
+\supp{wafr22-sso-open-half/README.md} \S2.
+\end{proof}
+\status{paper proof; explicit YES simulator checked on 400 random instances (valid iff universal); an exact
+solver agrees on 25 instances (15 YES, 10 NO; of the NO instances only one has $\ge 2$ DFAs and a non-empty
+witness, so the computational evidence for the NO direction is thin). Method as in
+Theorem~\ref{thm:T1}; the singleton-colour restriction is the only new content.}
+
+\begin{remark}
+On singleton-coloured inputs, \Rone{} already forces $|C(F',s)|=1$ for every $s\in L(F)$. Hence the
+variant of $\fm{sso}$ in which single-outputness is demanded only on $L(F)$ coincides with $\fm{smo}$ on
+these inputs, and Theorem~\ref{thm:A} says nothing about single-outputness (Lean:
+\supp{wafr22-sso-open-half/refute3/SsoLVacuous.lean}). So Theorem~\ref{thm:A} is a result about $\fm{smo}$,
+not about $\fm{sso}$.
+\end{remark}
+
+\subsection{The string-single-output half}\label{sec:sso}
+
+$\fm{sso}$ under \Rone{} is $\NP$-hard (the colouring reduction of~\cite{OS17} has deterministic, hence
+single-output, minimisers) and in $\PSPACE$~\cite[Lemma~7]{ZS22b}. The reductions above do not transfer, for
+a reason we can state exactly.
+
+\begin{lemma}[extended fooling sets]\label{lem:Fset}
+Let $\mathcal P=\{(x_l,y_l)\}$ with $x_ly_l\in L(F)$, and call $l\ne l'$ \emph{incompatible} if $x_ly_{l'}\in L(F)$
+and $c(\delta(x_ly_{l'}))\cap c(\delta(x_{l'}y_{l'}))=\emptyset$, or symmetrically. If all pairs are
+incompatible, every \Rone-simulator has $\ge|\mathcal P|$ vertices, and at equality every vertex is a middle $m_l$:
+$m_l\in V'(x_l)$ and $m_l$ has a $y_l$-path.
+\end{lemma}
+\status{Lean: \texttt{ext\_fooling\_card}, \texttt{ext\_fooling\_surj}
+(\supp{wafr22-sso-open-half/lean/ProbeCollapse.lean}).}
+
+\begin{proposition}[coexistence and exact-budget collapse]\label{prop:B2}
+(B1) If $F'$ is string single-output and $u,v\in V'(s)$, then any two vertices reached from $u$ and $v$ by
+a common continuation $x$ carry the same single colour.
+(B2) If $F$ has $k$ reached states with pairwise disjoint colour sets and $F'$ is a string
+single-output \Rone-simulator with exactly $k$ vertices, then every reached set $V'(s)$ has at most one
+element and reachable vertices have at most one successor per letter. Hence at that budget
+$\min_{\mathrm{sso}}\le k\iff\min_{\mathrm{det}}\le k$, an $\NP$ question.
+\end{proposition}
+\status{Lean: \texttt{coexist} and, under the hypothesis that the simulator's vertices carry pairwise
+disjoint colour sets, \texttt{reach\_subsingleton\_of\_disjoint} and \texttt{succ\_unique\_of\_disjoint}
+(\supp{wafr22-smo-relaxed/lean/SSOBarrier.lean}); the budget pigeonhole that supplies this hypothesis is
+\texttt{rigid\_unique}/\texttt{rigid\_confined} (\supp{wafr22-smo-relaxed/lean/R1Core.lean}) or the paper argument;
+the step ``deterministic, hence in $\NP$'' is routine. B2
+covers the budgets of Theorems~\ref{thm:P} and~\ref{thm:T1}; on 10 hard YES instances of
+Theorem~\ref{thm:T1}, an independent solver gives $(\mathrm{smo}\le k,\mathrm{sso}\le k,\det\le k)=(T,F,F)$
+every time.}
+
+\begin{theorem}[probe collapse]\label{thm:probe}
+Let $\mathcal P$ be as in Lemma~\ref{lem:Fset} with $|\mathcal P|=k$, and suppose every pair is either colour-separated
+($c(\delta(x_l))\cap c(\delta(x_{l'}))=\emptyset$) or probe-separated ($y_l=y_{l'}$ and
+$c(\delta(x_ly_l))\cap c(\delta(x_{l'}y_l))=\emptyset$). Then every string single-output \Rone-simulator
+with $k$ vertices has $|V'(s)|\le 1$ for all $s$; consequently $\min_{\mathrm{sso}}\le k\iff
+\min_{\det}\le k$.
+\end{theorem}
+\begin{proof}
+Two distinct co-reached vertices are middles $m_l,m_{l'}$ (Lemma~\ref{lem:Fset}). A colour-separated pair
+contradicts single-outputness at $s$; for a probe-separated pair the ends of the two $y$-paths are
+co-reached by $sy$ and have disjoint colours.
+\end{proof}
+\status{Lean: \texttt{probe\_collapse} (\supp{wafr22-sso-open-half/lean/ProbeCollapse.lean}); the corollary is a
+paper argument. Scope: exact-budget reductions whose fooling identities are colours or common probes. It
+says nothing about reductions with slack, Turing reductions or other gadgets.}
+
+\begin{problem}[open]\label{prob:sso}
+Is $\fm{sso}$ under \Rone{} $\PSPACE$-hard, or does it lie in a smaller class? It is $\NP$-hard and in
+$\PSPACE$.
+\end{problem}
+
+\paragraph{Why a natural Turing-style reduction fails.} A natural approach compares $\min_{\mathrm{sso}}$ of a ``tracker''
+family $F$ with that of its restriction $F_{\mathrm{rest}}$. We proved $\min_{\mathrm{sso}}(F_{\mathrm{rest}})
+\le\min_{\mathrm{sso}}(F)\le\min_{\mathrm{sso}}(F_{\mathrm{rest}})+1$, with the upper value attained whenever
+the union is not universal (generic lemmas in \supp{wafr22-sso-open-half/lean/TrackerDeath.lean}). The missing
+converse (``universal implies equal minima'') is \emph{false}: for $A_1$ = even length, $A_2$ = odd length
+over a unary alphabet (union universal) the exact minima are $17$ and $18$. Optimal simulators of
+$F_{\mathrm{rest}}$ pair trackers of different DFAs by finality, which leaves no free vertex. The lower
+bound $18$ rests on a SAT solver with a symmetry-breaking hint whose soundness we checked by hand; a run
+without the hint did not finish.
+
+\paragraph{Deterministic versus nondeterministic minimisers.} Under \Rone{} the two minima can differ
+substantially even for deterministic, vertex-single-output inputs: a grid filter $\Gamma_n$ with $3n^2+1$
+vertices has deterministic minimum exactly $n^2+2n$, while a string single-output nondeterministic
+simulator with $4n$ vertices exists (rows and columns as vertices); verified for $n=2,\dots,5$
+(\supp{wafr22-smo-literal/README.md} \S2.2). On all random deterministic filters with at most 6 states that we
+enumerated (over 21,000, many with don't-cares) there was no gap under \Rone, so such gaps need size.
+
+%======================================================================
+\section{Beam worlds}\label{sec:beam}
+
+\subsection{The model}
+
+A \emph{beam world} $W=(\Phi,B,R_0,\kappa)$ consists of a finite set $\Phi\subset\mathbb Z^2$ of free grid
+cells (the robot moves between 4-adjacent free cells), a set $B$ of \emph{beams}, each a cell boundary with a
+label $\lambda\in\Lambda$, a non-empty set $R_0$ of possible start regions and admissible answers
+$\kappa(R)\ne\emptyset$ per region. Three crossing models are used.
+\begin{itemize}
+\item \emph{Directional}: crossing along a beam's orientation observes $\lambda$, against it
+  $\bar\lambda$.
+\item \emph{Undirected}: either crossing observes $\lambda$.
+\item \emph{One-way}: beams are gates crossable only along their orientation, observing $\lambda$.
+\end{itemize}
+\emph{Regions} are the connected components of free space minus the beams. The \emph{derived filter}
+$F_W$ has the regions as vertices, $R_0$ as initial set, colours $\kappa$, and a transition
+$R\xrightarrow{z}R'$ for every crossing from $R$ to $R'$ that observes $z$.
+
+\begin{lemma}[derived filter]\label{lem:derived}
+The set of regions consistent with an observation string $s$ is $V_{F_W}(s)$. So the minimal estimator
+for $W$ has $\min(F_W)$ states.
+\end{lemma}
+\status{paper proof (\supp{beam-worlds/README.md}, Lemma~1).}
+
+\paragraph{Aliasing.} We distinguish two kinds.
+\begin{itemize}
+\item \emph{Exit aliasing}: a region can be left through two beams that read the same signed label. Without
+  it, $F_W$ is deterministic from each vertex.
+\item \emph{Entry aliasing} (one-way model): a region is entered by two gates with the same label. Without
+  exit and entry aliasing, every letter acts as a \emph{partial injection} of the regions.
+\end{itemize}
+In the two-way models, absence of exit aliasing already makes $F_W$ a union of \emph{reversible}
+deterministic automata: each letter $z$ is a partial injection $\delta_z$ with $\delta_{\bar z}=\delta_z^{-1}$
+($\bar z=z$ in the undirected model). We call a filter \emph{injective} if every letter acts as a partial
+injection (dead ends, i.e.\ undefined moves, allowed), and a \emph{group world} if every letter acts as a
+total permutation.
+
+\subsection{Every filter is a planar beam world}
+
+\begin{theorem}[exact universality]\label{thm:universal}
+There is a polynomial-time map $F\mapsto W$ from filters to grid beam worlds with one start region such
+that $\min(F_W)=\min(F)$. It uses the labels $Y\sqcup\{\sigma_0,\sigma_1\}$ in the directional model and
+$Y\sqcup\{c_0,c_1,c_2\}$ in the undirected model, and the regions' beam multigraph is planar. If $F$ is
+vertex single-output with a common colour on its initial vertices, every region can be given one answer.
+\end{theorem}
+\begin{proof}[Proof idea]
+Draw $F$ with each edge as a path through private ``path pieces'' and crossings, clocked by a periodic
+label pattern ($\sigma_0\sigma_1$, resp.\ $c_0c_1c_0c_2$) so that at every crossing the next clock letter
+continues the current edge only. Off-pattern strings are sent into closets coloured with all colours, so
+they become don't-cares; on-pattern strings reproduce $V_F$ exactly. Planar realisation uses visibility
+representations~\cite{RT86,TT86}.
+\end{proof}
+\status{paper proof (\supp{beam-worlds/README.md}, Theorem~1); 333 SAT checks of $\min(F_W)=\min(F)$ (and
+no simulator at $\min-1$) of the construction as stated (4/5 labels), plus 161 runs of the same builder on
+larger instances, 0 failures (\S10.1 there). Independent re-implementations made $44+299+744$ further checks
+with 0 mismatches, but they tested an earlier variant with 4 directional / 6 undirected labels, not the
+construction as stated (\S10.2 there). Identifying data letters with clock letters (to save labels) breaks the theorem: 95 failures
+in 181 checks.}
+
+\begin{corollary}[transfer]\label{cor:transfer}
+For beam worlds with aliasing, with 4 directional or 5 undirected labels ($|Y|=2$ data labels plus the clock
+labels of Theorem~\ref{thm:universal}) and already with one known start region,
+deciding $\min(F_W)\le k$ is $\PSPACE$-complete for every fixed $k\ge 1$ and $\NEXP$-complete for $k$ in
+binary.
+\end{corollary}
+\status{transfer through Theorem~\ref{thm:universal}. The $\PSPACE$ bounds for fixed $k$ are NFA
+universality~\cite{MS72} and are essentially in~\cite{ZS22}; the $\NEXP$ bound is from~\cite{CompanionI}.}
+
+With a single undirected label, two states always suffice.
+
+\begin{proposition}[one undirected label]\label{prop:U}
+If $F$ has one letter $\ell$ and a symmetric transition relation, write $C_n$ for the output set after
+$\ell^n$. If $V_F(\ell)=\emptyset$ then $\min(F)=1$; otherwise $\min(F)=1$ if $C_0\cap C_1\cap C_2\ne\emptyset$
+and $\min(F)=2$ else. In particular $\min(F)\le 2$.
+\end{proposition}
+\begin{proof}
+If $V(\ell)=\emptyset$ then $L(F)=\{\eps\}$. Otherwise, by symmetry $V(\ell^{n+1})\subseteq
+V(\ell^{n+3})$ for $n\ge0$, so the outputs on odd lengths and on even lengths $\ge2$ form increasing chains
+$C_1\subseteq C_3\subseteq\cdots$ and $C_2\subseteq C_4\subseteq\cdots$; every $V(\ell^n)$ is non-empty and
+$L(F)=\ell^*$. Hence one state suffices iff some colour lies in $\bigcap_n C_n=C_0\cap C_1\cap C_2$. A
+two-state parity estimator answering a colour of a fixed initial vertex $y$ with a neighbour on even lengths
+and a colour of that neighbour on odd lengths is valid.
+\end{proof}
+\status{paper; the two-state part in Lean (\texttt{two\_states}, \supp{beam-worlds/lean/OneLabel.lean});
+1,000 + 1,600 random checks, 0 mismatches.}
+
+%======================================================================
+\section{Aliasing, reversibility and the complexity of small estimators}\label{sec:alias}
+
+\subsection{One-state estimators}
+
+The simplest question is whether one fixed answer is always admissible, $\min(F_W)\le 1$.
+
+\begin{theorem}[$k=1$ classification]\label{thm:R}
+For beam worlds:
+\begin{enumerate}[label=(\alph*)]
+\item with exit aliasing, known start, two-way motion: $\PSPACE$-complete;
+\item without exit aliasing and with a known start: in $\Ptime$;
+\item one-way gates, distinct outgoing labels in every region, unknown start among several docks, with
+  \emph{entry aliasing allowed}: $\PSPACE$-complete, already with 5 labels, planar components and one answer
+  per region;
+\item two-way motion (directional or undirected) without exit aliasing, any set of start regions:
+  $\coNP$-complete.
+\end{enumerate}
+\end{theorem}
+\begin{proof}[Proof of (d), membership]
+Let $x_1,\dots,x_r$ be the start vertices, $L_i$ the language of $x_i$ and $\mathrm{Sup}(i)=\{j:L_i\subseteq
+L_j\}$. \emph{Probing lemma:} a colour $c$ is refuted by some $w\in L(F)$ iff there are $i$ and $u\in L_i$
+with $c\notin c(\delta(x_j,u))$ for all $j\in\mathrm{Sup}(i)$. For ``$\Leftarrow$'', prefix $u$ with probes
+$v_j\,\mathrm{back}(v_j)$ for $v_j\in L_i\setminus L_j$, $j\notin\mathrm{Sup}(i)$: by reversibility each probe
+returns $x_i$ and every $x_{j'}$, $j'\in\mathrm{Sup}(i)$, to its start, and kills $x_j$. The tuples
+$(\delta(x_j,u))_{j\in\mathrm{Sup}(i)}$ reachable with $\delta(x_i,u)=a$ are images of one permutation group
+$H$ (generated by closed walks at $x_i$) shifted by a fixed path to $a$. A certificate for $\min\ge 2$ lists,
+for every colour, a triple $(i,a,h)$ with $h\in H$; membership $h\in H$ is checked by
+Schreier--Sims~\cite{Sims70,FHL80}.
+\end{proof}
+\begin{proof}[Proof of (d), hardness]
+From 3-SAT: one base region with loop beams $\lambda_k$ for all variables (colour~1), a probe room with a
+loop beam $\pi$ (colour~0), and for each clause a cube of the assignments to its three variables, with
+$\lambda_k$ flipping coordinate $k$ (colour~1 on satisfying corners); every component has its own dock.
+Colour~1 is refuted by $\pi$; colour~0 is refuted iff the formula is satisfiable.
+\end{proof}
+\status{full proofs: \supp{beam-worlds/README.md} (Theorem~R) and \supp{alias-free-worlds/README.md}
+\S3.2. (a) transfer (Corollary~\ref{cor:transfer}); (b) immediate; (c) paper proof by a planar clocked
+realisation of DFA intersection non-emptiness~\cite{Koz77}, 400 random instances, 0 mismatches; (d) paper
+proof; the probing lemma is in Lean (\texttt{refute\_iff}, \supp{beam-worlds/lean/RevProbe.lean}); the group
+lemma and Schreier--Sims are cited, checked on 800 random unions; the hardness reduction checked on
+700 formulas. The hard instances of (c) and (d) consist of disconnected buildings, one dock each; the
+number of labels in (d) grows with the formula.}
+
+\begin{remark}[entry aliasing in (c)]
+The construction for (c) uses junction rooms entered by several gates with the same label, and an absorbing
+sink; that is, it uses entry aliasing. Corollary~\ref{cor:C1} below shows that this is necessary unless
+$\coNP=\PSPACE$.
+\end{remark}
+
+\subsection{Injective worlds: verification in \texorpdfstring{$\coNP$}{coNP}}
+
+Let $F=(V,V_0,Y,\delta,c)$ be injective: every $\delta_z$ is a partial injection; reversibility is not
+assumed. Think of each possible start vertex as a \emph{token} moved by the letters; in an injective filter two
+tokens never merge. Let $D=(Q,q_0,\tau,\mathrm{out})$ be a complete DFA with outputs. For a
+dock $x$ (the intended survivor), $B_x$ is the deterministic partial automaton on pairs $(a,q)$ reachable
+from $(x,q_0)$, with $(a,q)\xrightarrow{z}(\delta_z(a),\tau(q,z))$. A position $b$ is \emph{killable at
+$\beta$} if some closed walk $\gamma$ of $B_x$ at $\beta$ has $\delta_\gamma(b)$ undefined.
+
+\begin{lemma}[pumping and free killing]\label{lem:pump}
+(i) For a partial injection $g$ of a finite set $A$ there is $N\ge1$ (for example $N=|A|!$) such that
+$g^N$ fixes the periodic points of $g$ and is undefined elsewhere. (ii) If $B_x$ is at $\beta$ after $u$, $\gamma$ is closed at $\beta$ and $N$ is as
+in (i) for $\delta_\gamma$, then $u\gamma^Nv$ drives $B_x$, hence $D$, exactly as $uv$ does; every token is
+dead after $u\gamma^Nv$ or at the same position as after $uv$; and every token killed by $\gamma$ is dead.
+(iii) Killability is invariant along a strongly connected component (SCC) of $B_x$.
+\end{lemma}
+\status{Lean, in a generic form over an abstract deterministic step and predicate (\texttt{orbit},
+\texttt{pump}, \texttt{probe\_insert}, \texttt{refutation\_preserved}, \texttt{killable\_invariant},
+\texttt{unkillable\_survives}, \supp{alias-free-worlds/lean/Pump.lean}); Lean proves the existence of such an $N$, and the value
+$|A|!$ is a paper remark; the link to the estimator product is informal.}
+
+\begin{lemma}[unkillable tokens move by a group]\label{lem:group}
+Let $S$ be an SCC of $B_x$, $\beta\in S$, and $T$ a set of positions none of which is killable at $\beta$.
+Every walk in $S$ from $\beta$ is defined on $T$. The closed walks at $\beta$ act on the reachable token
+positions as a permutation group $H$, generated by explicit words obtained from BFS trees with
+$p_\beta=q_\beta=\eps$, and the token tuples reachable at any $\alpha\in S$ are the images of $H$ shifted by a
+fixed walk.
+\end{lemma}
+\status{this is the classical structure of strongly connected classes (Schützenberger groups) of
+transformation semigroups~\cite{LM90,LPRR98,LPRR02}; we claim no novelty. Not formalised.}
+
+\begin{theorem}[verification is in $\coNP$]\label{thm:V}
+For an injective union filter $F$ and an explicit DFA $D$ with outputs, ``$D$ is \emph{not} a valid
+estimator for $F$'' has a certificate of polynomial size, checkable in time
+$\mathrm{poly}(|V|,|Y|,|V_0|,|D|)$. The certificate consists of a dock $x$, a path of SCCs
+$S_1,\dots,S_m$ of $B_x$ with exit states and letters, and one permutation $h_l\in H_l$ per SCC; the checker
+recomputes killable sets, the propagated live token sets and the final colour condition, and decides
+$h_l\in H_l$ by Schreier--Sims.
+\end{theorem}
+\begin{proof}[Proof outline]
+\emph{Soundness:} build a word phase by phase. In phase $l$, insert pumped probes closed at $\beta_l$ for
+every live killable token (Lemma~\ref{lem:pump}), then a closed walk at $\beta_l$ realising
+$\delta_{r_{\alpha_l}}^{-1}\circ h_l$ (it exists because $H_l$ is a group; $r_\alpha=p_\alpha q_\alpha$ with the
+BFS walks of Lemma~\ref{lem:group}), then $p_{\alpha_l}$ and the exit letter $z_l$. By Lemma~\ref{lem:group}
+the live tokens at $\alpha_l$ are then $U_l=\delta_{q_{\alpha_l}}^{-1}(h_l(T_l))$, where $T_l$ is the live set
+after the probes. The survivor and $D$ follow the certificate path and the live tokens at the end are as
+certified, so the word refutes $D$. \emph{Completeness:} given a refuting word, insert pumped probes at every SCC entry (the result still
+refutes), read off the live sets and the group elements. Full proof: \supp{alias-free-worlds/README.md} \S2.
+\end{proof}
+\status{paper proof; three checking agents re-derived it and found two gaps (the generating set when
+$p_\beta\ne\eps$, and the walk inserted in the soundness direction), both now fixed. A literal certificate checker with its own Schreier--Sims was tested in both
+directions: all 5,193 certificates extracted from refutations accepted; 5,630 accepted random certificates
+turned into explicit words that all refute $D$; 0 soundness failures; groups up to $S_9$. A certificate
+search agrees with exhaustive search on 9,765 (world, $D$) pairs; three independent re-implementations
+found 0 mismatches. Instances are small ($n\le 11$, $\le 7$ docks, $k\le 5$). The new ingredient is the free killing
+by pumped probes closed in survivor${}\times{}$estimator; for total permutation letters the analogue is
+folklore~\cite{BKM16}.}
+
+\begin{corollary}[$\SigmaTwo$]\label{cor:sigma2}
+For injective union filters, deciding $\min(F)\le k$ with $k$ in unary is in $\SigmaTwo$ (guess $D$, verify
+in $\coNP$). It is $\coNP$-hard for every $k\ge1$ and $\NP$-hard for every fixed $k\ge 4$ (the latter via the
+colouring reduction~\cite{OS17} on two-way trees; hardness on trees is already
+in~\cite{SMRO17}, and the two-way version is a routine adaptation for which we claim no novelty). Hence it is not $\PSPACE$-hard unless $\PSPACE=\SigmaTwo$.
+The exact class is open.
+\end{corollary}
+
+\begin{corollary}[one state, injective worlds]\label{cor:C1}
+For unions of injective deterministic filters, $\min\le1$ is $\coNP$-complete. In robot terms: in one-way
+worlds without entry or exit aliasing, deciding whether one fixed answer suffices is $\coNP$-complete.
+Hence, unless $\coNP=\PSPACE$, the $\PSPACE$-hardness of Theorem~\ref{thm:R}(c) requires entry aliasing.
+\end{corollary}
+
+\begin{corollary}[acyclic dock components]\label{cor:C2}
+If every dock's component in a two-way alias-free world has an acyclic beam graph (no cycle, loop or
+parallel beam; e.g.\ pairwise non-crossing wall-to-wall beams in a simply connected polygon), then
+$\min\le 1$ is decidable in polynomial time: colour $c$ is refuted with survivor $x$ iff some vertex $a$ of
+$x$'s component has $c\notin c(a)\cup\bigcup_{y\in\mathrm{Sup}(x)}c(\delta(y,p_a))$, where $p_a$ is the tree
+path from $x$ to $a$ and $\mathrm{Sup}(x)$ is the set of docks $y$ that are not killable at $x$
+(equivalently, since the world is reversible, $L_x\subseteq L_y$ for the languages of $x$ and $y$, as in the
+proof of Theorem~\ref{thm:R}(d)).
+\end{corollary}
+\status{Corollaries~\ref{cor:sigma2}--\ref{cor:C2}: paper; the lower bounds are inherited from
+Theorem~\ref{thm:R}(d), from phase padding (Corollary~\ref{cor:G2}) and from~\cite{OS17,SMRO17}, and were
+not re-verified together with Theorem~\ref{thm:V}. Corollary~\ref{cor:C2}: 4,483 own checks plus 9,000 by independent
+re-implementations, 0 mismatches; applying the tree formula to
+cyclic worlds produces 24 mismatches in 800, so the hypothesis matters.}
+
+\subsection{Group worlds: coset automata}
+
+\begin{theorem}[coset automata]\label{thm:G}
+Let every letter act as a permutation of $V$ and let $\mathcal G$ be the generated group. For $g\in\mathcal G$
+write $V_0^{g}$ for the image of $V_0$ under $g$. Call $K\le\mathcal G$ \emph{coherent} if for every
+$g\in\mathcal G$ some colour lies in $C(V_0^{hg})$ for all $h\in K$. Then
+\[\min(F)=\min\{[\mathcal G:K]: K\le\mathcal G\text{ coherent}\}.\]
+So a coset automaton of a coherent subgroup of least index is an optimal estimator.
+\end{theorem}
+\begin{proof}[Proof outline]
+($\le$) The right-coset automaton of $K$ outputs a common colour of the coset. ($\ge$) Let $D$ be valid with
+$N$ states. Each word $w$ acts on the reachable pairs (state of $D$, information state) and induces a
+permutation $\pi_w\in\mathcal G$; let $S$ be the finite monoid of the pairs (action of $w$, $\pi_w$). Take an
+idempotent $\eta$ in the minimal ideal of $S$; $H=\eta S\eta$ is a group mapping onto $\mathcal G$;
+$\mathcal G$ acts on the orbits of the kernel on $D$'s states, and the stabiliser of a suitable orbit is a
+coherent subgroup of index $\le N$. The proof uses only that letters are permutations, so it also applies
+to one-way permutation worlds.
+\end{proof}
+\status{paper proof (\supp{permutation-and-reversible-worlds/README.md} \S3); compared with exact SAT minima on 1,050 random
+worlds ($|G|\le 120$) and by two independent re-implementations on 2,193 more, 0 mismatches.}
+
+\begin{corollary}\label{cor:G2}
+For group worlds, $\min\le k$ is in $\SigmaTwo$ for every $k$, and $\coNP$-hard for every fixed $k\ge 1$ in
+both beam models (a layered cube reduction for $k=1$, and phase padding by $\mathbb Z_k$ or $D_k$, which
+multiplies the minimum by exactly $k$).
+\end{corollary}
+
+\subsection{Binary budgets: reversible worlds are as hard as general ones}
+
+SUBCUBE-HIT~\cite{CompanionI} is the following problem. A \emph{pattern} $p\in\{0,1,*\}^m$ is hit by a
+point $\sigma\in\{0,1\}^m$ if $\sigma_i=p_i$ whenever $p_i\ne *$; the \emph{hitting number} $h(\mathcal F)$ of a
+family $\mathcal F$ of patterns is the least number of points that hit every member. Given an automaton whose
+language is a family $\mathcal F$ of patterns of length $m$, and $K$ in binary, SUBCUBE-HIT asks whether
+$h(\mathcal F)\le K$; the companion paper shows that it is $\NEXP$-complete.
+
+\begin{theorem}[binary budgets]\label{thm:B}
+With $k$ in binary, deciding $\min(F_W)\le k$ is $\NEXP$-complete on reversible beam worlds without exit
+aliasing, in the directional and in the undirected model, already when every building is a corridor of
+rooms with parallel labelled doorways and pendant closets, every region has one answer, and the start is one
+of the docks. The reduction is from SUBCUBE-HIT~\cite{CompanionI}: for a DFA $M$ presenting a family
+$\mathcal F\subseteq\{0,1,*\}^m$ with hitting number $h$, the world $W(M,n)$ satisfies
+\[ hT+1\le\min(F_{W(M,n)})\le hT+P^*,\qquad T=2^{n+1}-1,\]
+with $P^*=(m+1)2^{\#\mathrm{tok}}+(m+1)2^m+12m+14n+13$ and $n$ chosen minimal with $T\ge P^*$
+($\#\mathrm{tok}$ is the number of edge tokens defined in the proof).
+\end{theorem}
+\begin{proof}[Proof idea]
+A clock building, one building per DFA edge whose doorways admit exactly the pattern letters on accepting
+paths through that edge (``edge tokens''), and register buildings that store a binary word $v$ of length
+$\le n$. After a pattern $p$ and a word $v$, query letters ask each edge token for its symbol, so a state of
+the estimator determines a point hitting $p$; the trie of $T$ words $v$ multiplies the hitting number by
+$T$. Edge tokens (rather than copies of $M$) are essential: with copies, reversible walks can zigzag
+through merge states and create patterns outside the family (a concrete counterexample is recorded in
+\supp{permutation-and-reversible-worlds/README.md} \S2.6). The upper bound is an explicit estimator; the undirected case adds a
+parity component.
+\end{proof}
+\status{paper proof, conditional on the $\NEXP$-hardness of SUBCUBE-HIT proved in~\cite{CompanionI}. An
+earlier draft had wrong constants and no proved undirected bound; all three checking agents found this. The
+constants above and the undirected parity lemma are corrected and were checked computationally (201 random
+families at the theorem's own $n$, of which 51 with exact simulator checks up to $2.4\cdot10^6$ product pairs,
+0 failures; before that, 470 small-$n$ instances), but \textbf{the corrected proof has not been re-checked by
+an independent checking agent}, so it is the least secure result in this section.
+The hard instances need optimal estimators exponentially larger than the world.}
+
+\subsection{The landscape}
+
+Table~\ref{tab:landscape} summarises alias-free worlds with an unknown dock. The physically relevant
+regime, polynomial-size estimators, is in $\SigmaTwo$ for every alias-free class we know; in one-way worlds
+with entry aliasing it is $\PSPACE$-complete already at $k=1$. So for one-state estimators in one-way worlds,
+$\PSPACE$-hardness requires entry aliasing unless $\coNP=\PSPACE$. With binary budgets, even reversible
+alias-free worlds are $\NEXP$-complete (Theorem~\ref{thm:B} and the entry marked $\dagger$).
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Complexity of ``$\min(F_W)\le k$'' for alias-free worlds with unknown dock (last row: with
+entry aliasing, for contrast).}\label{tab:landscape}
+\begin{tabular}{@{}llll@{}}
+\toprule
+world & $k=1$ & fixed / polynomial $k$ & binary $k$\\
+\midrule
+two-way, no dead ends (group) & $\coNP$-c (Cor.~\ref{cor:G2}) & $\SigmaTwo$; $\coNP$-hard & $\SigmaTwo$ ($\min\le|V|$)\\
+two-way, dead ends & $\coNP$-c (Thm~\ref{thm:R}d) & $\SigmaTwo$ (Cor.~\ref{cor:sigma2}); $\coNP$-, $\NP$-hard ($k\ge4$) & $\NEXP$-c (Thm~\ref{thm:B})\\
+two-way, dock components acyclic & $\Ptime$ (Cor.~\ref{cor:C2}) & $\SigmaTwo$; $\NP$-hard ($k\ge 4$) & open\\
+one-way, injective & $\coNP$-c (Cor.~\ref{cor:C1}) & $\SigmaTwo$; $\coNP$-hard & $\NEXP$-c$^\dagger$\\
+one-way, entry aliasing & $\PSPACE$-c (Thm~\ref{thm:R}c) & $\PSPACE$-c & $\NEXP$-c\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\raggedright\footnotesize $^\dagger$ Out-tree worlds realising the union-of-DFAs $\NEXP$-hardness theorem
+of~\cite{CompanionI} (\supp{beam-worlds/README.md} \S6, Theorem~4). After sink duplication every room has a
+unique parent, so the worlds are injective. This entry inherits the verification status that~\cite{CompanionI}
+gives that theorem.
+\end{table}
+
+%======================================================================
+\section{Corridors, rings and offices}\label{sec:corr}
+
+\subsection{Monotone corridors}
+
+\begin{theorem}[corridor estimator]\label{thm:C}
+Let $V=\{0<1<\dots<n-1\}$ and let every letter $y$ act as a monotone partial function $f_y$ ($x<x'$ in the
+domain implies $f_y(x)\le f_y(x')$). Then for every initial set and every colouring, $\min(F)\le 2^{n-1}$.
+An explicit estimator has the states $A\subseteq V$ with $0\in A$, start $V_0\cup\{0\}$, transition
+$A\mapsto f_y(A\cap\mathrm{dom} f_y)\cup\{0\}$, and output any colour of $\max A$.
+\end{theorem}
+\begin{proof}
+Invariant: after $s\in L(F)$ the belief $B$ is an upper segment of the state $A$, $B=A\cap[\min B,n)$.
+Suppose it holds and $B'=f(B\cap\mathrm{dom} f)\ne\emptyset$; let $a^*=\min(B\cap\mathrm{dom} f)$ and
+$A^f=f(A\cap\mathrm{dom} f)$. Then $B'=A^f\cap[f(a^*),n)$: ``$\subseteq$'' by monotonicity; for
+``$\supseteq$'' take $b=f(a)\ge f(a^*)$ with $a\in A$; if $a\ge a^*$ then $a\in B$, and if $a<a^*$ then
+$f(a)\le f(a^*)$, so $b=f(a^*)\in B'$. Adding $0$ changes nothing because $0\in B'$ forces $0\in A^f$.
+Finally $\max B=\max A$.
+\end{proof}
+\status{paper proof (\supp{corridors/README.md} \S3); closure checked against every monotone partial
+function for $n\le 7$.}
+
+Monotone actions include unit steps that stop at walls, jumps, ``return to dock'', and every region sensor
+(``is the robot in $D$?''). \textbf{Tightness.} Let $\mu(M)$ be the minimum for $V_0=V$, identity colours and one letter per
+element of a monoid $M$ of maps.
+
+\begin{proposition}[computer-assisted tightness]\label{prop:Cstar}
+$\mu(\mathrm{POI}_n)=2^{n-1}$, where $\mathrm{POI}_n$ is the monoid of order-preserving partial injections,
+for every $n\le 28$ and for $n=30$. Hence Theorem~\ref{thm:C} is tight for these $n$.
+\end{proposition}
+\status{computer-assisted proof: a hand-proved reduction to a finite inequality, checked by exhaustive
+branch-and-bound; not a Lean proof. For $n\le19$ two implementations (C and Python) agree node for node; for
+$20\le n\le28$ and $n=30$ the result rests on a single uncertified C program. Three independent
+re-implementations reproduced the failure counts of an earlier, weaker bound at $n=20,22$--$25$, but not the
+runs that establish the result. The method provably fails at $n=29$ and $n=31$, where the question stays open.
+Whether sensing alone ($\mathrm{PId}_n$, the partial identities) forces $2^{n-1}$ is open for $n\ge 6$ (known:
+$\mu(\mathrm{PId}_6)\in[28,32]$).}
+
+The estimator of Theorem~\ref{thm:C} is a worst-case device, not a practical one: on 48 grid corridors with
+landmarks its size was $0.81$--$1.8$ times the tracker's (larger in 40 of 48), while the certified minimum
+there was exactly $n$.
+
+\subsection{A ring that needs the full tracker}
+
+\begin{theorem}[ring]\label{thm:ring}
+Let $\mathcal R_n$ have cells $\mathbb Z_n$, $V_0=V$, a rotation $a:i\mapsto i+1$ and a slide $b:1\mapsto 0$,
+$0\mapsto\bot$, $i\mapsto i$ ($i\ge2$), with two colours (cell 0 red) or identity colours. Then
+$\min(\mathcal R_n)=2^n-1$ for every $n\ge 4$. More generally, for $n\ge 7$, any filter with $V_0=V$, two
+vertices of disjoint colours, and words realising every orientation-preserving partial injection of rank
+$\le n-1$ has $\min=2^n-1$.
+\end{theorem}
+\begin{proof}[Proof outline]
+The letters generate every orientation-preserving partial injection of rank $\le n-1$ (explicit words: slide
+moves $c_p=a^{n-p}ba^p$ and rotations). In the set-family characterisation of
+minimal estimators, every member family must then be a chain, and two counting bounds (A: tops of chains
+above level $h$; B: $k$-sets each lie in $\ge k$ maximal chains) give $\ge 2^n-1$ maximal chains for
+$n\ge 7$. For $n=4,5,6$ the value is computed by SAT.
+\end{proof}
+\status{paper proof for $n\ge 7$ (\supp{corridor-tightness-and-ring/README.md} \S1); the finite arithmetic for
+$7\le n\le 20$ is kernel-checked in Lean by \texttt{decide} (\texttt{ring\_finite\_7\_20},
+\supp{corridor-tightness-and-ring/lean/RingBound.lean}); $n=4,5,6$ by two independent SAT encodings. One step of the
+generation lemma is written informally; the generation fact was brute-forced for $n\le 10$.}
+
+Theorems~\ref{thm:C} and~\ref{thm:ring} contrast a line, where an estimator can forget the bottom of the
+belief, with a ring, where nothing can be forgotten.
+
+\subsection{Corridors with offices and anonymous detectors}
+
+\begin{theorem}[corridor with offices]\label{thm:offices}
+Corridor segments are joined by $\sym c$-doors forming an arbitrary multigraph $G$ (loops, parallel doors,
+several components allowed); each $\sym o$-door joins a segment and an office; $O$ is the set of segments
+with an office (\emph{office segments}). Detectors report only $\sym c$ or $\sym o$, the start is unknown and the task is to report a
+consistent region. Then:
+\begin{enumerate}
+\item if a $\sym c$-door joins two office segments (possibly the same one), $\min=2$;
+\item otherwise, if some office segment has a $\sym c$-door, $\min=3$;
+\item otherwise $\min=2$ if $O\ne\emptyset$ and $G$ has a door, and $\min=1$ else.
+\end{enumerate}
+\end{theorem}
+\begin{proof}[Proof outline]
+(1) Self-sustaining pair: if a belief contains a segment it contains both ends $a,b$ of the
+office-office door; if it contains an office it contains offices $m_a,m_b$ of $a,b$. The estimator
+``answer $m_a$ after an odd trailing $\sym o$-run, else $a$'' is valid; $\sym c$ and $\sym c\sym o$ have
+disjoint beliefs. (2) The histories $\sym c\sym o\sym o$, $\sym c\sym o$, $\sym c\sym o\sym o\sym c$ have
+pairwise disjoint beliefs (office segments, offices, other segments), so $\min\ge 3$; a three-state
+estimator tracks the parity of the trailing run and answers from a pair $p,p'$ of office segments joined
+by a \emph{shortest odd walk}. Other choices of $p$ fail on 60 of 7,502 small worlds.
+\end{proof}
+\status{parts 1--2 in Lean (\texttt{selfsust}, \texttt{parEst\_valid}, \texttt{lb2}, \texttt{lb3},
+\texttt{D3\_valid}, \texttt{H\_of\_min}; \supp{synthetic-floor-plans/lean/PropA.lean}); part 3 and the existence of
+the shortest-odd-walk pair are paper arguments. Exhaustive check on all 33,866 simple-graph, single-door worlds with
+$\le 5$ segments (every office set), and 3,000 random worlds with $\le 9$ segments including self-loops and
+multi-door offices, 0 mismatches. The result does not extend to general
+buildings: anonymous detectors on random BSP buildings give certified minima up to 17.}
+
+%======================================================================
+\section{Unique doorway beams: closed forms}\label{sec:idbeams}
+
+\subsection{Setting}
+
+A \emph{building} is a finite multigraph $G=(R,D)$ of rooms and doors, $n=|R|$. A door has two distinct
+ends $\{x,y\}$ or is a \emph{loop} $\{x\}$ (loops arise only after contracting silent doors). Rooms are
+\emph{adjacent} if an ordinary door joins them; $P$ is the number of adjacent pairs; a \emph{triangle} is
+three pairwise adjacent rooms; $t$ is the number of adjacent pairs that lie in a triangle. In the sensing
+model \textsf{id}~\cite{TCBCL14} every doorway has a beam with a unique identity that reports which door was
+crossed, not the direction; the start is unknown. The filter $F_{\mathrm{id}}$ has vertices $R$, all
+initial, observations $D$, transitions $x\xrightarrow{d}y$ iff $d$ joins $x$ and $y$ (for a loop,
+$x\xrightarrow{d}x$), and colours $c(r)=\{r\}$. After at least one door the belief is contained in the ends
+of the last door, so every non-initial belief is a singleton or an adjacent pair. $\Udet$ is the least size
+of a complete deterministic estimator that always reports a room of the current belief.
+
+\begin{remark}[what $\Udet$ is not]\label{rem:K3}
+$F_{\mathrm{id}}$ itself has $n$ vertices, so the nondeterministic Zhang--Shell minimum is at most $n$ for
+every building (Remark~\ref{rem:nondet}). For the triangle $K_3$ it is at most 3, whereas $\Udet(K_3)=5$.
+The triangle phenomenon below is a property of deterministic estimators, which a robot can run with
+$O(\log n)$ bits.
+\end{remark}
+
+\begin{lemma}[localisation]\label{lem:loc}
+If $G$ is connected and loop-free with $n\ge 3$, every singleton $\{v\}$ and every adjacent pair is a
+reachable belief. Hence the belief tracker has exactly $1+P+n$ states.
+\end{lemma}
+\begin{proof}
+Take any door $d_0$ with ends $\{x',y'\}$ and a room $z\notin\{x',y'\}$. A path from $x'$ to $z$ leaves
+$\{x',y'\}$ along a door $d_1=\{u,w\}$ with $w\notin\{x',y'\}$; then the belief after $d_0d_1$ is $\{w\}$,
+and walking from $w$ keeps the belief a singleton. Pairs are $B(d)=\mathrm{ends}(d)$.
+\end{proof}
+\status{Lean: \texttt{loc} (\supp{real-building-maps/lean/IdBeamsFull.lean}); the count $1+P+n$ is a paper
+argument.}
+
+\subsection{Connected buildings}
+
+\begin{theorem}[unique beams]\label{thm:id1}
+Let $G$ be connected and loop-free with $n\ge 3$ rooms. Then
+\begin{enumerate}
+\item $\Udet\ge n$;
+\item if $G$ is triangle-free, $\Udet=n$;
+\item if $G$ has a triangle, $n+1\le\Udet\le n+t+1$.
+\end{enumerate}
+In particular $\Udet=n$ if and only if $G$ is triangle-free.
+\end{theorem}
+\begin{proof}
+(1) The $n$ singletons are reachable (Lemma~\ref{lem:loc}) and pairwise colour-disjoint
+(Lemma~\ref{lem:clique}). (2) and the lower bound in (3) are the connected case of Theorem~\ref{thm:id3}
+below. For the upper bound in (3), take states $q_0$ (initial), $q_c$ for every room $c$ (output $c$) and
+$p_e$ for every triangle pair $e=\{u,v\}$ (output $u$). On a door $d=\{x,y\}$: from $q_0$ go to $p_{xy}$ if
+$\{x,y\}$ is a triangle pair, else to $q_x$; from $q_c$ go to $q_{\text{other end}}$ if $c\in d$, otherwise
+to $q_y$ if exactly one end $x$ is adjacent to $c$ with $\{c,x\}$ not a triangle pair, otherwise to $q_x$;
+from $p_{uv}$ stay if $d=\{u,v\}$, go to $q_y$ if exactly one end $x\in\{u,v\}$, else to $q_x$. One checks
+the invariant: a singleton belief $\{c\}$ sits at $q_c$; a non-triangle pair $\{x,y\}$ at $q_x$ or $q_y$; a
+triangle pair at its $p$-state. In the only non-immediate step, belief $\{c,w\}$ at $q_c$ and door $\{w,u\}$
+with $c\notin d$, a common neighbour $u$ of $c$ and $w$ would make $\{c,w\}$ a triangle pair, so the run
+moves to $q_u$.
+\end{proof}
+\status{(1), (2), the lower bound of (3), and the equivalence ``an $n$-state valid estimator exists iff
+triangle-free'' are proved in Lean (\texttt{min\_ge}, \texttt{upper}, \texttt{min\_gt\_of\_triangle},
+\texttt{exists\_n\_iff}, \supp{real-building-maps/lean/IdBeamsFull.lean}; standard axioms only; we re-ran the
+file). The Lean predicate \texttt{Valid} (output in the belief whenever the belief is non-empty) matches the
+solver's check by inspection, not formally. The upper bound $n+t+1$ is a paper proof; the explicit estimator
+was verified by an independent product search on the 18 connected ipa maps (and, as a sanity check, on the
+2 disconnected ones, which lie outside the hypothesis).}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.62\linewidth]{fig/thm1_gap.pdf}
+\caption[Unique beams: theory against data]{Theorem~\ref{thm:id1} against data: the excess $\Udet-n$ over the room count for connected
+unique-beam buildings with a triangle, plotted against the number $t$ of triangle pairs. Dashed: the proved
+bounds $1$ and $t+1$. Filled dots: all connected graphs with $\le 6$ rooms (exhaustive); circles: certified
+optima on ipa maps and HouseExpo room graphs (marker size grows with multiplicity). All 922 triangle-free
+connected real instances have $\Udet=n$ exactly and are not shown. Every computed value lies in $[2,t]$;
+only $\ge 1$ is proved. Not shown: office\_e ($t=58$), where only $7\le\Udet-n\le 33$ is known, and NLB
+(also an open interval; Section~\ref{sec:ipa}). Data: \supp{real-building-maps/csv/fig4_theorem1_realmaps.csv},
+\path{.../fig5_idbeam_smallgraphs.csv}, including lab\_f ($\Udet=65$, Section~\ref{sec:ipa}).}
+\label{fig:thm1}
+\end{figure}
+
+\subsection{General multigraphs and partial instrumentation}
+
+Call a connected component $C$ of $G$ \emph{rich} if $|C|\ge 3$ or $C$ has a loop, a \emph{pair component}
+if $|C|=2$ and loop-free, and \emph{dead} if $|C|=1$ and loop-free. Let $N=\sum_{C\text{ rich}}|C|+\#\{\text{pair
+components}\}$.
+
+\begin{theorem}[any multigraph]\label{thm:id3}
+(i) $\Udet\ge\max(1,N)$. (ii) If $G$ has no triangle, $\Udet=\max(1,N)$. (iii) If $G$ has a triangle,
+$\Udet\ge N+1$.
+\end{theorem}
+\begin{proof}
+(i) The singletons $\{v\}$ of rich components (Lemma~\ref{lem:loc} inside the component, or a loop) and the
+beliefs $\{a,b\}$ of pair components are reachable and pairwise colour-disjoint.
+
+(ii) If $N=0$ there are no doors and one state suffices. Otherwise use states $q_v$ for $v$ in rich
+components (output $v$) and $p_C$ for pair components (output a room of $C$), any initial state, and on door
+$d$: (P) a door of a pair component $C$ goes to $p_C$; (L) a loop at $x$ goes to $q_x$; otherwise
+$d=\{x,y\}$ lies in a rich component, and from $q_c$: (T1) if $c\in d$ go to $q_{\text{other end}}$; (T2) else
+if exactly one end $x$ is adjacent to $c$ go to $q_y$; (T3) else go to $q_x$; from $p_C$ go to $q_x$. The rules
+are well defined because both ends adjacent to $c$ would form a triangle. By induction, a singleton belief
+$\{v\}$ is at $q_v$, a pair belief $\{c,w\}$ inside a rich component is at $q_c$ or $q_w$, and a pair
+component belief $C$ is at $p_C$. The critical case is belief $\{c,w\}$ at $q_c$ and door $\{w,u\}$ with
+$c\notin d$: the new belief is $\{u\}$, $w$ is adjacent to $c$, and $u$ adjacent to $c$ would give a triangle,
+so (T2) moves to $q_u$.
+
+(iii) Suppose a valid estimator has exactly $N$ states. The $N$ beliefs of (i) occupy all states, with
+pairwise distinct outputs, so every history with belief $\{v\}$ ends in the unique state $q_v$ with output
+$v$, and for an ordinary door $d=\{v,u\}$ in a rich component $\delta(q_v,d)=q_u$. Let $\{a,b,c\}$ be a
+triangle with doors $d_{ab},d_{ac},d_{bc}$. The history $d_{ab}$ ends at $q_a$ or $q_b$ and crossing $d_{ab}$
+again swaps them, so some history $h_1$ with belief $\{a,b\}$ ends at $q_a$; likewise some $h_2$ with belief
+$\{a,c\}$ ends at $q_a$. Then $h_1d_{bc}$ has belief $\{c\}$ and $h_2d_{bc}$ has belief $\{b\}$, but both end at
+$\delta(q_a,d_{bc})$, which would need outputs $c$ and $b$.
+\end{proof}
+\status{paper proof (\supp{real-building-maps/theorem_idbeams.md}); for connected loop-free $G$, (ii)'s
+estimator and (iii) are the Lean theorems \texttt{upper} and \texttt{lower\_tri}. Rule (P) is needed:
+without it a rule can jump to a nonexistent state of a 2-room component. Independent checks: about 2,300 random multigraphs (SAT minimisers of three independent re-implementations),
+0 mismatches;
+54 certified rewired real graphs (Section~\ref{sec:control}), 0 mismatches.}
+
+\paragraph{Partial instrumentation.} Suppose only a set $I\subseteq D$ of doors carries beams; crossing any
+other door is silent. The \emph{zones} are the components of $(R,D\setminus I)$, and $G/I$ is the multigraph on
+zones whose doors are the beams (a beam inside one zone becomes a loop). Every belief is a union of zones and
+contraction commutes with the belief update, so valid estimators for $G$ and $G/I$ correspond and
+$\Udet(G)=\Udet(G/I)$.
+
+\begin{corollary}[partial instrumentation]\label{cor:partial}
+If no three distinct zones are pairwise joined by beams, then
+\[\Udet=\max\Bigl(1,\sum_{C}w(C)\Bigr),\qquad w(C)=\begin{cases}|C| & \text{if $C$ has $\ge3$ zones or a loop beam,}\\
+1 & \text{if $C$ has 2 zones and no loop,}\\ 0&\text{otherwise,}\end{cases}\]
+summing over the components $C$ of $G/I$. If three zones are pairwise beam-joined, $\Udet\ge\sum_Cw(C)+1$.
+\end{corollary}
+\status{paper (reduction lemma plus Theorem~\ref{thm:id3}). Exact on all 1,141 real
+partial-instrumentation instances without a zone triangle (105 with loops), and on the random multigraphs of
+three independent re-implementations (about 2,300 in total). The tempting wording ``$\Udet$ equals the number of localisable zones'' is
+false: rooms $a$--$b$ silent, $b$--$c$ beam, $c$--$d$ silent gives two zones, none localisable, and
+$\Udet=1$.}
+
+\subsection{The localisation-status reporter}
+
+The \emph{status reporter} outputs the room when the belief is a singleton and ``?'' otherwise, exactly on
+$L(F)$ with don't-cares elsewhere; this is O'Kane--Shell's deterministic filter minimisation~\cite{OS17} posed
+on the tracker. Let $G_3$ be the union of the components with $\ge3$ rooms (loop-free setting), $N_3=|V(G_3)|>0$,
+and $\chi'_s(G_3)$ the strong chromatic index of its underlying simple graph (colour the adjacent pairs so that
+pairs sharing a room or joined by a door get different colours). We write $\Lst$ for the least number of
+states of a valid deterministic status reporter.
+
+\begin{theorem}[status reporter]\label{thm:L}
+$\Lst=N_3+\chi'_s(G_3)+1$. For connected $G$ with $n\ge3$, $\Lst=n+1+\chi'_s(G)$.
+\end{theorem}
+\begin{proof}[Proof outline]
+Lower bound: the conflict-graph colouring bound of deterministic filter reduction~\cite{OS17}. Singletons need
+distinct states; pair beliefs need ``?''-states, and two pairs conflict when they share a room (witness: the
+shared door) or are joined by a door; the conflict graph contains the square of the line graph; the initial
+belief conflicts with every pair. Upper bound: one ``?''-state per strong colour class; from a class state a
+door meets at most one pair of the class, which determines the successor.
+\end{proof}
+\status{paper proof; 0 mismatches on all 141 connected graphs with $\le 6$ rooms, on 1,019 certified real
+rows, and in three independent re-implementations (114, 239, 588 random graphs). Computing $\chi'_s$ is $\NP$-hard in
+general~\cite{Mah02}; on the real maps it takes milliseconds by SAT. Since $\chi'_s\ge\deg u+\deg v-1$ for
+every door $uv$, star-shaped buildings (Freiburg101, lab\_a, office\_g, office\_h) admit no compression of
+the exact reporter: $\Lst$ equals the tracker size.}
+
+%======================================================================
+\section{A certified study on public building maps}\label{sec:data}
+
+\subsection{Pipeline and certificates}\label{sec:pipeline}
+
+All minima below were computed by an exact solver (\supp{certified-solver/lazymin.py}) and then checked by an
+independent checker of about 300 lines that imports nothing from the solver
+(\supp{certified-solver/check_cert.py}). A certificate consists of access strings, claimed incompatible pairs with
+witness strings, optionally a bisimulation partition, and claims: a clique (lower bound,
+Lemma~\ref{lem:clique}), a SAT lower bound with a DRAT proof checked by \texttt{drat-trim}~\cite{WHH14}, or an
+explicit complete DFA (upper bound) checked by exact product search. Every number reported as certified is
+printed by the checker, not by the solver. The certificate format is proved sound and complete
+(certificate-soundness theorem in \supp{certified-solver/README.md}; core lemmas in Lean). For the hardest unique-beam instances we used a
+direct encoding (\supp{real-building-maps/code/idcert.py}) whose CNF the checker rebuilds itself, so a bug in
+the encoder can only make a check fail.
+
+\subsection{Data and licences}
+
+\begin{itemize}
+\item \textbf{ipa room-segmentation maps}~\cite{BAV16}: 20 maps with ground-truth room segmentations from
+  the \texttt{ipa\_coverage\_planning} repository (branch \texttt{noetic\_dev}; LGPL per its
+  \texttt{package.xml}). Eight are laser scans (Freiburg 52, 79, 101; lab\_a, b, c, d, f), twelve are
+  drawn plans (Intel lab, lab\_ipa, NLB, office\_a--i). Rooms are ground-truth components of at least
+  1\,m$^2$; doorways are contact components between room labels at least 0.4\,m wide.
+\item \textbf{HouseExpo}~\cite{HouseExpo}: 1,000 houses with at least 3 regions, drawn from a random sample
+  of 3,000 plans. The repository is MIT-licensed, but the plans derive from SUNCG~\cite{SUNCG}, whose terms are
+  restrictive; we used the data locally and did not redistribute it. Regions come from our own
+  distance-transform segmentation, which under-segments (median 5 regions against a median annotated room
+  count of 7). Certificates were checked during the run and then deleted for disk space; only the checker's
+  verdicts are kept (\supp{real-building-maps/csv/he_rows.csv}). An independent re-solve of 267 sampled
+  instances found 0 mismatches.
+\end{itemize}
+No map or plan file is included in the repository; only derived graphs, results and code.
+
+\subsection{Sensing models and tasks}
+
+Motion inside a room is unobserved, observations happen at doorway crossings, and the start is unknown.
+Table~\ref{tab:sensing} lists the sensing models.
+
+\begin{table}[t]
+\centering\small
+\caption{Sensing models: what the robot observes when it crosses a door.}\label{tab:sensing}
+\begin{tabular}{@{}ll@{}}
+\toprule
+model & observation on crossing a door\\
+\midrule
+\textsf{id} & the door's identity (Section~\ref{sec:idbeams})\\
+\textsf{iddir} & identity and direction\\
+\textsf{compass} & crossing heading\\
+\textsf{place} & class of the entered room (by area)\\
+\textsf{pcompass} & heading and class\\
+\textsf{cat}, \textsf{ccompass} & semantic category of the entered room (HouseExpo), with heading\\
+\textsf{idP@}$q$ & identity beams on a random fraction $q$ of doors, others silent\\
+\textsf{crash}, \textsf{step} & grid robot: drive until contact; unit steps with bump detection\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two tasks are minimised. We write $U=\Udet$ for the first: report a room, or a place class, consistent with
+the history (Definition~\ref{def:udet}). The second is $\Lst$, the status reporter of Theorem~\ref{thm:L};
+for \textsf{place} we use a stricter variant of it (\supp{real-building-maps/README.md} \S3).
+
+\subsection{Results on the ipa maps}\label{sec:ipa}
+
+Table~\ref{tab:ipa} lists reach (tracker size), $U$ and $\Lst$ for the room task. Of the 560 ipa instances
+(20 maps, 28 sensing/task combinations), $U$ was certified on 522: 521 by the standard pipeline (60\,s per
+SAT call, total times up to 101\,s) and lab\_f/\textsf{id} by the dedicated unique-beam encoding of
+Section~\ref{sec:pipeline}. 494 were certified in under 10\,s (88.2\% of all instances). Among certified
+instances the reach has median 22, 90th percentile 52 and maximum 134. Of the 521 lower bounds from the
+standard pipeline, 419 are trivial cliques of colour-disjoint beliefs and 98 needed DRAT. $\Lst$ was certified
+on 551 instances: 550 by the standard pipeline and lab\_f/\textsf{id} ($\Lst=84$) in a separate run.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption[The 20 ipa buildings]{The 20 ipa buildings, room task: reach\,/\,$U$\,/\,$\Lst$ (\textsf{id}) or reach\,/\,$U$ (others).
+Intervals are certified bounds where the optimum is open; ``tri'' is the number of triangles in the room
+graph. Bold: values obtained with the dedicated unique-beam encoding (Section~\ref{sec:pipeline});
+$^\ast$: lower bound $57$ from Theorem~\ref{thm:id1}(3) (Lean), not checker-certified (the checker certifies
+$[56,71]$). ``--'': not certified (NLB $\Lst$) or no upper bound known (office\_e \textsf{compass}). The
+\textsf{idP@0.5} column is random seed~0 of three. Source:
+\supp{real-building-maps/csv/fig1_ipa_overview.csv} and \supp{real-building-maps/README.md} \S4.}\label{tab:ipa}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrrrlllll@{}}
+\toprule
+map & kind & $n$ & doors & tri & \textsf{id} & \textsf{compass} & \textsf{place} & \textsf{pcompass} & \textsf{idP@0.5}\\
+\midrule
+Freiburg101 & scan & 10 & 9 & 0 & 20/10/20 & 6/3 & 5/4 & 8/7 & 10/5\\
+Freiburg52 & scan & 10 & 11 & 2 & 22/13/21 & 13/5 & 9/4 & 12/8 & 12/6\\
+Freiburg79 & scan & 18 & 15 & 0 & 32/16/32 & 12/6 & 11/7 & 15/10 & 18/9\\
+NLB & plan & 56 & 67 & 6 & 118/[57$^\ast$,71]/-- & 113/[20,56] & 22/9 & 47/23 & 52/26\\
+lab\_a & scan & 46 & 45 & 0 & 92/46/92 & 11/5 & 9/6 & 11/9 & 46/23\\
+lab\_b & scan & 24 & 24 & 0 & 49/24/36 & 108/20 & 33/12 & 47/22 & 24/12\\
+lab\_c & scan & 17 & 17 & 0 & 34/17/34 & 18/7 & 9/6 & 13/10 & 16/8\\
+lab\_d & scan & 15 & 21 & 2 & 34/18/27 & 83/[19,21] & 32/15 & 28/15 & 13/8\\
+lab\_f & scan & 63 & 68 & 1 & 131/\textbf{65}/84 & 560/[74,460] & 134/[32,58] & 107/[40,42] & 60/31\\
+lab\_intel & plan & 26 & 27 & 1 & 51/27/51 & 12/5 & 6/4 & 13/10 & 26/13\\
+lab\_ipa & plan & 10 & 12 & 0 & 21/10/19 & 25/7 & 12/7 & 13/9 & 10/5\\
+office\_a & plan & 27 & 36 & 3 & 58/31/53 & 76/[20,70] & 14/4 & 31/13 & 23/13\\
+office\_b & plan & 30 & 37 & 1 & 64/32/61 & 62/[15,36] & 10/4 & 24/10 & 24/12\\
+office\_c & plan & 34 & 34 & 1 & 69/36/48 & 58/[20,27] & 18/8 & 30/16 & 36/18\\
+office\_d & plan & 25 & 29 & 3 & 53/29/45 & 26/6 & 12/6 & 30/16 & 24/12\\
+office\_e & plan & 32 & 62 & 26 & 95/\textbf{[39,65]}/71 & 5141/[4,--] & 26/6 & 97/32 & 10/5\\
+office\_f & plan & 27 & 28 & 0 & 54/27/51 & 30/9 & 10/5 & 19/10 & 26/13\\
+office\_g & plan & 36 & 38 & 0 & 72/36/72 & 10/3 & 3/2 & 6/3 & 36/18\\
+office\_h & plan & 21 & 20 & 0 & 42/21/42 & 10/5 & 3/2 & 6/5 & 22/11\\
+office\_i & plan & 27 & 30 & 0 & 54/27/53 & 24/9 & 7/3 & 14/7 & 30/15\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{The closed forms explain the unique-beam column.} For every triangle-free connected map,
+$U=n$ (Theorem~\ref{thm:id1}); for the connected maps with a triangle the certified values lie in
+$[n+2,n+t]$, and a single triangle ($t=3$) gives excess exactly $2$. The disconnected map lab\_intel (two
+components, $N=25$) has $U=27=N+2$, as Theorem~\ref{thm:id3}(iii) allows. Over the ipa and HouseExpo maps
+together, all 922 triangle-free connected \textsf{id} instances have $U=n$ (Figure~\ref{fig:thm1}). Partial
+instrumentation (\textsf{idP}) is exact by Corollary~\ref{cor:partial} on every instance without a zone
+triangle.
+We have no closed form for \textsf{place}, \textsf{cat} or the compass models.
+
+\paragraph{The largest laser scan.} lab\_f (63 rooms, one triangle, $t=3$) has $\Udet=65=n+2$: the
+checker reports a clique of 63, an UNSAT proof at $k=64$ (291,008 variables, 13,070,819 clauses) verified by
+DRAT, and a 65-state witness, ``\texttt{CERTIFIED 65 <= min(F) <= 65 (OPTIMUM)}''. The check takes about
+30--40\,s. It needs the DRAT proof file (330\,KB), which is not in the repository (Appendix~\ref{app:repro}).
+
+\paragraph{Open instances.} office\_e/\textsf{id}: $39\le U\le65$ (DRAT-certified lower bound; attempts at
+$k=42,45,50$ did not finish in about 9.5 CPU-minutes each). NLB/\textsf{id}: $57\le U\le 71$; the lower bound is
+the Lean-checked triangle bound and the upper bound the explicit estimator of Theorem~\ref{thm:id1}(3), verified
+by product search; the checker itself certifies only $[56,71]$, and our direct CNF ($\approx$28M clauses at
+$k=60$) ran out of memory. Compass instances with large trackers are open: lab\_f $[74,460]$ (560 beliefs) and
+office\_e (5,141 beliefs). Unit-step bump robots exceeded $2\cdot10^5$ beliefs on all 9 maps tried.
+
+\subsection{HouseExpo}
+
+Of 8,000 instances (1,000 houses, 8 sensing/task combinations), $U$ was certified on 7,975 and $\Lst$ on all 8,000;
+99.6\% of all instances were certified in under 10\,s. These houses are small: median $n=6$, median reach 8,
+maximum 81. The count of 8,000 reflects many easy cases and should not be read as evidence of scale.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.48\linewidth]{fig/bits_saved.pdf}\hfill
+\includegraphics[width=0.48\linewidth]{fig/cert_rate.pdf}
+\caption[Savings and certification rates]{Left: memory saved by the minimal deterministic estimator over the belief tracker, in bits, over all
+certified room-task rows (all sensing models). Right: share of room-task instances certified optimal within
+the time budget (60\,s for ipa and HouseExpo, 30--60\,s for the synthetic study), by tracker size. Bin counts:
+ipa 150, 84, 38, 5, 2 instances; HouseExpo 4,887, 100, 13; synthetic 369, 137, 98, 41, 12 (657 of the 761
+synthetic instances have recorded solve times; \supp{synthetic-floor-plans/README.md} \S10). The ipa counts are
+those of the standard pipeline, in which lab\_f/\textsf{id} is uncertified. Source:
+\path{papers/src/fig/make_figs.py}.}
+\label{fig:savings}
+\end{figure}
+
+\subsection{How much does minimisation save?}
+
+\paragraph{Over the belief tracker: about one bit.} Over all certified room-task rows, the median of
+$\lceil\log_2\mathrm{reach}\rceil-\lceil\log_2 U\rceil$ is 1, on ipa (261 rows: 31 save 0 bits, 217 save 1,
+13 save 2) and on HouseExpo (4,990 rows: 1,436, 3,434 and 120); see Figure~\ref{fig:savings}. For unique beams
+Theorem~\ref{thm:id1} explains this: reach $=1+P+n$ against $U=n$, and in sparse building graphs $P$ is close
+to $n$. For directional unique beams (\textsf{iddir}) the median saving is 0.
+
+\paragraph{Over the given filter: nothing for unique beams.} The given filter $F_{\mathrm{id}}$ has $n$
+vertices, and in connected buildings $U\ge n$ (Theorem~\ref{thm:id1}). Over all certified \textsf{id} room
+rows, $U>n$ on 8 of the 18 certified ipa rows and 34 of 1,000 HouseExpo
+rows, $U=n$ on 9 and 919, and $U<n$ only on 1 and 47 rows (disconnected room graphs with 2-room or isolated components, as Theorem~\ref{thm:id3} predicts). For
+coarser sensing (\textsf{compass}, \textsf{place}, \textsf{idP}) $U<n$ is common, because union freedom lets the
+estimator answer a representative room; but the $n$-vertex given filter is nondeterministic and cannot be run
+without tracking subsets, so this comparison flatters minimisation.
+
+\paragraph{The exact reporter compresses little.} On the ipa maps the median $\Lst/\mathrm{reach}$ is 0.95
+over the unique-beam room rows and 0.67 over all certified rows (all sensing models, both tasks); on
+HouseExpo the corresponding medians are 1.0 and 0.94. On star-shaped buildings it is 1
+(Theorem~\ref{thm:L}).
+
+\subsection{Random-rewiring control}\label{sec:control}
+
+To test whether ease of certification is a property of real buildings, each ipa room graph was rewired three
+times by degree-preserving double-edge swaps (rooms, areas, degrees and place classes unchanged), and the same
+60\,s pipeline was run on \textsf{id}, \textsf{place} and \textsf{idP@0.5} (Table~\ref{tab:control}).
+
+\begin{table}[t]
+\centering\small
+\caption[Random-rewiring control]{Random-rewiring control: certification on the real and the rewired ipa room graphs, with the same
+60\,s pipeline. In the ``real'' rows lab\_f/\textsf{id} counts as uncertified (\supp{real-building-maps/csv/ipa.jsonl};
+counts as in \supp{real-building-maps/README.md} \S6).}\label{tab:control}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+sensing & set & $U$ certified & $\Lst$ certified & median reach & max reach & $U$ certified $<10$\,s\\
+\midrule
+\textsf{id} & real (20) & 17 & 18 & 52 & 95 & 8\\
+\textsf{id} & rewired (60) & 51 & 54 & 47.5 & 107 & 33\\
+\textsf{place} & real & 19 & 20 & 10.5 & 134 & 19\\
+\textsf{place} & rewired & 56 & 60 & 15 & 141 & 55\\
+\textsf{idP@0.5} & real & 20 & 20 & 24 & 60 & 20\\
+\textsf{idP@0.5} & rewired & 60 & 60 & 22 & 49 & 60\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Certification rates and instance sizes are essentially the same on random topologies. Under this crude null
+model, this suggests that the ease we observe comes from the sensing models and the instance sizes rather than
+from real building structure. One effect of real
+topology survives for the \textsf{place} sensor: real buildings give smaller trackers (total reach 1,155 vs
+1,583 over matched pairs) and smaller $U$ ($U_{\text{rewired}}>U_{\text{real}}$ in 29 of 53 matched certified
+pairs, $<$ in 8). We record this as an observation, not a tested hypothesis. Rewiring often disconnects the
+graph (18 of 20 real graphs are connected, against 8 of 20 on average for rewirings), which makes it a
+crude null model; but it provides an out-of-sample test of Theorem~\ref{thm:id3}: on the 54 certified rewired
+\textsf{id} instances, all 30 triangle-free optima equal $\max(1,N)$, all 21 optima with a triangle are $\ge N+2$,
+and all 3 open intervals are consistent.
+
+\subsection{Contact-sensing robots}
+
+For grid robots that drive until contact, union semantics often degenerates: $U=1$ on 6 of 19 certified maps
+at 1\,m cells and on 14 of 18 at 0.5\,m, and results flip with the cell size (Freiburg101: $U=33$ at 1\,m,
+$U=1$ at 0.5\,m). The exact reporter $\Lst$ was certified on all 20 maps at 1\,m with trackers up to 3,639 beliefs
+(NLB: $\Lst=2{,}519$); these are deterministic exact tasks where a clique of singletons usually certifies the
+bound. So tracker size is a poor predictor of solver difficulty: the same pipeline failed on a 118-belief
+unique-beam instance (NLB).
+
+\subsection{An earlier synthetic study}\label{sec:synthetic}
+
+Before the real-map study we certified union minimisation on 761 instances (sensing models, tasks and grid
+robots on a smaller set of buildings) built from drawn floor plans: hand
+drawn offices, a warehouse, a hospital wing, random BSP buildings with 8--20 rooms, segmented loop and straight
+corridors, symmetric buildings and grid robots (\supp{synthetic-floor-plans/README.md}). Findings:
+\begin{itemize}
+\item \textbf{Sizes.} Beam and doorway worlds reached 1--281 beliefs on 5--28 regions (median reach$/n=2.0$);
+  grid robots with step and bump actions reached 1,444--83,682.
+\item \textbf{Savings.} Median saving over solved union instances 1.3 bits. On BSP buildings with anonymous
+  detectors the solved-only medians are strongly biased: for 16 and 20 rooms the median certified \emph{lower
+  bound} over all instances is 13.5 and 15.5, against solved-only medians of 5 and 6.
+\item \textbf{Feasibility.} Certified within 30--60\,s: 369/369 instances below 25 beliefs, 132/137 at 25--49,
+  62/98 at 50--99, 12/41 at 100--199, 2/12 above. The smallest unsolved instance has 41 beliefs.
+\item \textbf{One-way doors are not monotone.} A single one-way door in a strongly connected 10-room building
+  raised the certified minimum from 2 to 7 (both values certified). In a sweep that adds one one-way door
+  while keeping the building strongly connected, the minimum rose in 19 of 88 variants, fell in 2 and was
+  unchanged in 67. Adding many random one-way doors can shrink estimators, partly because the robot gets
+  trapped and fewer histories occur; minima also dropped in a sweep that preserved strong connectivity.
+\item \textbf{Aliasing is non-monotone} for anonymous undirected detectors: one type gives $\min=1$
+  (Proposition~\ref{prop:U}), distinct identities give about $n$, and with 2, 3 or 6 detector types some
+  instances remain unsolved, so the trend in between is unknown.
+\item \textbf{Safety monitoring is a matter of encoding.} Colouring the nondeterministic filter by
+  ``in/out of a restricted room'' gives union minimum 1 whenever every belief contains an outside region.
+  A conservative alarm must be encoded on the determinised tracker; its minimum has medians 4.5--42.5 with
+  anonymous detectors (one case 109 states out of 114 beliefs).
+\item \textbf{Calibration.} On the two-agent ring of Zhang--Shell's Figure~1~\cite{ZS22} the certified minimum
+  is 4, matching their value.
+\item \textbf{Offices.} Corridor-with-offices worlds behaved exactly as Theorem~\ref{thm:offices} predicts (44 rows with an
+  adjacent office pair give 2, 10 without give 3).
+\end{itemize}
+
+\subsection{Limitations}
+
+No robot was run, no sensor noise or missed detection is modelled, and every instance assumes perfect
+segmentation into rooms and doorways. Only 8 maps are laser scans. HouseExpo regions come from our own
+heuristic segmentation and inherit SUNCG's provenance. Place-class thresholds are arbitrary. The minimised
+quantity is the deterministic minimum (Remark~\ref{rem:nondet}).
+
+%======================================================================
+\section{Discussion and open problems}\label{sec:disc}
+
+\paragraph{What the results say.} The semantic question raised by~\cite{ZS22b} has a clean answer for
+$\fm{smo}$ under both readings, and, for $\fm{sso}$, an obstacle to exact-budget reductions whose fooling identities are colours or common
+probes. For worlds without aliasing, checking an
+estimator is a $\coNP$ problem and finding one of polynomial size is in $\SigmaTwo$; in one-way worlds, unless
+$\coNP=\PSPACE$, $\PSPACE$-hardness of one-state estimation requires entry aliasing (in two-way worlds with a
+known start, exit aliasing suffices, Theorem~\ref{thm:R}(a)). On real building maps with doorway sensing, minimal deterministic
+estimators are small and certifiable, for unique beams given by elementary closed forms, and only about one bit
+smaller than the belief tracker.
+
+\paragraph{What is small, and what did not work.} For a robotics reader the honest bottom line is this.
+\begin{itemize}
+\item The saving over the belief tracker is about one bit (median); for directional unique beams it is zero.
+\item For unique beams in connected buildings there is no saving over the given $n$-vertex filter. Where
+  $U<n$ for coarser sensing, the comparison flatters minimisation, because the given filter is
+  nondeterministic.
+\item The exact status reporter compresses little (median $\Lst/\mathrm{reach}$ 0.95 on unique beams), and
+  not at all on star-shaped buildings.
+\item The rewiring control suggests that the ease of certification comes from the sensing models and instance
+  sizes, not from building topology; the null model is crude, because rewiring often disconnects the graph.
+\item For contact-sensing robots union semantics often degenerates ($U=1$), and the results flip with the cell
+  size.
+\item The corridor estimator of Theorem~\ref{thm:C} is larger than the tracker in practice (40 of 48 corridors),
+  and the offices theorem does not extend to general buildings (minima up to 17).
+\item No robot was run, no sensor noise is modelled, and only 8 maps are laser scans.
+\end{itemize}
+
+\paragraph{Open problems.}
+\begin{enumerate}
+\item The complexity of $\fm{sso}$ under \Rone{} (Problem~\ref{prob:sso}).
+\item The exact class of $\min\le k$ for injective worlds with polynomial $k$: between $\NP$- and
+  $\coNP$-hardness and $\SigmaTwo$. $\mathrm{DP}$-hardness by disjoint composition looks natural but has not
+  been carried out.
+\item The exact value of $\Udet$ for unique beams with triangles. Every computed value lies in $[n+2,n+t]$; only
+  $[n+1,n+t+1]$ is proved. The open real instances are office\_e $[39,65]$ and NLB $[57,71]$.
+\item Tightness of the corridor bound for $n=29$ and $n\ge 31$, and the sensing-only conjecture
+  $\mu(\mathrm{PId}_n)=2^{n-1}$ for $n\ge 6$.
+\item Theorem~\ref{thm:B} with one connected building or a bounded number of labels.
+\item Experiments with real robots, sensor noise and imperfect segmentation, where estimator size matters for
+  a physical resource.
+\end{enumerate}
+
+\section*{Acknowledgement}
+This work builds throughout on the papers of Yulin Zhang and Dylan A.~Shell, and on the ipa room-segmentation
+and HouseExpo datasets.
+
+%======================================================================
+\appendix
+\section{Verification status}\label{app:status}
+
+The table gives, for each numbered result, the kind of proof, the Lean declarations (if any), the computational
+checks; ``--'' means none. ``Standard axioms'' means \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound} or a
+subset; no file uses \texttt{sorry}, \texttt{admit} or \texttt{native\_decide}, and we re-ran the Lean files
+cited here (0 errors). Lean certifies the stated lemmas and the correctness of explicit constructions; it does
+not certify that a construction is a reduction, and it does not certify the complexity statements. (Lean
+formalisations of complexity theory exist elsewhere~\cite{SG26a,SG26b}; ours are small and problem-specific.)
+
+\begin{small}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{5.2cm}>{\raggedright\arraybackslash}p{5.0cm}@{}}
+\toprule
+result & proof & Lean (file: declarations) & computation\\
+\midrule\endhead
+Obs.~\ref{obs:readings} & text reading & -- & --\\
+Lem.~\ref{lem:sat} & paper & -- & used in all checks below\\
+Thm~\ref{thm:P} & paper & RigidTrack: \texttt{rigid\_unique}, \texttt{rigid\_exists}, \texttt{step}, \texttt{track} & 360 instances, family enumeration\\
+Thm~\ref{thm:T1} & paper & R1Core: \texttt{step}, \texttt{colour\_sub}, \texttt{no\_edge\_of\_conflict}, \texttt{edge\_of\_confined}, \texttt{rigid\_unique}, \texttt{rigid\_confined}, \texttt{wildcard} & 168 own + 560 by three independent re-implementations\\
+Obs.~\ref{obs:nopad} & computational & -- & 27/28 NO instances wrongly $\le k$\\
+Thm~\ref{thm:A} & paper & SsoLVacuous (remark) & 25 exact, 400 simulator checks; NO side thin\\
+Lem.~\ref{lem:Fset} & Lean & ProbeCollapse: \texttt{ext\_fooling\_card}, \texttt{ext\_fooling\_surj} & --\\
+Prop.~\ref{prop:B2} & Lean + routine & SSOBarrier: \texttt{coexist}, \texttt{reach\_sub\-singleton\_of\_\allowbreak disjoint}, \texttt{succ\_unique\_of\_\allowbreak disjoint} (under colour-disjoint simulator vertices; pigeonhole: R1Core) & 10 hard YES instances\\
+Thm~\ref{thm:probe} & Lean + routine & ProbeCollapse: \texttt{probe\_collapse} & --\\
+Turing route (Sec.~\ref{sec:sso}) & refuted & TrackerDeath: \texttt{tracker\_death}, \texttt{occupied\_restrict\_inc}, \texttt{restrict\_col}, \texttt{restrict\_sso} & even/odd unary example: 17 vs 18 (lower bound with a hand-checked SAT hint)\\
+Grid $\Gamma_n$ (Sec.~\ref{sec:sso}) & paper & -- & $n=2..5$\\
+Lem.~\ref{lem:derived} & paper & -- & --\\
+Thm~\ref{thm:universal} & paper & -- & $333+161$ own (4/5 labels, as stated); $44+299+744$ by independent re-implementations of an earlier 4/6-label variant\\
+Prop.~\ref{prop:U} & paper & OneLabel: \texttt{two\_states} & 2,600 random\\
+Thm~\ref{thm:R} & paper & RevProbe: \texttt{refute\_iff} (and \texttt{run\_cancel}, \texttt{run\_back}) & (c) 400 tuples; (d) 800 unions, 700 formulas\\
+Lem.~\ref{lem:pump} & Lean (generic) & Pump: \texttt{orbit}, \texttt{pump}, \texttt{probe\_insert}, \texttt{refutation\_preserved}, \texttt{killable\_invariant}, \texttt{unkillable\_survives} (exports only $\exists N$) & --\\
+Lem.~\ref{lem:group} & classical & -- & groups up to $S_9$\\
+Thm~\ref{thm:V} & paper & via Lemma~\ref{lem:pump} & 9,765 pairs; checker: 5,193 + 5,630 certificates\\
+Cor.~\ref{cor:sigma2} & paper & -- & inherited lower bounds\\
+Cor.~\ref{cor:C1} & paper & -- & inherited lower bounds\\
+Cor.~\ref{cor:C2} & paper & -- & 4,483 + 9,000 checks; ablation 24/800\\
+Thm~\ref{thm:G}, Cor.~\ref{cor:G2} & paper & -- & 1,050 + 2,193 worlds\\
+Thm~\ref{thm:B} & paper, corrected, \textbf{not re-checked by a checking agent} & -- & 470 small, 201 threshold, 51 exact\\
+Thm~\ref{thm:C} & paper & -- & closure for $n\le7$ (28,814 maps at $n=7$)\\
+Prop.~\ref{prop:Cstar} & computer-assisted & -- & C and Python agree for $n\le19$; single C program for $20\le n\le 28$, $n=30$; independent re-implementations of an earlier bound only\\
+Thm~\ref{thm:ring} & paper ($n\ge7$), SAT ($n\le6$) & RingBound: \texttt{ring\_finite\_7\_20} (\texttt{decide}) & generation brute-forced $n\le 10$\\
+Thm~\ref{thm:offices} & paper & PropA: \texttt{selfsust}, \texttt{correct}, \texttt{parEst\_valid}, \texttt{lb2}, \texttt{lb3}, \texttt{D3\_valid}, \texttt{H\_of\_min}, \texttt{H\_of\_none} & 33,866 exhaustive (simple graphs, single doors) + 3,000 random\\
+Lem.~\ref{lem:loc} & Lean & IdBeamsFull: \texttt{loc} & --\\
+Thm~\ref{thm:id1} & Lean except $n+t+1$ & IdBeamsFull: \texttt{min\_ge}, \texttt{upper}, \texttt{lower}, \texttt{lower\_tri}, \texttt{min\_gt\_of\_triangle}, \texttt{exists\_n\_iff} & 18 connected + 2 disconnected maps (upper bound), 112 small triangle graphs, 963 real connected rows\\
+Thm~\ref{thm:id3} & paper & connected case as above & $\approx$2,300 random, 54 rewired\\
+Cor.~\ref{cor:partial} & paper & -- & 1,141 real instances without a zone triangle\\
+Thm~\ref{thm:L} & paper & -- & 141 small, 1,019 real, 941 graphs of independent re-implementations\\
+Sec.~\ref{sec:data} (data) & certificates & -- & checker + drat-trim\\
+\bottomrule
+\end{longtable}
+\end{small}
+
+\section{Reproducibility}\label{app:repro}
+
+Paths are relative to the root of the repository. The Lean files compile, one at a time, against the Lean~4
+project in \path{lean/} (Lean \texttt{v4.38.0-rc2}, Mathlib pinned in \path{lean/lake-manifest.json}):
+\texttt{cd lean \&\& lake env lean ../supplement/}\emph{topic}\texttt{/lean/}\emph{File}\texttt{.lean}. Every
+\texttt{README.md} named below ends with the exact commands used for its numbers; we list the main entry
+points.
+
+\paragraph{What can and cannot be re-run from the repository alone.} Scripts use paths relative to their own
+location; the map-loading code expects the (not distributed) data under \supp{real-building-maps/data/}. The
+map images (ipa) and floor plans (HouseExpo) are
+not in the repository, so every command that rebuilds filters from maps (\path{idcert.py},
+\path{thm3b_check.py}, \path{rewire.py}, the batch runs) needs the data to be obtained separately. The DRAT
+proofs are not committed: for lab\_f the proof file (\path{sat.drat}, 330\,KB) referenced by
+\supp{real-building-maps/r3/lab_f/cert.json} is missing, so \path{check_cert.py} fails on the committed files
+until the proof is regenerated with \path{idcert.py}; the office\_e proof (336\,MB) is not distributed. The
+\texttt{drat-trim} binary~\cite{WHH14} is not committed either; \path{check_cert.py} expects it at
+\supp{certified-solver/ext/drat-trim/drat-trim} (source: \url{https://github.com/marijnheule/drat-trim}). Runnable
+from committed files alone: the Lean files, \path{fig/make_figs.py} and \path{fig/example_fig1.py} (run from the
+repository root; they use \supp{real-building-maps/csv/} and \supp{lib/}), and \path{check_cert.py} on
+certificates whose claims need no DRAT proof.
+
+\begin{small}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{5.6cm}>{\raggedright\arraybackslash}p{5.0cm}@{}}
+\toprule
+what & where & command / note\\
+\midrule\endhead
+Lean files (Appendix~\ref{app:status}) & \supp{wafr22-smo-literal/lean/RigidTrack.lean}, \supp{wafr22-smo-relaxed/lean/R1Core.lean}, \supp{wafr22-smo-relaxed/lean/SSOBarrier.lean}, \supp{wafr22-sso-open-half/lean/ProbeCollapse.lean}, \supp{wafr22-sso-open-half/lean/TrackerDeath.lean}, \supp{beam-worlds/lean/OneLabel.lean}, \supp{beam-worlds/lean/RevProbe.lean}, \supp{alias-free-worlds/lean/Pump.lean}, \supp{corridor-tightness-and-ring/lean/RingBound.lean}, \supp{synthetic-floor-plans/lean/PropA.lean}, \supp{real-building-maps/lean/IdBeamsFull.lean} & \texttt{lake env lean} from \path{lean/}, one file at a time; runnable from the repository\\
+Semantics reductions & \supp{wafr22-smo-literal/}, \supp{wafr22-smo-relaxed/red_smo.py}, \supp{wafr22-sso-open-half/} & see the reproduction sections of the respective \path{README.md}\\
+Beam worlds, Thm~\ref{thm:universal}, \ref{thm:R}, Prop.~\ref{prop:U} & \supp{beam-worlds/v2/} (\path{t_labels.py}, \path{rev_k1.py}, \path{cnf_rev.py}, \path{oneway_k1.py}, \path{onelabel.py}); earlier 4/6-label variant: \supp{beam-worlds/} (\path{realize.py}, \path{oneway.py}, \path{test_*.py}) & \supp{beam-worlds/README.md} \S10\\
+Injective worlds, Thm~\ref{thm:V} & \supp{alias-free-worlds/code/certcheck.py} and siblings & \supp{alias-free-worlds/README.md} \S4\\
+Group worlds and Thm~\ref{thm:B} & \supp{permutation-and-reversible-worlds/} & \supp{permutation-and-reversible-worlds/README.md} \S5\\
+Corridors, ring & \supp{corridors/}, \supp{corridor-tightness-and-ring/gencheck.py}, \supp{corridor-tightness-and-ring/r2/poibb3.c} & \supp{corridor-tightness-and-ring/README.md}\\
+Certificate checker & \supp{certified-solver/check_cert.py} (independent of the solver \supp{certified-solver/lazymin.py}) & \path{python3 -I} \supp{certified-solver/check_cert.py} \emph{filter} \emph{cert}; needs \texttt{drat-trim} for SAT lower bounds (not committed)\\
+lab\_f / office\_e certificates & \supp{real-building-maps/code/idcert.py} & \texttt{python3 idcert.py lab\_f\_scan 64 65} \emph{outdir} then the checker; needs the ipa map data; DRAT proofs not committed\\
+$n+t+1$ estimator on 20 maps & \supp{real-building-maps/code/thm3b_check.py} & \texttt{python3 -I thm3b\_check.py}; needs the ipa map data\\
+Rewiring control & \supp{real-building-maps/code/rewire.py}, \path{control_cmp.py}, \path{control_thm3.py} & \supp{real-building-maps/README.md} \S10; needs the ipa map data\\
+Real-map results & \supp{real-building-maps/csv/} (\path{ipa.jsonl}, \path{he_rows.csv}, \path{control.jsonl}, \path{fig*.csv}) & committed; the CSVs predate the dedicated lab\_f and office\_e certificates, and \path{make_figs.py} patches those two values\\
+Synthetic study & \supp{synthetic-floor-plans/} (\path{batch.py}, \path{csv/}) & \supp{synthetic-floor-plans/README.md}\\
+Figures of this paper & \path{papers/src/fig/make_figs.py}, \path{example_fig1.py} & run with \texttt{python3 -I} (resp.\ \texttt{-B}) from the repository root; runnable from the repository\\
+Map data & not in the repository & ipa maps: \texttt{ipa\_coverage\_planning} (LGPL); HouseExpo plans: SUNCG-derived~\cite{SUNCG}, not redistributed\\
+\bottomrule
+\end{longtable}
+\end{small}
+
+%======================================================================
+\begin{thebibliography}{99}\small
+
+\bibitem{BKM16}
+M.~Blondin, A.~Krebs, P.~McKenzie.
+\newblock The complexity of intersecting finite automata having few final states.
+\newblock \emph{Computational Complexity} 25(4):775--814, 2016.
+
+\bibitem{BAV16}
+R.~Bormann, F.~Jordan, W.~Li, J.~Hampp, M.~H\"agele.
+\newblock Room segmentation: survey, implementation, and analysis.
+\newblock In \emph{Proc.\ IEEE Int.\ Conf.\ Robotics and Automation (ICRA)}, pp.~1019--1026, 2016.
+
+\bibitem{CompanionI}
+D.~Lowry.
+\newblock Minimising combinatorial filters with a binary budget is NEXP-complete, even for exact
+specifications.
+\newblock Manuscript accompanying this paper (\path{papers/theory.pdf}).
+
+\bibitem{FSTW25}
+L.~Fleischer, F.~Stober, A.~Thumm, A.~Wei\ss.
+\newblock Membership and conjugacy in inverse semigroups.
+\newblock In \emph{Proc.\ ICALP 2025}, LIPIcs, doi:10.4230/LIPIcs.ICALP.2025.156. arXiv:2502.10103.
+
+\bibitem{FHL80}
+M.~Furst, J.~Hopcroft, E.~Luks.
+\newblock Polynomial-time algorithms for permutation groups.
+\newblock In \emph{Proc.\ 21st IEEE FOCS}, pp.~36--41, 1980.
+
+\bibitem{Koz77}
+D.~Kozen.
+\newblock Lower bounds for natural proof systems.
+\newblock In \emph{Proc.\ 18th IEEE FOCS}, pp.~254--266, 1977.
+
+\bibitem{LM90}
+G.~Lallement, R.~McFadden.
+\newblock On the determination of Green's relations in finite transformation semigroups.
+\newblock \emph{J.\ Symbolic Computation} 10:481--498, 1990.
+
+\bibitem{LaV10}
+S.~M.~LaValle.
+\newblock Sensing and filtering: a fresh perspective based on preimages and information spaces.
+\newblock \emph{Foundations and Trends in Robotics} 1(4):253--372, 2010.
+
+\bibitem{HouseExpo}
+T.~Li, D.~Ho, C.~Li, D.~Zhu, C.~Wang, M.~Q.-H.~Meng.
+\newblock HouseExpo: a large-scale 2D indoor layout dataset for learning-based algorithms on mobile robots.
+\newblock In \emph{Proc.\ IEEE/RSJ IROS}, 2020. arXiv:1903.09845.
+
+\bibitem{LPRR98}
+S.~A.~Linton, G.~Pfeiffer, E.~F.~Robertson, N.~Ru\v{s}kuc.
+\newblock Groups and actions in transformation semigroups.
+\newblock \emph{Mathematische Zeitschrift} 228:435--450, 1998.
+
+\bibitem{LPRR02}
+S.~A.~Linton, G.~Pfeiffer, E.~F.~Robertson, N.~Ru\v{s}kuc.
+\newblock Computing transformation semigroups.
+\newblock \emph{J.\ Symbolic Computation} 33(2):145--162, 2002.
+
+\bibitem{Mah02}
+M.~Mahdian.
+\newblock On the computational complexity of strong edge coloring.
+\newblock \emph{Discrete Applied Mathematics} 118(3):239--248, 2002.
+
+\bibitem{MS72}
+A.~R.~Meyer, L.~J.~Stockmeyer.
+\newblock The equivalence problem for regular expressions with squaring requires exponential space.
+\newblock In \emph{Proc.\ 13th IEEE SWAT}, pp.~125--129, 1972.
+
+\bibitem{MPR15}
+N.~Moreira, G.~Pighizzini, R.~Reis.
+\newblock Optimal state reductions of automata with partially specified behaviors.
+\newblock In \emph{SOFSEM 2015: Theory and Practice of Computer Science}, LNCS 8939, Springer, 2015.
+
+\bibitem{MPR17}
+N.~Moreira, G.~Pighizzini, R.~Reis.
+\newblock Optimal state reductions of automata with partially specified behaviors.
+\newblock \emph{Theoretical Computer Science} 658:235--245, 2017.
+
+\bibitem{OS17}
+J.~M.~O'Kane, D.~A.~Shell.
+\newblock Concise planning and filtering: hardness and algorithms.
+\newblock \emph{IEEE Trans.\ Automation Science and Engineering} 14(4):1666--1681, 2017.
+
+\bibitem{PU59}
+M.~C.~Paull, S.~H.~Unger.
+\newblock Minimizing the number of states in incompletely specified sequential switching functions.
+\newblock \emph{IRE Trans.\ Electronic Computers} EC-8(3):356--367, 1959.
+
+\bibitem{Pfl73}
+C.~P.~Pfleeger.
+\newblock State reduction in incompletely specified finite-state machines.
+\newblock \emph{IEEE Trans.\ Computers} C-22(12):1099--1102, 1973.
+
+\bibitem{RO20}
+H.~Rahmani, J.~M.~O'Kane.
+\newblock Integer linear programming formulations of the filter partitioning minimization problem.
+\newblock \emph{J.\ Combinatorial Optimization} 40(2):431--453, 2020.
+
+\bibitem{RO21}
+H.~Rahmani, J.~M.~O'Kane.
+\newblock Equivalence notions for state-space minimization of combinatorial filters.
+\newblock \emph{IEEE Trans.\ Robotics} 37(6):2117--2136, 2021.
+
+\bibitem{RT86}
+P.~Rosenstiehl, R.~E.~Tarjan.
+\newblock Rectilinear planar layouts and bipolar orientations of planar graphs.
+\newblock \emph{Discrete \& Computational Geometry} 1:343--353, 1986.
+
+\bibitem{SMRO17}
+F.~Z.~Saberifar, A.~Mohades, M.~Razzazi, J.~M.~O'Kane.
+\newblock Combinatorial filter reduction: special cases, approximation, and fixed-parameter tractability.
+\newblock \emph{J.\ Computer and System Sciences} 85:74--92, 2017.
+
+\bibitem{SMRO17b}
+F.~Z.~Saberifar, A.~Mohades, M.~Razzazi, J.~M.~O'Kane.
+\newblock Improper filter reduction.
+\newblock arXiv:1703.00812, 2017.
+
+\bibitem{SGOS16}
+F.~Z.~Saberifar, S.~Ghasemlou, J.~M.~O'Kane, D.~A.~Shell.
+\newblock Set-labelled filters and sensor transformations.
+\newblock In \emph{Robotics: Science and Systems (RSS)}, 2016.
+
+\bibitem{SGOS18}
+F.~Z.~Saberifar, S.~Ghasemlou, D.~A.~Shell, J.~M.~O'Kane.
+\newblock Toward a language-theoretic foundation for planning and filtering.
+\newblock \emph{Int.\ J.\ Robotics Research} (special issue on WAFR 2016). arXiv:1807.08856.
+
+\bibitem{SG26a}
+P.~Senellart, A.~Gnatenko.
+\newblock Descriptive complexity in Lean: completeness by first-order reductions.
+\newblock arXiv:2609.18261, 2026. Library: \url{https://github.com/PierreSenellart/descriptive-complexity}.
+
+\bibitem{SG26b}
+P.~Senellart, A.~Gnatenko.
+\newblock Machine-checking two years of database theory complexity results, with logic and with machines.
+\newblock arXiv:2612.18682, 2026.
+
+\bibitem{Sims70}
+C.~C.~Sims.
+\newblock Computational methods in the study of permutation groups.
+\newblock In \emph{Computational Problems in Abstract Algebra}, pp.~169--183, Pergamon, 1970.
+
+\bibitem{SUNCG}
+S.~Song, F.~Yu, A.~Zeng, A.~X.~Chang, M.~Savva, T.~Funkhouser.
+\newblock Semantic scene completion from a single depth image.
+\newblock In \emph{Proc.\ IEEE CVPR}, 2017.
+
+\bibitem{TT86}
+R.~Tamassia, I.~G.~Tollis.
+\newblock A unified approach to visibility representations of planar graphs.
+\newblock \emph{Discrete \& Computational Geometry} 1:321--341, 1986.
+
+\bibitem{TCBCL14}
+B.~Tovar, F.~Cohen, L.~Bobadilla, J.~Czarnowski, S.~M.~LaValle.
+\newblock Combinatorial filters: sensor beams, obstacles, and possible paths.
+\newblock \emph{ACM Trans.\ Sensor Networks} 10(3):1--32, 2014.
+
+\bibitem{WHH14}
+N.~Wetzler, M.~J.~H.~Heule, W.~A.~Hunt~Jr.
+\newblock DRAT-trim: efficient checking and trimming using expressive clausal proofs.
+\newblock In \emph{Proc.\ SAT 2014}, LNCS 8561, pp.~422--429, Springer, 2014.
+
+\bibitem{ZRSO21}
+Y.~Zhang, H.~Rahmani, D.~A.~Shell, J.~M.~O'Kane.
+\newblock Accelerating combinatorial filter reduction through constraints.
+\newblock In \emph{Proc.\ IEEE ICRA}, pp.~9703--9709, 2021.
+
+\bibitem{ZS21}
+Y.~Zhang, D.~A.~Shell.
+\newblock Cover combinatorial filters and their minimization problem.
+\newblock In \emph{Algorithmic Foundations of Robotics XIV}, pp.~90--106, Springer, 2021. arXiv:2002.07153.
+
+\bibitem{ZS22}
+Y.~Zhang, D.~A.~Shell.
+\newblock On nondeterminism in combinatorial filters.
+\newblock In \emph{Proc.\ IEEE ICRA}, pp.~4378--4384, 2022. arXiv:2107.07111.
+
+\bibitem{ZS22b}
+Y.~Zhang, D.~A.~Shell.
+\newblock Nondeterminism subject to output commitment in combinatorial filters.
+\newblock In \emph{Algorithmic Foundations of Robotics XV} (WAFR 2022), pp.~205--222, Springer.
+  arXiv:2204.00184.
+
+\bibitem{ZS23}
+Y.~Zhang, D.~A.~Shell.
+\newblock A general class of combinatorial filters that can be minimized efficiently.
+\newblock In \emph{Proc.\ IEEE ICRA}, pp.~1645--1651, 2023. arXiv:2209.04567.
+
+\bibitem{ZS24}
+Y.~Zhang, D.~A.~Shell.
+\newblock A fixed-parameter tractable algorithm for combinatorial filter reduction.
+\newblock In \emph{Workshop on the Algorithmic Foundations of Robotics (WAFR)}, 2024. arXiv:2309.06664.
+
+\end{thebibliography}
+
+\end{document}

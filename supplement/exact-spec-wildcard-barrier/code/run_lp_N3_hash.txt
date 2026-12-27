@@ -1,0 +1,1 @@
+N=3 share=True: hypothesis holds on 11 instances, tau*=2A on all 11; others (89): tau*-2A in [0.0, 3.333]

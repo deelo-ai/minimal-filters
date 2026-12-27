@@ -1,0 +1,8 @@
+instance 13 min None last UNSAT (k,|T|,|clique|,#clique pairs not witnessed in T*) (20, 72, 15, 3)
+instance 19 min None last UNSAT (k,|T|,|clique|,#clique pairs not witnessed in T*) (37, 84, 34, 30)
+instance 61 min None last UNSAT (k,|T|,|clique|,#clique pairs not witnessed in T*) (30, 119, 28, 215)
+instance 79 min None last UNSAT (k,|T|,|clique|,#clique pairs not witnessed in T*) (29, 91, 25, 6)
+instance 96 min None last UNSAT (k,|T|,|clique|,#clique pairs not witnessed in T*) (62, 135, 61, 971)
+instance 115 min None last UNSAT (k,|T|,|clique|,#clique pairs not witnessed in T*) (29, 91, 27, 104)
+instance 141 min None last UNSAT (k,|T|,|clique|,#clique pairs not witnessed in T*) (27, 78, 24, 93)
+instances with an UNSAT-derived lb: 49  of which certificate relies on outside-T* incompatibility: 7

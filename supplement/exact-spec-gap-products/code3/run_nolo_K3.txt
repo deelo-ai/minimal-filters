@@ -1,0 +1,6 @@
+  k 5 False
+  k 6 False
+  k 7 False
+  k 8 False
+  k 9 True
+K3 free(lo=1) chi_f=3.00 sep(A)=3 chi(G*G)=9 sep(D2)=9 P(c)ok=True P(b)ok=True 504.6s

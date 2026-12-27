@@ -1,0 +1,11 @@
+b=2 beta=1 n=2 |T|=2: D=449  2^(2n)=16  k0=26  log2D-2n=4.811  bound=1216  ok=True
+b=2 beta=1 n=2 |T|=4: D=675  2^(2n)=16  k0=28  log2D-2n=5.399  bound=2432  ok=True
+b=3 beta=1 n=3 |T|=2: D=657  2^(2n)=64  k0=78  log2D-2n=3.360  bound=5376  ok=True
+b=3 beta=1 n=3 |T|=5: D=1248  2^(2n)=64  k0=81  log2D-2n=4.285  bound=13440  ok=True
+b=4 beta=1 n=4 |T|=2: D=1486  2^(2n)=256  k0=278  log2D-2n=2.537  bound=23552  ok=True
+b=2 beta=2 n=4 |T|=2: D=5902  2^(2n)=256  k0=346  log2D-2n=4.527  bound=23552  ok=True
+b=2 beta=2 n=4 |T|=3: D=8262  2^(2n)=256  k0=347  log2D-2n=5.012  bound=35328  ok=True
+b=3 beta=2 n=6 |T|=2: D=25818  2^(2n)=4096  k0=4686  log2D-2n=2.656  bound=442368  ok=True
+b=2 beta=3 n=6 |T|=2: D=73910  2^(2n)=4096  k0=5466  log2D-2n=4.173  bound=442368  ok=True
+b=5 beta=1 n=5 |T|=3: D=6098  2^(2n)=1024  k0=1063  log2D-2n=2.574  bound=153600  ok=True
+all within bounds

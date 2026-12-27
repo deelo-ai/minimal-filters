@@ -1,0 +1,4 @@
+strict (2, 2.0, 3) cells 9 |R| 11
+instances 200 tries 1097
+(kappa, minsep) histogram: {(1, 1): 171, (2, 2): 28, (2, 3): 1}
+all checks passed: kappa == MIS-cover number (Helly), kappa_f <= kappa <= minsep

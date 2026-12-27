@@ -1,0 +1,13 @@
+0 [(2, 0, {(0, 'a'): 1, (0, 'b'): 1, (1, 'a'): 1, (1, 'b'): 1}, {0}), (2, 0, {(0, 'a'): 1, (0, 'b'): 1, (1, 'a'): 1, (1, 'b'): 1}, {1})] universal True witness None intended True min<=k True min<=k-1 False
+1 [(2, 0, {(0, 'a'): 1, (0, 'b'): 0, (1, 'a'): 1, (1, 'b'): 1}, {1}), (2, 0, {(0, 'a'): 1, (0, 'b'): 0, (1, 'a'): 0, (1, 'b'): 0}, {0})] universal True witness None intended True min<=k True min<=k-1 False
+2 [(2, 0, {(0, 'a'): 0, (0, 'b'): 1, (1, 'a'): 0, (1, 'b'): 1}, {1}), (2, 0, {(0, 'a'): 0, (0, 'b'): 1, (1, 'a'): 0, (1, 'b'): 0}, {0})] universal True witness None intended True min<=k True min<=k-1 False
+3 [(2, 0, {(0, 'a'): 1, (0, 'b'): 0, (1, 'a'): 0, (1, 'b'): 0}, {0}), (2, 0, {(0, 'a'): 1, (0, 'b'): 1, (1, 'a'): 1, (1, 'b'): 0}, {1})] universal True witness None intended True min<=k True min<=k-1 False
+4 [(2, 0, {(0, 'a'): 1, (0, 'b'): 1, (1, 'a'): 1, (1, 'b'): 1}, {1}), (2, 0, {(0, 'a'): 1, (0, 'b'): 1, (1, 'a'): 0, (1, 'b'): 0}, {0})] universal True witness None intended True min<=k True min<=k-1 False
+5 [(2, 0, {(0, 'a'): 0, (0, 'b'): 1, (1, 'a'): 1, (1, 'b'): 1}, {1}), (2, 0, {(0, 'a'): 0, (0, 'b'): 1, (1, 'a'): 0, (1, 'b'): 1}, {0})] universal True witness None intended True min<=k True min<=k-1 False
+6 [(2, 0, {(0, 'a'): 0, (0, 'b'): 1, (1, 'a'): 0, (1, 'b'): 1}, {1}), (2, 0, {(0, 'a'): 0, (0, 'b'): 1, (1, 'a'): 0, (1, 'b'): 0}, {0})] universal True witness None intended True min<=k True min<=k-1 False
+7 [(2, 0, {(0, 'a'): 1, (0, 'b'): 0, (1, 'a'): 0, (1, 'b'): 0}, {1}), (2, 0, {(0, 'a'): 1, (0, 'b'): 0, (1, 'a'): 0, (1, 'b'): 0}, {0})] universal True witness None intended True min<=k True min<=k-1 False
+8 [(2, 0, {(0, 'a'): 1, (0, 'b'): 1, (1, 'a'): 1, (1, 'b'): 1}, {1}), (2, 0, {(0, 'a'): 1, (0, 'b'): 1, (1, 'a'): 0, (1, 'b'): 0}, {0})] universal True witness None intended True min<=k True min<=k-1 False
+9 [(2, 0, {(0, 'a'): 0, (0, 'b'): 1, (1, 'a'): 1, (1, 'b'): 1}, {1}), (2, 0, {(0, 'a'): 0, (0, 'b'): 1, (1, 'a'): 1, (1, 'b'): 1}, {0})] universal True witness None intended True min<=k True min<=k-1 False
+10 [(2, 0, {(0, 'a'): 1, (0, 'b'): 1, (1, 'a'): 1, (1, 'b'): 1}, {1}), (2, 0, {(0, 'a'): 1, (0, 'b'): 0, (1, 'a'): 0, (1, 'b'): 1}, {0})] universal True witness None intended True min<=k True min<=k-1 False
+11 [(2, 0, {(0, 'a'): 0, (0, 'b'): 1, (1, 'a'): 0, (1, 'b'): 1}, {0}), (2, 0, {(0, 'a'): 0, (0, 'b'): 1, (1, 'a'): 0, (1, 'b'): 1}, {1})] universal True witness None intended True min<=k True min<=k-1 False
+SUMMARY (universal, intended_ok, min<=k, min<=k-1): {(True, True, True, False): 12}

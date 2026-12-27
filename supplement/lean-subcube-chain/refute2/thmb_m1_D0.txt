@@ -1,0 +1,9 @@
+m=1 D=0 T=1 P_max=4 threshold_regime=False families=7
+fam=['0'] h=1 min=4 bounds=[4,7] P=1 nodes=18 OK
+fam=['1'] h=1 min=4 bounds=[4,7] P=1 nodes=18 OK
+fam=['*'] h=1 min=4 bounds=[4,7] P=1 nodes=17 OK
+fam=['0', '1'] h=2 min=6 bounds=[5,8] P=2 nodes=19 OK
+fam=['0', '*'] h=1 min=4 bounds=[4,7] P=1 nodes=18 OK
+fam=['1', '*'] h=1 min=4 bounds=[4,7] P=1 nodes=18 OK
+fam=['0', '1', '*'] h=2 min=6 bounds=[5,8] P=2 nodes=19 OK
+failures 0

@@ -1,0 +1,1 @@
+enum vs SAT vs backtrack: trials 60 bad 0 answers [((1, False), 10), ((1, True), 50), ((2, False), 4), ((2, True), 56), ((3, False), 1), ((3, True), 59)]

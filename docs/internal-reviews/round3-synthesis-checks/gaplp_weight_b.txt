@@ -1,0 +1,1 @@
+part b seed=7 N=2: instances 200, with bad address 40, violations 0, max mu without bad address 0.5

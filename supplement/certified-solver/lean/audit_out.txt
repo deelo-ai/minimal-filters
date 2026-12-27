@@ -1,0 +1,7 @@
+'LazyCert.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LazyCert.clique_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LazyCert.chromatic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LazyCert.RM_closed' depends on axioms: [propext, Quot.sound]
+'LazyCert.RM_incompat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LazyCert.progress' depends on axioms: [propext, Quot.sound]
+'LazyCert.model_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,66 @@
+== abs:%22separating%20automata%22
+2109.08322v1 New Algorithms for Combinations of Objectives using Separating Automata
+1910.03919v1 Parity Games: Another View on Lehtinen's Algorithm
+1812.07072v2 The complexity of mean payoff games using universal graphs
+2405.18871v1 DFAMiner: Mining minimal separating DFAs from labelled samples
+2105.01137v1 Deterministic and game separability for regular languages of infinite trees
+1810.05106v2 Parity games and universal graphs
+1902.07175v3 An application of communication complexity, Kolmogorov complexity and extremal combinatorics to parity games
+1807.10546v2 Universal trees grow inside separating automata: Quasi-polynomial lower bounds for parity games
+2205.00744v1 Smaller Progress Measures and Separating Automata for Parity Games
+== abs:%22separating%20DFA%22
+2605.15294v1 An $L^{\#}$ Based Algorithm for Active Learning of Minimal Separating Automata
+2405.18871v1 DFAMiner: Mining minimal separating DFAs from labelled samples
+2411.08815v2 Learning real-time one-counter automata using polynomially many queries
+1706.07982v2 The nature of three-body interactions in DFT: exchange and polarization effects
+== abs:%22minimal%20separating%22
+1809.05186v1 A Note on Minimal Separating Function Sets
+2312.02357v2 Classification of Minimal Separating Sets of Low Genus Surfaces
+2401.03318v4 Separating symmetric polynomials over finite fields
+1703.08834v1 On connectedness of power graphs of finite groups
+1711.06889v1 Separating invariants for 2x2 matrices
+1701.04496v2 Classification of Minimal Separating Sets in Low Genus Surfaces
+2310.00484v2 Separating invariants for two-dimensional orthogonal groups over finite fields
+/1111.1376v1 On Separating Families of Bipartitions
+2405.18871v1 DFAMiner: Mining minimal separating DFAs from labelled samples
+/0811.0509v2 Confluence of geodesic paths and separating loops in large planar quadrangulations
+2206.05758v1 Links in projective planar graphs
+2209.12620v2 Separating G_2-invariants of several octonions
+2007.13923v2 Separating invariants of three nilpotent 3x3 matrices
+/1311.5051v2 Separating path systems
+1707.06583v1 Separating Homeomorphisms
+1911.04850v2 Separating invariants for multisymmetric polynomials
+2605.15294v1 An $L^{\#}$ Based Algorithm for Active Learning of Minimal Separating Automata
+2108.07551v1 A heuristic for listing almost-clique minimal separators of a graph
+2008.09822v2 On the Size of Minimal Separators for Treedepth Decomposition
+/0901.2645v2 On some simplicial elimination schemes for chordal graphs
+1903.04534v1 Minimal separators in graph classes defined by small forbidden induced subgraphs
+1810.10397v2 Minimal generating and separating sets for O(3)-invariants of several matrices
+2104.10084v2 Bijective enumeration of planar bipartite maps with three tight boundaries, or how to slice pairs of pants
+2310.00477v3 On m-tuples of nilpotent 2x2 matrices over an arbitrary field
+2405.15543v1 A tame vs. feral dichotomy for graph classes excluding an induced minor or induced topological minor
+== ti:separating+AND+ti:automata
+1612.06233v1 Regular Separability of Parikh Automata
+1910.02164v1 Unambiguous separators for tropical tree automata
+1701.02808v5 Regular Separability of One Counter Automata
+2410.00548v4 The complexity of separability for semilinear sets and Parikh automata
+cs/0702123v1 Tree automata and separable sets of input variables
+2608.28385v1 Separating Words with Automata in the Half-adversarial Case
+2109.08322v1 New Algorithms for Combinations of Objectives using Separating Automata
+/1402.2127v2 Deciding Entailments in Inductive Separation Logic with Tree Automata
+2205.00744v1 Smaller Progress Measures and Separating Automata for Parity Games
+2610.11098v1 An Improved Lower Bound for Separating Words by Permutation Automata
+2309.02766v1 Separating Words from Every Start State with Horner Automata
+2605.15294v1 An $L^{\#}$ Based Algorithm for Active Learning of Minimal Separating Automata
+2611.29287v1 Individuality from information and intervention: lineages, separation and persistence in cellular automata
+2005.05907v2 Ideal Separation and General Theorems for Constrained Synchronization and their Application to Small Constraint Automata
+1807.10546v2 Universal trees grow inside separating automata: Quasi-polynomial lower bounds for parity games
+== abs:%22consistent%20DFA%22
+2207.13509v3 Understanding density driven errors for reaction barrier heights
+== abs:%22succinct%22+AND+abs:%22DFA%22+AND+abs:%22minimal%22
+2410.22761v1 Deterministic Suffix-reading Automata
+2505.09353v5 Deterministic Suffix-reading Automata
+1911.08145v3 Hybrid Compositional Reasoning for Reactive Synthesis from Finite-Horizon Specifications
+2112.03746v2 State complexity of one-way quantum finite automata together with classical states
+/1405.5601v1 Simplifying Nondeterministic Finite Cover Automata
+== abs:%22DFA%20identification%22+AND+abs:complexity

@@ -1,0 +1,60 @@
+../deep/approx/lean/AuditFull.lean:67:0: warning: automatically included section variable(s) unused in theorem `LCHyp.Game.not_disagree_iff`:
+  [Fintype E]
+  [Fintype A]
+  [Fintype B]
+  [Fintype LA]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [Fintype A] [Fintype B] [Fintype LA] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../deep/approx/lean/AuditFull.lean:78:0: warning: automatically included section variable(s) unused in theorem `LCHyp.Game.indep_of_criterion`:
+  [Fintype A]
+  [Fintype B]
+  [Fintype LA]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] [Fintype LA] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../deep/approx/lean/AuditFull.lean:156:0: warning: automatically included section variable(s) unused in theorem `LCHyp.Game.dictator_indep`:
+  [Fintype E]
+  [Fintype A]
+  [Fintype LA]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [Fintype A] [Fintype LA] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../deep/approx/lean/AuditFull.lean:194:41: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+../deep/approx/lean/AuditFull.lean:198:41: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+../deep/approx/lean/AuditFull.lean:228:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../deep/approx/lean/AuditFull.lean:238:19: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../deep/approx/lean/AuditFull.lean:362:30: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.card_bool, Fintype.card_fin]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LCHyp.Game.indep_of_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.criterion_of_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.dictator_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.chi_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.subcube_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.no_heavy_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.weak_duality' depends on axioms: [propext, Classical.choice, Quot.sound]

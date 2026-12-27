@@ -1,0 +1,6 @@
+C4 |Det| = 193 fooling clique = 29
+  k=29 simulator exists: False  (1s)
+  k=30 simulator exists: False  (1s)
+  k=31 simulator exists: False  (1s)
+  k=32 simulator exists: False  (2s)
+  k=33 simulator exists: True  (3s)

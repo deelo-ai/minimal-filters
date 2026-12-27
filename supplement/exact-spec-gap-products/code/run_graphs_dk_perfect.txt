@@ -1,0 +1,6 @@
+K2 perfect chi_f(G)=2.000 chi(G)=2 sep(A_G)=2 chi(G*G)=4 sep(D_2 A_G)=4 sep(A_G)^2=4 |D_2|=36 bounds_ok=True 1.4s
+P3 perfect chi_f(G)=2.000 chi(G)=2 sep(A_G)=2 chi(G*G)=4 sep(D_2 A_G)=4 sep(A_G)^2=4 |D_2|=200 bounds_ok=True 1.5s
+K3 perfect chi_f(G)=3.000 chi(G)=3 sep(A_G)=3 chi(G*G)=9 sep(D_2 A_G)=9 sep(A_G)^2=9 |D_2|=432 bounds_ok=True 4.6s
+C4 perfect chi_f(G)=2.000 chi(G)=2 sep(A_G)=2 chi(G*G)=4 sep(D_2 A_G)=4 sep(A_G)^2=4 |D_2|=1024 bounds_ok=True 3.0s
+P4 perfect chi_f(G)=2.000 chi(G)=2 sep(A_G)=2 chi(G*G)=4 sep(D_2 A_G)=4 sep(A_G)^2=4 |D_2|=588 bounds_ok=True 2.5s
+S3 perfect chi_f(G)=2.000 chi(G)=2 sep(A_G)=2 chi(G*G)=4 sep(D_2 A_G)=4 sep(A_G)^2=4 |D_2|=588 bounds_ok=True 2.5s

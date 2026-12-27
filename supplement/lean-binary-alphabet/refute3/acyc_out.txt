@@ -1,0 +1,4 @@
+trials 5000 det-trials 2453 bad 0
+trials 5000 det-trials 2455 bad 0
+trials 5000 det-trials 2489 bad 0
+trials 5000 det-trials 2456 bad 0

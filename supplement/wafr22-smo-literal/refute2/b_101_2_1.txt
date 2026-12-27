@@ -1,0 +1,17 @@
+0 H [(1, 2)] V [(1, 1), (2, 1), (2, 2)] t0 2 tileable False SAT False fool-incompat True k 83 82.0 s
+1 H [(1, 1), (2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 1 tileable True SAT True fool-incompat True k 83 78.8 s
+2 H [(1, 1), (1, 2), (2, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 2 tileable True SAT True fool-incompat True k 83 50.6 s
+3 H [(2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 2)] t0 2 tileable True SAT True fool-incompat True k 83 46.6 s
+4 H [(1, 1), (1, 2), (2, 2)] V [(1, 1), (1, 2)] t0 2 tileable False SAT False fool-incompat True k 83 37.2 s
+5 H [(1, 1), (1, 2), (2, 1)] V [(1, 2), (2, 2)] t0 2 tileable False SAT False fool-incompat True k 83 37.3 s
+6 H [(1, 2), (2, 2)] V [(1, 1), (2, 2)] t0 2 tileable True SAT True fool-incompat True k 83 36.5 s
+7 H [(1, 1), (2, 1)] V [(2, 2)] t0 1 tileable False SAT False fool-incompat True k 83 36.8 s
+8 H [(2, 1)] V [(1, 1), (2, 2)] t0 1 tileable False SAT False fool-incompat True k 83 35.5 s
+9 H [(1, 2), (2, 1), (2, 2)] V [(1, 2), (2, 1), (2, 2)] t0 2 tileable True SAT True fool-incompat True k 83 19.3 s
+10 H [(1, 1), (2, 1), (2, 2)] V [(1, 1), (2, 2)] t0 1 tileable True SAT True fool-incompat True k 83 18.2 s
+11 H [(1, 1), (2, 1), (2, 2)] V [(1, 1), (2, 2)] t0 2 tileable True SAT True fool-incompat True k 83 17.2 s
+12 H [(1, 1), (1, 2)] V [(1, 1), (1, 2), (2, 2)] t0 2 tileable False SAT False fool-incompat True k 83 16.4 s
+13 H [(1, 2), (2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 2 tileable True SAT True fool-incompat True k 83 19.2 s
+14 H [(1, 1), (2, 1)] V [(1, 2), (2, 2)] t0 2 tileable False SAT False fool-incompat True k 83 19.4 s
+15 H [(1, 1), (1, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 1 tileable True SAT True fool-incompat True k 83 19.6 s
+agree 16 / 16

@@ -1,0 +1,5 @@
+b=1 beta=1: comps F=12 Bin=12 (6beta+6=12); width F=12 Bin=12; D F=167 Bin=4066 <= (2|Y|+4)D(F)=4342; n F=523 Bin=10457; k'=145
+b=2 beta=1: comps F=12 Bin=12 (6beta+6=12); width F=12 Bin=12; D F=370 Bin=11900 <= (2|Y|+4)D(F)=12580; n F=842 Bin=16806; k'=417
+b=1 beta=2: comps F=18 Bin=18 (6beta+6=18); width F=18 Bin=18; D F=1521 Bin=42858 <= (2|Y|+4)D(F)=45630; n F=1222 Bin=27051; k'=505
+b=3 beta=1: comps F=12 Bin=12 (6beta+6=12); width F=12 Bin=12; D F=693 Bin=30566 <= (2|Y|+4)D(F)=31878; n F=1694 Bin=30955; k'=1717
+ok

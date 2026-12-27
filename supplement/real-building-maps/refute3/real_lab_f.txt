@@ -1,0 +1,2 @@
+lab_f_scan n 63 rooms 63 doors 68 reach 131
+K 65 True 162.2

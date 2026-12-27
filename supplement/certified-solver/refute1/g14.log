@@ -1,0 +1,15 @@
+slow 27 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'max_cex': 1} 70.0 6 14
+MISMATCH 14 27 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'max_cex': 1} None 5 None 6
+slow 32 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'max_cex': 1} 60.3 3 27
+MISMATCH 14 32 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'max_cex': 1} None 2 None 3
+slow 32 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'symmetry': 'bfs', 'verifier': 'antichain'} 61.4 3 27
+MISMATCH 14 32 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'symmetry': 'bfs', 'verifier': 'antichain'} None 3 None 3
+slow 58 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'symmetry': 'bfs', 'verifier': 'antichain'} 61.0 4 16
+MISMATCH 14 58 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'symmetry': 'bfs', 'verifier': 'antichain'} None 3 None 4
+slow 147 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'symmetry': 'bfs', 'verifier': 'antichain'} 76.6 3 18
+MISMATCH 14 147 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'symmetry': 'bfs', 'verifier': 'antichain'} None 3 None 3
+slow 181 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'symmetry': 'bfs', 'verifier': 'antichain'} 67.7 3 16
+MISMATCH 14 181 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'symmetry': 'bfs', 'verifier': 'antichain'} None 3 None 3
+slow 195 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'symmetry': 'bfs', 'verifier': 'antichain'} 66.6 6 14
+MISMATCH 14 195 {'budget0': 1, 'seed': 1, 'det_budget': 0, 'symmetry': 'bfs', 'verifier': 'antichain'} None 3 None 6
+seed 14 N 200 bad 7 dist [(1, 114), (2, 42), (3, 20), (4, 5), (5, 1), (6, 3), (8, 1)]

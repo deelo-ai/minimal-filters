@@ -1,0 +1,40 @@
+== out_enum1
+enum vs SAT vs backtrack: trials 300 bad 0 answers [((1, False), 57), ((1, True), 243), ((2, False), 20), ((2, True), 280), ((3, False), 8), ((3, True), 292)]
+== out_enum2
+enum vs SAT vs backtrack: trials 300 bad 0 answers [((1, False), 60), ((1, True), 240), ((2, False), 24), ((2, True), 276), ((3, False), 12), ((3, True), 288)]
+== out_enum3
+enum vs SAT vs backtrack: trials 300 bad 0 answers [((1, False), 81), ((1, True), 219), ((2, False), 34), ((2, True), 266), ((3, False), 9), ((3, True), 291)]
+== out_enum4
+enum vs SAT vs backtrack: trials 300 bad 0 answers [((1, False), 73), ((1, True), 227), ((2, False), 22), ((2, True), 278), ((3, False), 11), ((3, True), 289)]
+== out_fk1
+trials 150 3-colourable 118 not 32 bad 0
+max |V| ratio binary/ternary-n: 13.142857142857142 example sizes (n,|V|,|Vbin|): [(3, 11, 27), (3, 13, 32), (7, 27, 75), (7, 33, 92), (5, 19, 51), (5, 23, 62)]
+== out_fk2
+trials 150 3-colourable 107 not 43 bad 0
+max |V| ratio binary/ternary-n: 13.142857142857142 example sizes (n,|V|,|Vbin|): [(2, 7, 15), (2, 8, 17), (3, 11, 27), (3, 13, 32), (7, 27, 75), (7, 33, 92)]
+== out_fk3
+trials 150 3-colourable 109 not 41 bad 0
+max |V| ratio binary/ternary-n: 13.142857142857142 example sizes (n,|V|,|Vbin|): [(3, 11, 27), (3, 13, 32), (2, 7, 15), (2, 8, 17), (5, 19, 51), (5, 23, 62)]
+== out_bin_upper
+ok n=1 M=1 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=82 det=True
+ok n=2 M=3 |Y|=7 min(T)=2 min(Bin)=17 |V(Bin)|=290 det=True
+ok n=1 M=2 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=82 det=True
+ok n=1 M=4 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=112 det=True
+ok n=2 M=2 |Y|=7 min(T)=2 min(Bin)=17 |V(Bin)|=290 det=True
+ok n=1 M=1 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=82 det=True
+ok n=1 M=1 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=102 det=True
+ok n=1 M=1 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=92 det=True
+ok n=1 M=1 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=82 det=True
+ok n=1 M=3 |Y|=4 min(T)=3 min(Bin)=16 |V(Bin)|=92 det=True
+ok n=2 M=3 |Y|=7 min(T)=2 min(Bin)=17 |V(Bin)|=258 det=True
+ok n=1 M=4 |Y|=4 min(T)=3 min(Bin)=16 |V(Bin)|=122 det=True
+trials 12 unsat 2 sat 10 bad 0
+== out_compf_r1s1
+R 1 instances 50 bad 0 min distribution [(1, 40), (2, 10)]
+(|V(F)|, |V(F~)|) examples [(10, 9), (14, 10), (18, 14), (14, 10), (18, 11), (13, 10), (18, 11), (12, 9), (13, 10), (16, 11)] compressing instances: 46
+== out_compf_r1s2
+R 1 instances 47 bad 0 min distribution [(1, 42), (2, 5)]
+(|V(F)|, |V(F~)|) examples [(11, 9), (10, 9), (17, 13), (12, 10), (13, 10), (10, 10), (11, 9), (11, 9), (15, 10), (16, 12)] compressing instances: 45
+== out_compf_r2s3
+R 2 instances 35 bad 0 min distribution [(1, 26), (2, 8), (3, 1)]
+(|V(F)|, |V(F~)|) examples [(21, 19), (14, 19), (13, 19), (15, 28), (15, 28), (19, 28), (20, 28), (17, 19), (15, 28), (21, 19)] compressing instances: 5

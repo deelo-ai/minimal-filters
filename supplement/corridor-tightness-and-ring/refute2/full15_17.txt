@@ -1,0 +1,7 @@
+n=15 downsets=35357684 min max(TB,B)=16384  2^(n-1)=16384  OK  L=0 1 1 1 1 1 1 1 1 1 1 1 1 1 1  nodes=94287225 below=0
+n=16 downsets=129644805 min max(TB,B)=32768  2^(n-1)=32768  OK  L=0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1  nodes=347994030 below=0
+n=17 downsets=477638716 min max(TB,B)=65536  2^(n-1)=65536  OK  L=0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1  nodes=1289624626 below=0
+
+real	0m18.870s
+user	0m18.815s
+sys	0m0.036s

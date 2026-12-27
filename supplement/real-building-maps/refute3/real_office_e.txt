@@ -1,0 +1,7 @@
+office_e n 32 rooms 32 doors 62 reach 95
+K 33 False 42.7
+K 34 False 37.6
+K 35 False 38.0
+K 36 False 52.4
+K 37 False 46.0
+K 38 False 216.4

@@ -1,0 +1,26 @@
+n=10 prune=1 nodes=2140 leaves=5 bad=0 min_over_leaves=512 target=512
+n=12 prune=1 nodes=10604 leaves=5 bad=0 min_over_leaves=2048 target=2048
+n=13 prune=1 nodes=17902 leaves=5 bad=0 min_over_leaves=4096 target=4096
+n=14 prune=1 nodes=28761 leaves=5 bad=0 min_over_leaves=8192 target=8192
+n=15 prune=1 nodes=91883 leaves=5 bad=0 min_over_leaves=16384 target=16384
+n=16 prune=1 nodes=139279 leaves=5 bad=0 min_over_leaves=32768 target=32768
+n=17 prune=1 nodes=247824 leaves=5 bad=0 min_over_leaves=65536 target=65536
+n=18 prune=1 nodes=759306 leaves=5 bad=0 min_over_leaves=131072 target=131072
+n=19 prune=1 nodes=1232623 leaves=5 bad=0 min_over_leaves=262144 target=262144
+BAD val=522965 TB=522965 B=503880 H=2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 0 0 -1 -1 -1 
+BAD val=522794 TB=522794 B=503880 H=2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 0 0 0 -1 -1 
+BAD val=522775 TB=522775 B=503880 H=2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 0 0 0 0 -1 
+n=20 prune=1 nodes=2277624 leaves=10025 bad=10020 min_over_leaves=521292 target=524288
+n=21 prune=1 nodes=6803839 leaves=5 bad=0 min_over_leaves=1048576 target=1048576
+BAD val=2095616 TB=2095616 B=1939938 H=2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 0 0 0 -1 -1 -1 -1 
+BAD val=2094286 TB=2094286 B=1939938 H=2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 0 0 0 0 -1 -1 -1 
+BAD val=2094076 TB=2094076 B=1939938 H=2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 0 0 0 0 0 -1 -1 
+n=22 prune=1 nodes=11387292 leaves=57425 bad=57420 min_over_leaves=2071760 target=2097152
+BAD val=4190073 TB=4190073 B=3432198 H=2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 0 0 -1 -1 -1 -1 
+BAD val=4188533 TB=4188533 B=3432198 H=2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 0 0 0 -1 -1 -1 
+BAD val=4188302 TB=4188302 B=3432198 H=2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 0 0 0 0 -1 -1 
+n=23 prune=1 nodes=47970027 leaves=1144587 bad=1144582 min_over_leaves=4056234 target=4194304
+BAD val=8366124 TB=8366124 B=7488432 H=2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 0 0 0 -1 -1 -1 -1 -1 
+BAD val=8357269 TB=8357269 B=7488432 H=2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 0 0 0 0 -1 -1 -1 -1 
+BAD val=8355498 TB=8355498 B=7488432 H=2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 0 0 0 0 0 -1 -1 -1 
+n=24 prune=1 nodes=79944710 leaves=2722761 bad=2722756 min_over_leaves=8112468 target=8388608

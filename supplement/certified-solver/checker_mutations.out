@@ -1,0 +1,33 @@
+== certs/e21611
+original: ACCEPTED lb=8 ub=8
+sat claim k+1 with old proof: rejected (DRAT check failed: c verification time: 0.070 seconds)
+drop one pin (CNF differs from proof): rejected (DRAT check failed: c verification time: 0.126 seconds)
+drop half of the incompatible pairs: rejected (clique pair not certified)
+truncate 4 witnesses: rejected (witness does not separate colours)
+change one output of the ub witness: rejected (upper-bound witness violates (*))
+redirect one transition of the ub witness: rejected (upper-bound witness violates (*))
+merge two bisimulation blocks: rejected (partition not colour-respecting)
+extend clique by one arbitrary member: rejected (clique pair not certified)
+alter one access string: rejected (witness does not separate colours)
+== certs/boxc305
+original: ACCEPTED lb=40 ub=40
+sat claim k+1 with old proof: rejected (DRAT check failed: c verification time: 1.297 seconds)
+drop one pin (CNF differs from proof): rejected (DRAT check failed: c verification time: 2.949 seconds)
+drop half of the incompatible pairs: rejected (clique pair not certified)
+truncate 4 witnesses: rejected (witness does not separate colours)
+change one output of the ub witness: rejected (upper-bound witness violates (*))
+redirect one transition of the ub witness: ACCEPTED lb=40 ub=40
+merge two bisimulation blocks: rejected (partition not colour-respecting)
+extend clique by one arbitrary member: rejected (clique pair not certified)
+alter one access string: rejected (access string not in L(F))
+== certs/nuiscorr1600.50.15
+original: ACCEPTED lb=6 ub=6
+sat claim k+1 with old proof: rejected (DRAT check failed: c verification time: 0.074 seconds)
+drop one pin (CNF differs from proof): rejected (DRAT check failed: c verification time: 0.063 seconds)
+drop half of the incompatible pairs: ACCEPTED lb=6 ub=6
+truncate 4 witnesses: rejected (witness does not separate colours)
+change one output of the ub witness: rejected (upper-bound witness violates (*))
+redirect one transition of the ub witness: rejected (upper-bound witness violates (*))
+merge two bisimulation blocks: rejected (partition is not a bisimulation)
+extend clique by one arbitrary member: rejected (clique pair not certified)
+alter one access string: rejected (DRAT check failed: c verification time: 0.074 seconds)

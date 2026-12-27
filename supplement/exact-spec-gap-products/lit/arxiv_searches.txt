@@ -1,0 +1,33 @@
+QUERY all:consistent+AND+all:DFA+AND+all:inapproximability
+<id>https://arxiv.org/api/CZKuIeZVm+GppowWXmlejlztGu0</id>
+<title>arXiv Query: search_query=all:consistent AND all:DFA AND all:inapproximability&amp;id_list=&amp;start=0&amp;max_results=10</title>
+QUERY all:minimum+AND+all:DFA+AND+all:approximate+AND+all:hardness
+<id>https://arxiv.org/api/FGlqpkNdfKZB3/n6vIACzUTBuAA</id>
+<title>arXiv Query: search_query=all:minimum AND all:DFA AND all:approximate AND all:hardness&amp;id_list=&amp;start=0&amp;max_results=10</title>
+<id>http://arxiv.org/abs/1408.0828v1</id>
+<title>Pre-Reduction Graph Products: Hardnesses of Properly Learning DFAs and Approximating EDP on DAGs</title>
+QUERY all:separating+AND+all:automaton+AND+all:regular+AND+all:minimal+AND+all:complexity
+<id>https://arxiv.org/api/zSdDGKBglCuOHnxdEApntOIaZAc</id>
+<title>arXiv Query: search_query=all:separating AND all:automaton AND all:regular AND all:minimal AND all:complexity&amp;id_list=&amp;start=0&amp;max_results=10</title>
+QUERY all:chromatic+AND+all:number+AND+all:disjunctive+AND+all:product+AND+all:fractional
+<id>https://arxiv.org/api/tXhLSSXAJN9EsREHgzU/b8rlB8k</id>
+<title>arXiv Query: search_query=all:chromatic AND all:number AND all:disjunctive AND all:product AND all:fractional&amp;id_list=&amp;start=0&amp;max_results=10</title>
+<id>http://arxiv.org/abs/1505.01265v2</id>
+<title>A new property of the Lovász number and duality relations between graph parameters</title>
+<id>http://arxiv.org/abs/1901.01090v3</id>
+<title>A unified construction of semiring-homomorphic graph invariants</title>
+QUERY all:direct+AND+all:product+AND+all:automata+AND+all:state+AND+all:complexity+AND+all:lower
+<id>https://arxiv.org/api/re1ZSDvKWqTo7tO0OsMZ6j7gdKs</id>
+<title>arXiv Query: search_query=all:direct AND all:product AND all:automata AND all:state AND all:complexity AND all:lower&amp;id_list=&amp;start=0&amp;max_results=10</title>
+QUERY all:separating+AND+all:DFA+AND+all:NFA+AND+all:minimal+AND+all:hard
+<id>https://arxiv.org/api/vImVrBec0kfrUHVODJHWay0q484</id>
+<title>arXiv Query: search_query=all:separating AND all:DFA AND all:NFA AND all:minimal AND all:hard&amp;id_list=&amp;start=0&amp;max_results=10</title>
+<id>http://arxiv.org/abs/1704.07856v2</id>
+<title>Separability by Piecewise Testable Languages is PTime-Complete</title>
+QUERY all:consistent+AND+all:automaton+AND+all:succinct+AND+all:sample
+<id>https://arxiv.org/api/KE94h8hF6njcxI6bRt01Qph3rEI</id>
+<title>arXiv Query: search_query=all:consistent AND all:automaton AND all:succinct AND all:sample&amp;id_list=&amp;start=0&amp;max_results=10</title>
+QUERY abs:%22separating+language%22+AND+abs:DFA+AND+abs:minimum
+QUERY all:%22don%27t+care%22+AND+all:automata+AND+all:minimization+AND+all:approximation
+<id>https://arxiv.org/api/v127Kfb+lMI4YVj0HLGrZ/q/PNI</id>
+<title>arXiv Query: search_query=all:"don't care" AND all:automata AND all:minimization AND all:approximation&amp;id_list=&amp;start=0&amp;max_results=10</title>

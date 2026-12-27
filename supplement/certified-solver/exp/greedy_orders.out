@@ -1,0 +1,32 @@
+== ('ring',[5,2,'together'])
+full True 351
+moore 351
+greedy bfs 341 0.5
+adj 0.1
+cover+adj restarts 1 532 valid True 0.3
+cover+adj restarts 3 475 valid True 1.1
+cover+adj restarts 8 472 valid True 2.9
+== ('e2',[18,7])
+full True 154
+moore 124
+greedy bfs 99 0.0
+adj 0.0
+cover+adj restarts 1 255 valid True 0.0
+cover+adj restarts 3 255 valid True 0.2
+cover+adj restarts 8 251 valid True 0.5
+== ('box',[3,1,0])
+full True 140
+moore 139
+greedy bfs 139 0.0
+adj 0.0
+cover+adj restarts 1 64 valid True 0.0
+cover+adj restarts 3 64 valid True 0.0
+cover+adj restarts 8 64 valid True 0.0
+== ('e2',[16,11])
+full True 204
+moore 126
+greedy bfs 120 0.7
+adj 0.0
+cover+adj restarts 1 20 valid True 0.0
+cover+adj restarts 3 20 valid True 0.0
+cover+adj restarts 8 20 valid True 0.1

@@ -1,0 +1,4 @@
+{'r': 2, 'b': True, 'T': 1, 'Npost': 4, 'lb': 4, 'ub': 8, 'nV': 11, 'p1': 2, 'min': 5}
+{'r': 2, 'b': False, 'T': 1, 'Npost': 3, 'lb': 3, 'ub': 7, 'nV': 11, 'p1': 2, 'min': 4}
+{'r': 2, 'b': True, 'T': 1, 'Npost': 4, 'lb': 4, 'ub': 10, 'nV': 11, 'p1': 4, 'min': 5}
+{'r': 2, 'b': True, 'T': 1, 'Npost': 4, 'lb': 4, 'ub': 10, 'nV': 11, 'p1': 4, 'min': 5}

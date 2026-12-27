@@ -1,0 +1,53 @@
+../deep2/lean-bin/v2/BinMut.lean:374:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../deep2/lean-bin/v2/BinMut.lean:378:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+../deep2/lean-bin/v2/BinMut.lean:464:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../deep2/lean-bin/v2/BinMut.lean:708:46: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../deep2/lean-bin/v2/BinMut.lean:1006:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../deep2/lean-bin/v2/BinMut.lean:1006:30: warning: Unused tactic linter: `exact ⟨rfl, rfl⟩` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../deep2/lean-bin/v2/BinMut.lean:1038:10: error: Tactic `rcases` failed: `w✝ : V` is not an inductive datatype
+../deep2/lean-bin/v2/BinMut.lean:1116:8: warning: declaration uses `sorry`
+../deep2/lean-bin/v2/BinMut.lean:1117:115: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'Pfdm.Bin.binG0_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_isDeterministic' depends on axioms: [propext, sorryAx, Classical.choice]
+'Pfdm.Bin.bin_V0_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_colours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.binG1_not_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_pfdmDec_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.minStates_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.minStates_binFin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.binFin_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.card_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_singleColour' depends on axioms: [propext, Classical.choice]
+'Pfdm.Bin.bin_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.reach_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.Q_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.xhat_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.ext_simulates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.binG1_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.reach_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_sso' depends on axioms: [propext, Classical.choice, Quot.sound]
+checked 150 declarations in namespace Pfdm.Bin; non-standard axioms: [(Pfdm.Bin.mut2, [sorryAx]),
+ (Pfdm.Bin.mut_acyc, [sorryAx]),
+ (Pfdm.Bin.bin_isDeterministic, [sorryAx])]
+axioms/opaque/unsafe/partial decls in Pfdm.Bin: []

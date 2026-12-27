@@ -1,0 +1,20 @@
+###  au:Kupferman AND abs:separat*
+###  au:Pighizzini AND abs:care
+###  au:Lavee
+2407.04971v1 | Counting Permutation Patterns with Multidimensional Trees | Gal Beniamini, Nir Lavee
+2306.16954v1 | How Balanced Can Permutations Be? | Gal Beniamini, Nir Lavee, Nati Linial
+2512.12852v1 | Time to Cycle | Nir Lavee, Nati Linial
+2107.01566v1 | Certifying DFA Bounds for Recognition and Separation | Orna Kupferman, Nir Lavee, Salomon Sickert
+2211.09710v3 | Style Classification of Rabbinic Literature for Detection of Lost Midrash Tanhuma Material | Shlomo Tannor, Nachum Dershowitz, Moshe Lavee
+2611.38901v1 | Selective Reception: Tracing How Super-Commentators Read Nachmanides' Secrets with Validated Knowledge Graphs | Hadar Miller, Eliezer Baumgarten, Oded Yisraeli, Moshe Lavee
+cond-mat/0210323v1 | Reactive glass and vegetation patterns | N. M. Shnerb, P. Sara, H. Lavee, S. Solomon
+2512.23504v1 | Automatic Detection of Complex Quotation Patterns in Aggadic Literature | Hadar Miller, Tsvi Kuflik, Moshe Lavee
+2504.15438v1 | Does Your Blockchain Need Multidimensional Transaction Fees? | Nir Lavee, Noam Nisan, Mallesh Pai, Max Resnick
+1709.06438v2 | A Recorded Debating Dataset | Shachar Mirkin, Michal Jacovi, Tamar Lavee, Hong-Kwang Kuo
+1907.11889v1 | Towards Effective Rebuttal: Listening Comprehension using Corpus-Wide Claim Mining | Tamar Lavee, Matan Orbach, Lili Kotlerman, Yoav Kantor
+1909.00393v1 | A Dataset of General-Purpose Rebuttal | Matan Orbach, Yonatan Bilu, Ariel Gera, Yoav Kantor
+###  abs:"bounded synthesis" AND abs:NEXPTIME
+###  abs:"minimal DFA" AND abs:NEXPTIME
+###  abs:"self-verifying" AND abs:minimi*
+###  abs:"smallest DFA" AND abs:"NFA"
+###  abs:"Mealy" AND abs:"incompletely specified" AND abs:complexity

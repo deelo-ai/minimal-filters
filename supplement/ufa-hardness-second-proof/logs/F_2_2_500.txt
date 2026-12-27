@@ -1,0 +1,41 @@
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.04s) apta_nodes=201 treeclique=35 APTA@k-1=False APTA@k=True(0.17) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.04s) apta_nodes=203 treeclique=35 APTA@k-1=False APTA@k=True(0.18) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.01s) apta_nodes=181 treeclique=35 APTA@k-1=False APTA@k=True(0.14) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.04s) apta_nodes=201 treeclique=35 APTA@k-1=False APTA@k=True(0.18) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=51 k=35 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.02s) apta_nodes=193 treeclique=35 APTA@k-1=False APTA@k=False(clique>k) APTA@k+1=False OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.04s) apta_nodes=205 treeclique=35 APTA@k-1=False APTA@k=True(0.13) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.02s) apta_nodes=185 treeclique=35 APTA@k-1=False APTA@k=True(0.11) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.02s) apta_nodes=189 treeclique=35 APTA@k-1=False APTA@k=True(0.14) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=51 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.02s) apta_nodes=181 treeclique=35 APTA@k-1=False APTA@k=True(0.05) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.01s) apta_nodes=195 treeclique=35 APTA@k-1=False APTA@k=False(0.2) APTA@k+1=True OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.03s) apta_nodes=183 treeclique=35 APTA@k-1=False APTA@k=True(0.06) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.01s) apta_nodes=187 treeclique=35 APTA@k-1=False APTA@k=True(0.13) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.03s) apta_nodes=181 treeclique=35 APTA@k-1=False APTA@k=True(0.14) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=51 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.05s) apta_nodes=197 treeclique=35 APTA@k-1=False APTA@k=True(0.06) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.01s) apta_nodes=207 treeclique=35 APTA@k-1=False APTA@k=True(0.09) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=51 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.01s) apta_nodes=189 treeclique=35 APTA@k-1=False APTA@k=True(0.07) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.01s) apta_nodes=184 treeclique=35 APTA@k-1=False APTA@k=True(0.12) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=51 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.03s) apta_nodes=197 treeclique=35 APTA@k-1=False APTA@k=True(0.08) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.01s) apta_nodes=191 treeclique=35 APTA@k-1=False APTA@k=True(0.1) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.02s) apta_nodes=195 treeclique=35 APTA@k-1=False APTA@k=True(0.08) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.01s) apta_nodes=189 treeclique=35 APTA@k-1=False APTA@k=True(0.13) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.03s) apta_nodes=186 treeclique=35 APTA@k-1=False APTA@k=True(0.16) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.03s) apta_nodes=184 treeclique=35 APTA@k-1=False APTA@k=True(0.15) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.01s) apta_nodes=189 treeclique=35 APTA@k-1=False APTA@k=True(0.16) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=51 k=35 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.03s) apta_nodes=189 treeclique=35 APTA@k-1=False APTA@k=False(clique>k) APTA@k+1=False OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.02s) apta_nodes=181 treeclique=35 APTA@k-1=False APTA@k=True(0.11) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.01s) apta_nodes=187 treeclique=35 APTA@k-1=False APTA@k=True(0.12) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.02s) apta_nodes=206 treeclique=35 APTA@k-1=False APTA@k=True(0.07) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.04s) apta_nodes=182 treeclique=35 APTA@k-1=False APTA@k=True(0.15) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.04s) apta_nodes=198 treeclique=35 APTA@k-1=False APTA@k=True(0.17) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.04s) apta_nodes=193 treeclique=35 APTA@k-1=False APTA@k=True(0.09) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.01s) apta_nodes=183 treeclique=35 APTA@k-1=False APTA@k=True(0.14) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.04s) apta_nodes=185 treeclique=35 APTA@k-1=False APTA@k=True(0.18) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.04s) apta_nodes=189 treeclique=35 APTA@k-1=False APTA@k=True(0.09) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=51 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.01s) apta_nodes=185 treeclique=35 APTA@k-1=False APTA@k=True(0.13) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.03s) apta_nodes=189 treeclique=35 APTA@k-1=False APTA@k=False(0.21) APTA@k+1=True OK
+l=2 T=2 |R|=3 |V|=77 |sets|=51 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.02s) apta_nodes=197 treeclique=35 APTA@k-1=False APTA@k=True(0.24) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.05s) apta_nodes=189 treeclique=35 APTA@k-1=False APTA@k=True(0.25) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=55 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.05s) apta_nodes=183 treeclique=35 APTA@k-1=False APTA@k=True(0.23) OK
+l=2 T=2 |R|=3 |V|=77 |sets|=59 k=35 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.03s) apta_nodes=181 treeclique=35 APTA@k-1=False APTA@k=True(0.25) OK
+summary {True: 40}

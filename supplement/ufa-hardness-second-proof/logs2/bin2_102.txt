@@ -1,0 +1,26 @@
+|V|=8 |Y|=3 min(G)=3 Bin: UNSAT@12=True SAT@13=True OK
+|V|=8 |Y|=2 min(G)=3 Bin: UNSAT@9=True SAT@10=True OK
+|V|=8 |Y|=1 min(G)=3 Bin: UNSAT@6=True SAT@7=True OK
+|V|=9 |Y|=1 min(G)=1 Bin: UNSAT@2=True SAT@3=True OK
+|V|=11 |Y|=1 min(G)=3 Bin: UNSAT@6=True SAT@7=True OK
+|V|=7 |Y|=1 min(G)=2 Bin: UNSAT@4=True SAT@5=True OK
+|V|=9 |Y|=3 min(G)=3 Bin: UNSAT@12=True SAT@13=True OK
+|V|=8 |Y|=1 min(G)=3 Bin: UNSAT@6=True SAT@7=True OK
+|V|=8 |Y|=3 min(G)=3 Bin: UNSAT@12=True SAT@13=True OK
+|V|=10 |Y|=3 min(G)=2 Bin: UNSAT@8=True SAT@9=True OK
+|V|=9 |Y|=2 min(G)=2 Bin: UNSAT@6=True SAT@7=True OK
+|V|=7 |Y|=1 min(G)=1 Bin: UNSAT@2=True SAT@3=True OK
+|V|=7 |Y|=2 min(G)=4 Bin: UNSAT@12=True SAT@13=True OK
+|V|=10 |Y|=2 min(G)=3 Bin: UNSAT@9=True SAT@10=True OK
+|V|=8 |Y|=1 min(G)=2 Bin: UNSAT@4=True SAT@5=True OK
+|V|=11 |Y|=1 min(G)=3 Bin: UNSAT@6=True SAT@7=True OK
+|V|=8 |Y|=2 min(G)=2 Bin: UNSAT@6=True SAT@7=True OK
+|V|=7 |Y|=1 min(G)=2 Bin: UNSAT@4=True SAT@5=True OK
+|V|=7 |Y|=1 min(G)=3 Bin: UNSAT@6=True SAT@7=True OK
+|V|=10 |Y|=3 min(G)=4 Bin: UNSAT@16=True SAT@17=True OK
+|V|=10 |Y|=2 min(G)=1 Bin: UNSAT@3=True SAT@4=True OK
+|V|=11 |Y|=3 min(G)=4 Bin: UNSAT@16=True SAT@17=True OK
+|V|=11 |Y|=2 min(G)=3 Bin: UNSAT@9=True SAT@10=True OK
+|V|=10 |Y|=1 min(G)=3 Bin: UNSAT@6=True SAT@7=True OK
+|V|=8 |Y|=1 min(G)=3 Bin: UNSAT@6=True SAT@7=True OK
+summary {True: 25} min(G) histogram {3: 13, 1: 3, 2: 6, 4: 3}

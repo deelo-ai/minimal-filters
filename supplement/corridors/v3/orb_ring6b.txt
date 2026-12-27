@@ -1,0 +1,8 @@
+n 6 cands 9365 orbits 1567 built 0.8s
+rot+notzero 6 id k=42 SAT 28.2s
+n 6 cands 9365 orbits 1567 built 0.7s
+rot+notzero 6 id k=43 SAT 50.3s
+n 6 cands 9365 orbits 1567 built 0.5s
+rot+notzero 6 id k=44 SAT 41.3s
+n 6 cands 9365 orbits 1567 built 0.5s
+rot+notzero 6 id k=41 UNSAT 71.7s

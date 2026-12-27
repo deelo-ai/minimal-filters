@@ -1,0 +1,15 @@
+nv 10 Y 2 min(G) 3 min(Bin) 10 pred 10 aptaB 150 OK 0.1
+nv 10 Y 2 min(G) 4 min(Bin) 13 pred 13 aptaB 7530 OK 11.1
+nv 10 Y 2 min(G) 3 min(Bin) 10 pred 10 aptaB 270 OK 0.1
+nv 10 Y 2 min(G) 3 min(Bin) 10 pred 10 aptaB 850 OK 0.4
+nv 10 Y 2 min(G) 3 min(Bin) 10 pred 10 aptaB 450 OK 0.2
+nv 10 Y 2 min(G) 3 min(Bin) 10 pred 10 aptaB 410 OK 0.2
+nv 10 Y 2 min(G) 3 min(Bin) 10 pred 10 aptaB 250 OK 0.1
+nv 10 Y 2 min(G) 4 min(Bin) 13 pred 13 aptaB 270 OK 0.3
+nv 10 Y 2 min(G) 4 min(Bin) 13 pred 13 aptaB 450 OK 0.3
+nv 10 Y 2 min(G) 3 min(Bin) 10 pred 10 aptaB 190 OK 0.1
+nv 10 Y 2 min(G) 3 min(Bin) 10 pred 10 aptaB 290 OK 0.1
+nv 10 Y 2 min(G) 3 min(Bin) 10 pred 10 aptaB 230 OK 0.1
+nv 10 Y 2 min(G) 3 min(Bin) 10 pred 10 aptaB 390 OK 0.2
+nv 10 Y 2 min(G) 3 min(Bin) 10 pred 10 aptaB 130 OK 0.0
+nv 10 Y 2 min(G) 3 min(Bin) 10 pred 10 aptaB 150 OK 0.1

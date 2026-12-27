@@ -1,0 +1,41 @@
+['*0', '0*', '1*'] h=2 #eps=3 Pmax=98 P_dir=84 P_und=135 ratio_und=1.38 VIOL
+['01'] h=1 #eps=2 Pmax=86 P_dir=69 P_und=118 ratio_und=1.37 VIOL
+['*0', '00', '01', '1*', '11'] h=3 #eps=6 Pmax=266 P_dir=100 P_und=153 ratio_und=0.58 
+['00', '01'] h=2 #eps=3 Pmax=98 P_dir=82 P_und=133 ratio_und=1.36 VIOL
+['*0', '*1', '00', '01'] h=2 #eps=3 Pmax=98 P_dir=93 P_und=144 ratio_und=1.47 VIOL
+['**', '*0', '*1', '00', '11'] h=2 #eps=6 Pmax=266 P_dir=91 P_und=144 ratio_und=0.54 
+['*0', '00'] h=1 #eps=2 Pmax=86 P_dir=72 P_und=121 ratio_und=1.41 VIOL
+['10'] h=1 #eps=2 Pmax=86 P_dir=69 P_und=118 ratio_und=1.37 VIOL
+['**'] h=1 #eps=0 Pmax=77 P_dir=69 P_und=118 ratio_und=1.53 VIOL
+['*0', '11'] h=2 #eps=3 Pmax=98 P_dir=83 P_und=136 ratio_und=1.39 VIOL
+['**', '01'] h=1 #eps=2 Pmax=86 P_dir=72 P_und=121 ratio_und=1.41 VIOL
+['**', '0*', '00', '1*', '11'] h=2 #eps=4 Pmax=122 P_dir=89 P_und=142 ratio_und=1.16 VIOL
+['*0', '*1', '00', '1*', '10', '11'] h=3 #eps=7 Pmax=458 P_dir=102 P_und=155 ratio_und=0.34 
+['**', '*1', '1*', '10', '11'] h=2 #eps=4 Pmax=122 P_dir=89 P_und=140 ratio_und=1.15 VIOL
+['**', '*1', '0*'] h=1 #eps=2 Pmax=86 P_dir=76 P_und=125 ratio_und=1.45 VIOL
+['0*', '1*', '10'] h=2 #eps=3 Pmax=98 P_dir=84 P_und=135 ratio_und=1.38 VIOL
+['01', '11'] h=2 #eps=3 Pmax=98 P_dir=81 P_und=132 ratio_und=1.35 VIOL
+['**', '*1', '0*', '1*', '10'] h=2 #eps=4 Pmax=122 P_dir=89 P_und=142 ratio_und=1.16 VIOL
+['**', '*1', '01', '10', '11'] h=3 #eps=6 Pmax=266 P_dir=97 P_und=150 ratio_und=0.56 
+['*1', '0*', '10'] h=2 #eps=4 Pmax=122 P_dir=86 P_und=139 ratio_und=1.14 VIOL
+['01'] h=1 #eps=2 Pmax=86 P_dir=69 P_und=118 ratio_und=1.37 VIOL
+['**', '*1', '0*', '1*', '11'] h=2 #eps=3 Pmax=98 P_dir=89 P_und=142 ratio_und=1.45 VIOL
+['*0', '*1', '00', '01'] h=2 #eps=3 Pmax=98 P_dir=93 P_und=144 ratio_und=1.47 VIOL
+['*1', '00', '01'] h=2 #eps=4 Pmax=122 P_dir=89 P_und=140 ratio_und=1.15 VIOL
+['*0', '*1', '0*', '1*', '10', '11'] h=3 #eps=6 Pmax=266 P_dir=102 P_und=155 ratio_und=0.58 
+['*1'] h=1 #eps=1 Pmax=80 P_dir=69 P_und=118 ratio_und=1.48 VIOL
+['0*', '01', '10'] h=2 #eps=4 Pmax=122 P_dir=86 P_und=139 ratio_und=1.14 VIOL
+['10'] h=1 #eps=2 Pmax=86 P_dir=69 P_und=118 ratio_und=1.37 VIOL
+['*1', '0*', '10'] h=2 #eps=4 Pmax=122 P_dir=86 P_und=139 ratio_und=1.14 VIOL
+['**', '*1', '01', '10'] h=2 #eps=5 Pmax=170 P_dir=86 P_und=139 ratio_und=0.82 
+['**', '01', '10', '11'] h=3 #eps=5 Pmax=170 P_dir=94 P_und=147 ratio_und=0.86 
+['*0', '0*', '1*', '10', '11'] h=3 #eps=5 Pmax=170 P_dir=97 P_und=150 ratio_und=0.88 
+['0*', '01'] h=1 #eps=2 Pmax=86 P_dir=72 P_und=121 ratio_und=1.41 VIOL
+['0*', '10'] h=2 #eps=3 Pmax=98 P_dir=81 P_und=132 ratio_und=1.35 VIOL
+['**', '0*', '00', '01', '10', '11'] h=4 #eps=6 Pmax=266 P_dir=105 P_und=158 ratio_und=0.59 
+['0*', '00', '10'] h=2 #eps=4 Pmax=122 P_dir=84 P_und=135 ratio_und=1.11 VIOL
+['**', '*1', '01', '1*', '11'] h=2 #eps=4 Pmax=122 P_dir=87 P_und=138 ratio_und=1.13 VIOL
+['*0', '*1', '00', '1*', '11'] h=2 #eps=6 Pmax=266 P_dir=94 P_und=147 ratio_und=0.55 
+['**', '*0', '00', '10'] h=2 #eps=4 Pmax=122 P_dir=87 P_und=138 ratio_und=1.13 VIOL
+['*0', '*1', '00', '01'] h=2 #eps=3 Pmax=98 P_dir=93 P_und=144 ratio_und=1.47 VIOL
+SUMMARY violations 30 of 40 worst ratio 1.53

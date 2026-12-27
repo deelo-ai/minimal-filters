@@ -1,0 +1,2 @@
+inf#7 {'e': '+', '000': '+', '0000': '-'} sep 3 chi_f 2.50 |P| 522 clique 4 sat(8)= False 140.2s
+done unary 4 6 18

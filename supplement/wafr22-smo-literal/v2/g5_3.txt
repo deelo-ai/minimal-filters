@@ -1,0 +1,1 @@
+instances 150 gapsR1 0 gapsR2 0

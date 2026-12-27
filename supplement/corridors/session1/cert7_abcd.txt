@@ -1,0 +1,8 @@
+n 7 letters abcd init 0b1
+  L=2 #chains=1932 min orbit=1932
+  L=3 #chains=10206 min orbit=10206
+  L=4 #chains=25200 min orbit=25200
+  L=5 #chains=31920 min orbit=31920
+  L=6 #chains=20160 min orbit=20160
+  L=7 #chains=5040 min orbit=5040
+|Reach|=127 certified min >= 127

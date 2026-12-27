@@ -1,0 +1,1 @@
+{"agree": 242, "disagree": 0, "skipped_large": 36}

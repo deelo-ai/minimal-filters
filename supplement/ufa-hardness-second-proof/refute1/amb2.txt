@@ -1,0 +1,25 @@
+['1*', '00', '*0'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['10', '00'] maxruns {'1': 1, '0': 2}
+['01', '1*'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['10', '*0'] maxruns {'1': 1, '0': 1}
+['10'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['10'] maxruns {'1': 2, '0': 2}
+['11', '0*', '*0', '10'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['01'] maxruns {'1': 1, '0': 1}
+['*1', '0*'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['00'] maxruns {'1': 1, '0': 1}
+['10'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['0*'] maxruns {'1': 1, '0': 1}
+['11', '1*'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['**'] maxruns {'1': 1, '0': 1}
+['0*', '10'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['11', '00'] maxruns {'1': 1, '0': 1}
+['*0', '0*', '01'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['01', '1*'] maxruns {'1': 2, '0': 2}
+['00', '1*', '**'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['1*', '11'] maxruns {'1': 2, '0': 1}
+['1*', '0*', '10', '*0'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['0*', '00', '**'] maxruns {'1': 1, '0': 2}
+['1*'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['00', '*0'] maxruns {'1': 1, '0': 1}
+['*0', '00', '10'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['0*'] maxruns {'1': 1, '0': 1}
+['01', '10'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['1*', '**'] maxruns {'1': 1, '0': 1}
+['*1', '01', '11'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['1*', '11', '00'] maxruns {'1': 2, '0': 1}
+['01', '10', '0*', '11'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['1*', '0*', '*1'] maxruns {'1': 1, '0': 2}
+['**', '01', '0*'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['1*', '11', '01'] maxruns {'1': 2, '0': 2}
+['0*'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['11', '*1', '01'] maxruns {'1': 1, '0': 1}
+['01'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['**', '*0', '00'] maxruns {'1': 1, '0': 1}
+['1*', '11'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['*0', '0*'] maxruns {'1': 1, '0': 1}
+['00'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['1*', '10'] maxruns {'1': 1, '0': 1}
+['0*', '*0'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['0*'] maxruns {'1': 1, '0': 2}
+['1*', '0*', '00', '10'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['0*', '*1'] maxruns {'1': 1, '0': 2}
+['**', '*1'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['1*', '*1'] maxruns {'1': 2, '0': 1}
+['11', '*1', '10'] DFA: locinj_viol 0 maxruns {'1': 1, '0': 1} | union with ['01'] maxruns {'1': 1, '0': 1}

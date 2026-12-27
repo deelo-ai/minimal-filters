@@ -1,0 +1,26 @@
+trial 0 mode=mix l=2 L=1 r=2 k=2 |V(G)|=280 |T(G)|=306 |D|=62 tau(P)=1 tau(P^k)=1 |Fyes|=13 bound=13 OK
+trial 1 mode=slot l=2 L=1 r=3 k=2 |V(G)|=444 |T(G)|=483 |D|=63 tau(P)=2 tau(P^k)=3 |Fyes|=29 bound=30 OK
+trial 2 mode=nfa l=1 L=2 r=3 k=2 |V(G)|=51 |T(G)|=81 |D|=15 tau(P)=1 tau(P^k)=1 |Fyes|=12 bound=14 OK
+trial 3 mode=table l=2 L=1 r=2 k=2 |V(G)|=256 |T(G)|=277 |D|=62 tau(P)=2 tau(P^k)=4 |Fyes|=29 bound=29 OK
+trial 4 mode=nfa l=2 L=1 r=3 k=2 |V(G)|=60 |T(G)|=126 |D|=10 tau(P)=1 tau(P^k)=1 |Fyes|=12 bound=14 OK
+trial 5 mode=slot l=2 L=1 r=3 k=2 |V(G)|=444 |T(G)|=483 |D|=63 tau(P)=2 tau(P^k)=3 |Fyes|=29 bound=30 OK
+trial 6 mode=table l=2 L=2 r=2 k=2 |V(G)|=467 |T(G)|=487 |D|=70 tau(P)=3 tau(P^k)=9 |Fyes|=89 bound=89 OK
+trial 7 mode=slot l=2 L=1 r=3 k=2 |V(G)|=388 |T(G)|=422 |D|=63 tau(P)=2 tau(P^k)=3 |Fyes|=29 bound=30 OK
+trial 8 mode=mix l=2 L=1 r=2 k=1 |V(G)|=103 |T(G)|=50 |D|=14 tau(P)=1 tau(P^k)=1 |Fyes|=8 bound=8 OK
+trial 9 mode=mix l=2 L=1 r=3 k=1 |V(G)|=159 |T(G)|=82 |D|=16 tau(P)=2 tau(P^k)=2 |Fyes|=10 bound=11 OK
+trial 10 mode=mix l=2 L=1 r=3 k=2 |V(G)|=364 |T(G)|=405 |D|=63 tau(P)=1 tau(P^k)=1 |Fyes|=13 bound=14 OK
+trial 11 mode=table l=2 L=2 r=3 k=2 |V(G)|=804 |T(G)|=840 |D|=73 tau(P)=2 tau(P^k)=4 |Fyes|=46 bound=46 OK
+trial 12 mode=mix l=1 L=2 r=3 k=2 |V(G)|=275 |T(G)|=318 |D|=27 tau(P)=2 tau(P^k)=4 |Fyes|=40 bound=40 OK
+trial 13 mode=slot l=2 L=1 r=3 k=1 |V(G)|=177 |T(G)|=84 |D|=12 tau(P)=1 tau(P^k)=1 |Fyes|=7 bound=9 OK
+trial 14 mode=nfa l=2 L=2 r=3 k=2 |V(G)|=66 |T(G)|=107 |D|=21 tau(P)=1 tau(P^k)=1 |Fyes|=16 bound=18 OK
+trial 15 mode=slot l=2 L=1 r=3 k=1 |V(G)|=153 |T(G)|=70 |D|=15 tau(P)=2 tau(P^k)=2 |Fyes|=10 bound=11 OK
+trial 16 mode=table l=2 L=1 r=2 k=2 |V(G)|=232 |T(G)|=252 |D|=62 tau(P)=2 tau(P^k)=4 |Fyes|=29 bound=29 OK
+trial 17 mode=slot l=2 L=2 r=3 k=2 |V(G)|=813 |T(G)|=852 |D|=71 tau(P)=2 tau(P^k)=3 |Fyes|=46 bound=46 OK
+trial 18 mode=mix l=1 L=1 r=3 k=2 |V(G)|=159 |T(G)|=200 |D|=20 tau(P)=2 tau(P^k)=4 |Fyes|=23 bound=24 OK
+trial 19 mode=nfa l=2 L=2 r=3 k=1 |V(G)|=38 |T(G)|=72 |D|=14 tau(P)=1 tau(P^k)=1 |Fyes|=10 bound=11 OK
+trial 20 mode=nfa l=2 L=2 r=3 k=1 |V(G)|=38 |T(G)|=60 |D|=13 tau(P)=1 tau(P^k)=1 |Fyes|=9 bound=11 OK
+trial 21 mode=nfa l=2 L=1 r=2 k=1 |V(G)|=16 |T(G)|=26 |D|=9 tau(P)=1 tau(P^k)=1 |Fyes|=7 bound=8 OK
+trial 22 mode=table l=2 L=1 r=2 k=1 |V(G)|=85 |T(G)|=38 |D|=14 tau(P)=3 tau(P^k)=3 |Fyes|=12 bound=12 OK
+trial 23 mode=nfa l=2 L=2 r=3 k=2 |V(G)|=66 |T(G)|=118 |D|=41 tau(P)=1 tau(P^k)=1 |Fyes|=16 bound=18 OK
+trial 24 mode=table l=2 L=1 r=3 k=2 |V(G)|=332 |T(G)|=360 |D|=64 tau(P)=3 tau(P^k)=9 |Fyes|=53 bound=54 OK
+ALL OK {'ok': 25}

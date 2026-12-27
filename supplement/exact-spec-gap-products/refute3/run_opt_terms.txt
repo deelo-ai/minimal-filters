@@ -1,0 +1,8 @@
+eps 0.2 n 1e+06 k 1000: NO-threshold = YES-threshold^2.82
+eps 0.2 n 1e+09 k 10000: NO-threshold = YES-threshold^2.97
+eps 0.1 n 1e+06 k 1000: NO-threshold = YES-threshold^5.69
+eps 0.1 n 1e+09 k 10000: NO-threshold = YES-threshold^6.93
+eps 0.05 n 1e+06 k 1000: NO-threshold = YES-threshold^7.73
+eps 0.05 n 1e+09 k 10000: NO-threshold = YES-threshold^10.59
+eps 0.01 n 1e+06 k 1000: NO-threshold = YES-threshold^9.52
+eps 0.01 n 1e+09 k 10000: NO-threshold = YES-threshold^14.08

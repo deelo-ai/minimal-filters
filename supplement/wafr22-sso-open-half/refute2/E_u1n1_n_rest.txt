@@ -1,0 +1,4 @@
+u1n1 univ True rest spec n 16 L 14
+ k 6 False it 3 1s
+ k 7 False it 3 5s
+ k 8 False it 3 22s

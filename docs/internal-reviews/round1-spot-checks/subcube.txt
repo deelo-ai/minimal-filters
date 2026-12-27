@@ -1,0 +1,4 @@
+n=1 d=2 b=1 m=14 |fam|=41 NFA states=571 K=8 h=9 tiling=False full2^m: atmostK=False atmostK-1=False
+n=1 d=1 b=1 m=14 |fam|=32 NFA states=455 K=8 h=8 tiling=True full2^m: atmostK=True atmostK-1=False
+n=1 d=1 b=1 m=14 |fam|=36 NFA states=512 K=8 h=10 tiling=False full2^m: atmostK=False atmostK-1=False
+n=1 d=1 b=1 m=14 |fam|=36 NFA states=512 K=8 h=10 tiling=False full2^m: atmostK=False atmostK-1=False

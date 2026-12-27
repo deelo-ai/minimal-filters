@@ -1,0 +1,3 @@
+n=6 chains=9365 k=62 UNSAT
+n=6 chains=9365 k=63 SAT
+maximal: 63

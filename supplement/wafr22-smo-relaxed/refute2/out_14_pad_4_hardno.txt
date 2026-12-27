@@ -1,0 +1,1 @@
+0 m 1 sizes [3] n 14 k 9 univ False wit ba min<=k False min<=k-1 False its 43 10 0.9s 

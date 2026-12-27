@@ -1,0 +1,3 @@
+NLB: n=56 doors=67 reach=118 singletons=56 eps-incompatible pairs=5513
+terminate called after throwing an instance of 'St9bad_alloc'
+  what():  std::bad_alloc

@@ -1,0 +1,1 @@
+lab_f_scan K 65 product pairs 196 violations 0 states used 65

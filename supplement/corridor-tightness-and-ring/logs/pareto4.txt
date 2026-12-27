@@ -1,0 +1,8 @@
+count<= 8  min #long = 6  min #singletons = 0
+count<= 9  min #long = 6  min #singletons = 0
+count<= 10  min #long = 5  min #singletons = 0
+count<= 11  min #long = 4  min #singletons = 0
+count<= 12  min #long = 3  min #singletons = 0
+count<= 13  min #long = 2  min #singletons = 0
+count<= 14  min #long = 1  min #singletons = 0
+count<= 15  min #long = 0  min #singletons = 0

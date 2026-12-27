@@ -1,0 +1,51 @@
+colouring filters: 200/200 agree (min=chi, min=chi+1)
+time 5.4s
+colouring filters: backtracking search = SAT = chi: 25 ok
+time 29.8s
+k=1 filter: 300 trials agree (unsat 80, sat 220)
+time 2.7s
+k=1 filter: 300 trials agree (unsat 63, sat 237)
+time 11.1s
+k=1 filter: 300 trials agree (unsat 66, sat 234)
+time 8.9s
+k=2 sample trees (+ padding to k=3): 300 trials agree (unsat 63, sat 237)
+time 3.1s
+k=2 sample trees (+ padding to k=3): 300 trials agree (unsat 57, sat 243)
+time 17.9s
+k=2 sample trees (+ padding to k=3): 300 trials agree (unsat 69, sat 231)
+time 16.7s
+compression: 150 random deterministic filters, min preserved and Det structure verified
+time 0.4s
+compression: 400 random deterministic filters, min preserved and Det structure verified
+time 29.9s
+compression: 400 random deterministic filters, min preserved and Det structure verified
+time 56.1s
+   example: |V(F)|=8, r=1, |V(compressed)|=9
+compressed k=2 instances: 40 agree (unsat 7, sat 33)
+time 17.7s
+   example: |V(F)|=30, r=3, |V(compressed)|=31
+compressed k=2 instances: 40 agree (unsat 5, sat 35)
+time 49.6s
+single-output deterministic trees, k=3: 150 agree (unsat 47, sat 103) 17.0s
+single-output deterministic trees, k=3: 150 agree (unsat 35, sat 115) 16.2s
+N=60 |E|=124  |V(F)|=11  |Y|=184  D=|Reach|=64  min<=3: True  3-col: True  (0.3s)
+N=60 |E|=130  |V(F)|=11  |Y|=190  D=|Reach|=64  min<=3: False  3-col: False  (0.4s)
+N=60 |E|=120  |V(F)|=11  |Y|=180  D=|Reach|=64  min<=3: True  3-col: True  (0.2s)
+N=60 |E|=139  |V(F)|=11  |Y|=199  D=|Reach|=64  min<=3: False  3-col: False  (0.4s)
+N=60 |E|=143  |V(F)|=11  |Y|=203  D=|Reach|=64  min<=3: False  3-col: False  (0.3s)
+N=60 |E|=125  |V(F)|=11  |Y|=185  D=|Reach|=64  min<=3: True  3-col: True  (0.2s)
+N=60 |E|=151  |V(F)|=11  |Y|=211  D=|Reach|=64  min<=3: False  3-col: False  (0.3s)
+N=60 |E|=142  |V(F)|=11  |Y|=202  D=|Reach|=64  min<=3: False  3-col: False  (0.4s)
+N=120 |E|=308  |V(F)|=12  |Y|=428  D=|Reach|=124  min<=3: False  3-col: False  (1.0s)
+N=120 |E|=297  |V(F)|=12  |Y|=417  D=|Reach|=124  min<=3: False  3-col: False  (2.1s)
+N=120 |E|=254  |V(F)|=12  |Y|=374  D=|Reach|=124  min<=3: True  3-col: True  (0.4s)
+N=120 |E|=259  |V(F)|=12  |Y|=379  D=|Reach|=124  min<=3: True  3-col: True  (0.4s)
+N=120 |E|=245  |V(F)|=12  |Y|=365  D=|Reach|=124  min<=3: True  3-col: True  (0.4s)
+N=120 |E|=275  |V(F)|=12  |Y|=395  D=|Reach|=124  min<=3: False  3-col: False  (0.4s)
+10 l= 5 |V|= 8 2^|V|/sqrt|V| / N = 9.05
+100 l= 9 |V|= 12 2^|V|/sqrt|V| / N = 11.82
+1000 l= 13 |V|= 16 2^|V|/sqrt|V| / N = 16.38
+1000000 l= 23 |V|= 26 2^|V|/sqrt|V| / N = 13.16
+1000000000 l= 33 |V|= 36 2^|V|/sqrt|V| / N = 11.45
+1000000000000 l= 43 |V|= 46 2^|V|/sqrt|V| / N = 10.38
+pipeline (compress+merge+pad, k=3): 40 agree (unsat 7, sat 33) 7.2s

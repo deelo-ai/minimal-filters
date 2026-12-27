@@ -1,0 +1,2 @@
+kill 5 k= 15 reach 31 cands 1081 UNSAT  531.6s
+kill 5 k= 16 reach 31 cands 1081 SAT valid 0.2s

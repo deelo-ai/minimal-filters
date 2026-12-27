@@ -1,0 +1,2 @@
+note: clique conflict check skipped (proved in FINAL.md S.3prime); SAT only
+KILLED by author after >10 min wall / ~1 GB RSS without finishing the first instance (shared machine)

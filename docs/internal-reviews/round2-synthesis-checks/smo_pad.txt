@@ -1,0 +1,13 @@
+0 m 1 n 10 k 5 universal False intended_survives False min<=k False min<=k-1 False cegar_its 13 7
+1 m 2 n 12 k 7 universal True intended_survives True min<=k True min<=k-1 False cegar_its 16 9
+2 m 1 n 12 k 7 universal False intended_survives False min<=k False min<=k-1 False cegar_its 19 9
+3 m 2 n 18 k 9 universal False intended_survives False min<=k False min<=k-1 False cegar_its 34 15
+4 m 2 n 12 k 9 universal True intended_survives True min<=k True min<=k-1 False cegar_its 19 9
+5 m 2 n 16 k 9 universal False intended_survives False min<=k False min<=k-1 False cegar_its 32 13
+6 m 1 n 10 k 5 universal False intended_survives False min<=k False min<=k-1 False cegar_its 13 7
+7 m 2 n 12 k 7 universal True intended_survives True min<=k True min<=k-1 False cegar_its 16 9
+8 m 3 n 12 k 9 universal True intended_survives True min<=k True min<=k-1 False cegar_its 16 9
+9 m 2 n 16 k 9 universal False intended_survives False min<=k False min<=k-1 False cegar_its 26 13
+10 m 2 n 16 k 9 universal True intended_survives True min<=k True min<=k-1 False cegar_its 28 13
+11 m 1 n 12 k 7 universal True intended_survives True min<=k True min<=k-1 False cegar_its 19 9
+SUMMARY (universal, intended_family_ok, min<=k, min<=k-1): {(False, False, False, False): 6, (True, True, True, False): 6}

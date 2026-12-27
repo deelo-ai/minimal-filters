@@ -1,0 +1,4 @@
+F_t(2t) t=1 m=2 |F|=4 h=2 tau*=2.0000 ratio=1.000
+F_t(2t) t=2 m=4 |F|=24 h=5 tau*=4.0000 ratio=1.250
+F_t(2t) t=3 m=6 |F|=160 h=12 tau*=8.0000 ratio=1.500
+F_t(2t) t=4 m=8 |F|=1120 h=24 tau*=16.0000 ratio=1.500

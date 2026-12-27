@@ -1,0 +1,18 @@
+<workdir>/tc/lean-4.38.0-rc2-linux/bin/lake
+<workdir>/tc/lean-4.38.0-rc2-linux/bin/lean
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+'LCHyp.Game.indep_of_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.criterion_of_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.dictator_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.chi_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.subcube_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.no_heavy_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LCHyp.Game.weak_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	3m51.339s
+user	0m8.057s
+sys	0m6.509s
+
+[exited with code 0]

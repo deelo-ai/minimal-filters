@@ -1,0 +1,1 @@
+CA(N=48; t=5, m=10) exists: False   (621.8s)

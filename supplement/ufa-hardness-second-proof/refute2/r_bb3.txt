@@ -1,0 +1,8 @@
+nv 14 Y 2 min(G) 5 min(Bin) 16 pred 16 aptaB 3850 OK 9.7
+nv 14 Y 2 min(G) 5 min(Bin) 16 pred 16 aptaB 1890 OK 2.1
+nv 14 Y 2 min(G) 5 min(Bin) 16 pred 16 aptaB 1690 OK 1.5
+nv 14 Y 2 min(G) 5 min(Bin) 16 pred 16 aptaB 1410 OK 1.6
+nv 14 Y 2 min(G) 5 min(Bin) 16 pred 16 aptaB 330 OK 0.4
+nv 14 Y 2 min(G) 5 min(Bin) 16 pred 16 aptaB 1230 OK 1.9
+nv 14 Y 2 min(G) 5 min(Bin) 16 pred 16 aptaB 1410 OK 0.9
+nv 14 Y 2 min(G) 5 min(Bin) 16 pred 16 aptaB 930 OK 0.6

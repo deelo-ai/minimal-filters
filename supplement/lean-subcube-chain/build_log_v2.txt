@@ -1,0 +1,288 @@
+== SSOCover
+SSOCover.lean:487:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+SSOCover.lean:494:19: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Pfdm.sso_pfdmDec_iff_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.cover_no_conflict' depends on axioms: [propext]
+'Pfdm.cover_index_ne_of_conflict' depends on axioms: [propext]
+'Pfdm.F2_sso' depends on axioms: [propext, Quot.sound]
+'Pfdm.compress_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SubcubeCore
+'SubcubeHit.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubcubeHit.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubcubeHit.exact_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Gray
+Gray.lean:31:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Gray.lean:31:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Gray.lean:35:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Gray.lean:35:27: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Gray.lean:49:40: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Gray.lean:49:50: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Gray.lean:58:42: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Gray.lean:58:52: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Gray.lean:68:42: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Gray.lean:69:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Gray.lean:78:42: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Gray.lean:79:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Gray.lean:87:44: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Gray.lean:88:14: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'Gray.grayF_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gray.gray_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+== GrayFacts
+GrayFacts.lean:50:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+GrayFacts.lean:62:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+GrayFacts.lean:73:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+GrayFacts.lean:78:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+GrayFacts.lean:101:25: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+GrayFacts.lean:101:59: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+GrayFacts.lean:114:25: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+GrayFacts.lean:115:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+GrayFacts.lean:116:67: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+GrayFacts.lean:127:25: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+GrayFacts.lean:128:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+GrayFacts.lean:133:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+GrayFacts.lean:133:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+GrayFacts.lean:134:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+GrayFacts.lean:134:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'Gray.gray_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gray.edge_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gray.edge_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Tiling
+Tiling.lean:321:16: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Tiling.lean:363:22: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Tiling.lean:346:28: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [dec_enc, hτ] at hsa
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Tiling.lean:353:28: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [dec_enc, hτ] at hsa
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Tiling.lean:374:28: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [dec_enc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Tiling.lean:385:28: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [dec_enc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TilingN1.N1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TilingN1.N1_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TilingN1.budget_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ThmBDefs
+ThmBDefs.lean:106:13: warning: Variable name `u` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _u
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ThmBDefs.lean:152:26: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ThmBDefs.lean:229:26: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ThmBDefs.lean:193:97: warning: This simp argument is unused:
+  exists_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [TrieC, List.length_nil, List.getElem?_nil, reduceCtorEq, false_and, exists_false, or_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThmB.reach_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThmB.reach_str' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ThmBUpper
+ThmBUpper.lean:194:30: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'ThmB.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ThmBLower
+ThmBLower.lean:110:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ThmBLower.lean:312:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'ThmB.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThmB.thmB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThmB.thmB_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EndToEnd
+'EndToEnd.tiling_iff_pfdm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndToEnd.card_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ThmBSSO
+'ThmB.FB_sso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndToEnd.tiling_iff_pfdm2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndToEnd.F2_FB_sso' depends on axioms: [propext, Classical.choice, Quot.sound]
+== NonVacuity
+'NonVacuity.hT_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonVacuity.tiling_iff_pfdm_trie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonVacuity.tiny_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonVacuity.bad_not_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Audit
+'SubcubeHit.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubcubeHit.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubcubeHit.exact_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gray.grayF_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gray.gray_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gray.gray_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gray.edge_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gray.edge_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TilingN1.sat_iff_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TilingN1.N1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TilingN1.N1_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThmB.reach_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThmB.reach_str' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThmB.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThmB.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThmB.thmB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThmB.thmB_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThmB.FB_sso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndToEnd.tiling_iff_pfdm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndToEnd.tiling_iff_pfdm2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndToEnd.F2_FB_sso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonVacuity.hT_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonVacuity.tiling_iff_pfdm_trie' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ThmBFin
+'ThmB.FBfin_toSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThmB.vcode_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndToEnd.tiling_iff_pfdm_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m5.838s
+user	0m55.335s
+sys	0m20.979s

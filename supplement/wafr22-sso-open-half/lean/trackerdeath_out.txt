@@ -1,0 +1,4 @@
+'Pfdm.TrackerDeath.tracker_death' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.TrackerDeath.occupied_restrict_inc' depends on axioms: [propext, Quot.sound]
+'Pfdm.TrackerDeath.restrict_col' does not depend on any axioms
+'Pfdm.TrackerDeath.restrict_sso' does not depend on any axioms

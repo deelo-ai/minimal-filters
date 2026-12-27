@@ -1,0 +1,87 @@
+{"kind": "warehouse", "aisles": 2, "rack": 2, "sensing": "compass", "task": "room"}
+{"kind": "warehouse", "aisles": 2, "rack": 2, "sensing": "directional", "task": "room"}
+{"kind": "warehouse", "aisles": 2, "rack": 2, "sensing": "type", "task": "room"}
+{"kind": "warehouse", "aisles": 3, "rack": 2, "sensing": "compass", "task": "room"}
+{"kind": "warehouse", "aisles": 3, "rack": 2, "sensing": "directional", "task": "room"}
+{"kind": "warehouse", "aisles": 3, "rack": 2, "sensing": "type", "task": "room"}
+{"kind": "warehouse", "aisles": 4, "rack": 2, "sensing": "compass", "task": "room"}
+{"kind": "warehouse", "aisles": 4, "rack": 2, "sensing": "directional", "task": "room"}
+{"kind": "warehouse", "aisles": 4, "rack": 2, "sensing": "type", "task": "room"}
+{"kind": "warehouse", "aisles": 5, "rack": 2, "sensing": "compass", "task": "room"}
+{"kind": "warehouse", "aisles": 5, "rack": 2, "sensing": "directional", "task": "room"}
+{"kind": "warehouse", "aisles": 5, "rack": 2, "sensing": "type", "task": "room"}
+{"kind": "warehouse", "aisles": 6, "rack": 2, "sensing": "compass", "task": "room"}
+{"kind": "warehouse", "aisles": 6, "rack": 2, "sensing": "directional", "task": "room"}
+{"kind": "warehouse", "aisles": 6, "rack": 2, "sensing": "type", "task": "room"}
+{"kind": "warehouse", "aisles": 7, "rack": 2, "sensing": "compass", "task": "room"}
+{"kind": "warehouse", "aisles": 7, "rack": 2, "sensing": "directional", "task": "room"}
+{"kind": "warehouse", "aisles": 7, "rack": 2, "sensing": "type", "task": "room"}
+{"kind": "warehouse", "aisles": 8, "rack": 2, "sensing": "compass", "task": "room"}
+{"kind": "warehouse", "aisles": 8, "rack": 2, "sensing": "directional", "task": "room"}
+{"kind": "warehouse", "aisles": 8, "rack": 2, "sensing": "type", "task": "room"}
+{"kind": "warehouse", "aisles": 9, "rack": 2, "sensing": "compass", "task": "room"}
+{"kind": "warehouse", "aisles": 9, "rack": 2, "sensing": "directional", "task": "room"}
+{"kind": "warehouse", "aisles": 9, "rack": 2, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 2, "types": "o", "cbeams": 0, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 2, "types": "o", "cbeams": 0, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 2, "types": "o", "cbeams": 0, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 2, "types": "o", "cbeams": 1, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 2, "types": "o", "cbeams": 1, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 2, "types": "o", "cbeams": 1, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 2, "types": "o", "cbeams": 3, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 2, "types": "o", "cbeams": 3, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 2, "types": "o", "cbeams": 3, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 3, "types": "o", "cbeams": 0, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 3, "types": "o", "cbeams": 0, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 3, "types": "o", "cbeams": 0, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 3, "types": "o", "cbeams": 1, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 3, "types": "o", "cbeams": 1, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 3, "types": "o", "cbeams": 1, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 3, "types": "o", "cbeams": 3, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 3, "types": "o", "cbeams": 3, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 3, "types": "o", "cbeams": 3, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 4, "types": "o", "cbeams": 0, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 4, "types": "o", "cbeams": 0, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 4, "types": "o", "cbeams": 0, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 4, "types": "o", "cbeams": 1, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 4, "types": "o", "cbeams": 1, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 4, "types": "o", "cbeams": 1, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 4, "types": "o", "cbeams": 3, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 4, "types": "o", "cbeams": 3, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 4, "types": "o", "cbeams": 3, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 6, "types": "o", "cbeams": 0, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 6, "types": "o", "cbeams": 0, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 6, "types": "o", "cbeams": 0, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 6, "types": "o", "cbeams": 1, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 6, "types": "o", "cbeams": 1, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 6, "types": "o", "cbeams": 1, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 6, "types": "o", "cbeams": 3, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 6, "types": "o", "cbeams": 3, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 6, "types": "o", "cbeams": 3, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 8, "types": "o", "cbeams": 0, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 8, "types": "o", "cbeams": 0, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 8, "types": "o", "cbeams": 0, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 8, "types": "o", "cbeams": 1, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 8, "types": "o", "cbeams": 1, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 8, "types": "o", "cbeams": 1, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 8, "types": "o", "cbeams": 3, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 8, "types": "o", "cbeams": 3, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 8, "types": "o", "cbeams": 3, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 10, "types": "o", "cbeams": 0, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 10, "types": "o", "cbeams": 0, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 10, "types": "o", "cbeams": 0, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 10, "types": "o", "cbeams": 1, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 10, "types": "o", "cbeams": 1, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 10, "types": "o", "cbeams": 1, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 10, "types": "o", "cbeams": 3, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 10, "types": "o", "cbeams": 3, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 10, "types": "o", "cbeams": 3, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 12, "types": "o", "cbeams": 0, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 12, "types": "o", "cbeams": 0, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 12, "types": "o", "cbeams": 0, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 12, "types": "o", "cbeams": 1, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 12, "types": "o", "cbeams": 1, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 12, "types": "o", "cbeams": 1, "sensing": "type", "task": "room"}
+{"kind": "office", "m": 12, "types": "o", "cbeams": 3, "sensing": "compass", "task": "room"}
+{"kind": "office", "m": 12, "types": "o", "cbeams": 3, "sensing": "directional", "task": "room"}
+{"kind": "office", "m": 12, "types": "o", "cbeams": 3, "sensing": "type", "task": "room"}

@@ -1,0 +1,4 @@
+POPI n=5 k=30 free: UNSAT 0.3s
+POPI n=5 k=31 free: SAT 0.1s
+POPI n=6 k=62 free: UNSAT 11.3s
+POPI n=6 k=63 free: SAT 3.0s

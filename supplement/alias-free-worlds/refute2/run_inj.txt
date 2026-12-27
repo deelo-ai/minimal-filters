@@ -1,0 +1,1 @@
+mode=inj seed=11 tested=600 skipped=0 mismatches=0 maxorbit=720

@@ -1,0 +1,8 @@
+n=2 |V|=11 cells=15 3-cover-independent=True covers-all-cells=True explicit_3_DFA_separates=True t=0.0s
+n=3 |V|=15 cells=35 3-cover-independent=True covers-all-cells=True explicit_4_DFA_separates=True t=0.0s
+n=4 |V|=19 cells=91 3-cover-independent=True covers-all-cells=True explicit_5_DFA_separates=True t=0.0s
+n=5 |V|=23 cells=255 3-cover-independent=True covers-all-cells=True explicit_6_DFA_separates=True t=0.0s
+n=6 |V|=27 cells=743 3-cover-independent=True covers-all-cells=True explicit_7_DFA_separates=True t=0.2s
+n=7 |V|=31 cells=2203 3-cover-independent=True covers-all-cells=True explicit_8_DFA_separates=True t=0.7s
+n=8 |V|=35 cells=6579 3-cover-independent=True covers-all-cells=True explicit_9_DFA_separates=True t=2.9s
+n=9 |V|=39 cells=19703 3-cover-independent=True covers-all-cells=True explicit_10_DFA_separates=True t=14.9s

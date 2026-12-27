@@ -1,0 +1,1 @@
+n=20 mode=TB,B,HB nodes=1779043 bad=0 min=>=target target=524288

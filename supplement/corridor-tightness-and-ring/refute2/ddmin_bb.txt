@@ -1,0 +1,25 @@
+n=2 downsets=3 min max(TB,B)=2  2^(n-1)=2  OK  L=1 1  nodes=7 below=0
+n=3 downsets=4 min max(TB,B)=4  2^(n-1)=4  OK  L=1 1 1  nodes=17 below=0
+n=4 downsets=5 min max(TB,B)=8  2^(n-1)=8  OK  L=1 1 1 1  nodes=31 below=0
+n=5 downsets=6 min max(TB,B)=16  2^(n-1)=16  OK  L=1 1 1 1 1  nodes=48 below=0
+n=6 downsets=7 min max(TB,B)=32  2^(n-1)=32  OK  L=1 1 1 1 1 1  nodes=154 below=0
+n=7 downsets=8 min max(TB,B)=64  2^(n-1)=64  OK  L=1 1 1 1 1 1 1  nodes=221 below=0
+n=8 downsets=9 min max(TB,B)=128  2^(n-1)=128  OK  L=1 1 1 1 1 1 1 1  nodes=391 below=0
+n=9 downsets=13 min max(TB,B)=256  2^(n-1)=256  OK  L=1 1 1 1 1 1 1 1 1  nodes=1543 below=0
+n=10 downsets=14 min max(TB,B)=512  2^(n-1)=512  OK  L=1 1 1 1 1 1 1 1 1 1  nodes=2161 below=0
+n=11 downsets=15 min max(TB,B)=1024  2^(n-1)=1024  OK  L=1 1 1 1 1 1 1 1 1 1 1  nodes=4061 below=0
+n=12 downsets=16 min max(TB,B)=2048  2^(n-1)=2048  OK  L=1 1 1 1 1 1 1 1 1 1 1 1  nodes=10638 below=0
+n=13 downsets=17 min max(TB,B)=4096  2^(n-1)=4096  OK  L=1 1 1 1 1 1 1 1 1 1 1 1 1  nodes=17942 below=0
+n=14 downsets=18 min max(TB,B)=8192  2^(n-1)=8192  OK  L=1 1 1 1 1 1 1 1 1 1 1 1 1 1  nodes=28811 below=0
+n=15 downsets=19 min max(TB,B)=16384  2^(n-1)=16384  OK  L=1 1 1 1 1 1 1 1 1 1 1 1 1 1 1  nodes=91939 below=0
+n=16 downsets=20 min max(TB,B)=32768  2^(n-1)=32768  OK  L=1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1  nodes=139348 below=0
+n=17 downsets=21 min max(TB,B)=65536  2^(n-1)=65536  OK  L=1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1  nodes=247900 below=0
+n=18 downsets=22 min max(TB,B)=131072  2^(n-1)=131072  OK  L=1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1  nodes=759397 below=0
+n=19 downsets=23 min max(TB,B)=262144  2^(n-1)=262144  OK  L=1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1  nodes=1232722 below=0
+n=20 downsets=64 min max(TB,B)=521292  2^(n-1)=524288  FAIL  L=4 4 4 4 4 3 3 2 2 2 2 2 2 2 2 2 2 2 2 1  nodes=2241021 below=0
+n=21 downsets=25 min max(TB,B)=1048576  2^(n-1)=1048576  OK  L=1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1  nodes=6803964 below=0
+n=22 downsets=131 min max(TB,B)=2071760  2^(n-1)=2097152  FAIL  L=5 5 5 5 4 4 3 3 2 2 2 2 2 2 2 2 2 2 2 2 2 1  nodes=11125737 below=0
+n=23 downsets=85 min max(TB,B)=4056234  2^(n-1)=4194304  FAIL  L=3 3 3 3 3 3 3 3 3 3 2 2 2 2 2 1 1 0 0 0 0 0 0  nodes=38018591 below=0
+n=24 downsets=73 min max(TB,B)=8112468  2^(n-1)=8388608  FAIL  L=3 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 1 1 0 0 0 0 0  nodes=60921534 below=0
+n=25 downsets=152 min max(TB,B)=15600900  2^(n-1)=16777216  FAIL  L=3 3 3 3 3 3 3 3 3 3 3 3 2 2 2 1 1 1 1 0 0 0 0 0 0  nodes=86559154 below=0
+n=26 downsets=163 min max(TB,B)=31201800  2^(n-1)=33554432  FAIL  L=3 3 3 3 3 3 3 3 3 3 3 3 2 2 2 2 2 1 1 1 0 0 0 0 0 0  nodes=344633129 below=0

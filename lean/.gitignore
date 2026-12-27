@@ -1,0 +1,5 @@
+# Lake build directory and downloaded dependencies (build artefacts; never commit)
+/.lake/
+*.olean
+*.ilean
+*.trace

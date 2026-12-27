@@ -1,0 +1,8 @@
+1 dir multi minF 4 UNSAT@min-1 True SAT@min True states 1258 cross 33 OK
+1 dir single minF 4 UNSAT@min-1 True SAT@min True states 995 cross 28 OK
+1 und multi minF 4 UNSAT@min-1 True SAT@min True states 2249 cross 29 OK
+1 und single minF 4 UNSAT@min-1 True SAT@min True states 1713 cross 29 OK
+2 dir multi minF 4 UNSAT@min-1 True SAT@min True states 390 cross 12 OK
+2 dir single minF 4 UNSAT@min-1 True SAT@min True states 257 cross 8 OK
+2 und multi minF 4 UNSAT@min-1 True SAT@min True states 361 cross 8 OK
+2 und single minF 4 UNSAT@min-1 True SAT@min True states 670 cross 15 OK

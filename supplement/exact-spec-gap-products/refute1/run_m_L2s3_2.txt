@@ -1,0 +1,6 @@
+INFO sep 3 chif 2.000 |P| 910 sat(s^2-1)= False 45.0s {(0, 0): True, (1, 2): True, (2,): False, (2, 1): False, (): False}
+forced 3 3.0
+INFO sep 3 chif 2.000 |P| 1208 sat(s^2-1)= False 30.6s {(2, 1): True, (1, 0): True, (2, 2): True, (2,): False, (0, 1): False, (1,): False, (0, 0): False}
+forced 3 3.0
+INFO sep 3 chif 2.000 |P| 754 sat(s^2-1)= False 9.3s {(1, 0): True, (1, 1): True, (1, 2): True, (): True, (0, 0): False}
+forced 3 3.0

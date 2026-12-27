@@ -1,0 +1,10 @@
+row 0 sep 2 chi 2 chif 2.000 sepDk 4 |Dk| 836 5.0s
+row 1 sep 3 chi 2 chif 2.000 sepDk 9 |Dk| 3240 320.3s
+row 2 sep 2 chi 2 chif 2.000 sepDk 4 |Dk| 1896 321.2s
+row 3 sep 2 chi 2 chif 2.000 sepDk 4 |Dk| 3136 322.6s
+row 4 sep 3 chi 3 chif 3.000 sepDk 9 |Dk| 382 323.1s
+row 5 sep 2 chi 2 chif 2.000 sepDk 4 |Dk| 2434 324.2s
+row 6 sep 3 chi 2 chif 2.000 sepDk 9 |Dk| 3016 755.1s
+row 7 sep 2 chi 2 chif 2.000 sepDk 4 |Dk| 1896 756.2s
+row 8 sep 2 chi 2 chif 2.000 sepDk 4 |Dk| 2524 758.1s
+row 9 sep 2 chi 2 chif 2.000 sepDk 4 |Dk| 2374 760.3s

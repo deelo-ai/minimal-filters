@@ -1,0 +1,16 @@
+l=3 T=3 |R|=4 |V|=160 |sets|=151 k=83 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.26s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=142 k=83 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.25s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=142 k=83 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.14s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=124 k=83 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.12s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=142 k=83 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.11s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=142 k=83 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.18s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=133 k=83 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.11s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=133 k=83 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.11s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=133 k=83 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.14s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=142 k=83 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.13s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=142 k=83 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.15s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=133 k=83 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.13s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=151 k=83 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.17s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=124 k=83 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.12s) OK
+l=3 T=3 |R|=4 |V|=160 |sets|=142 k=83 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.18s) OK
+summary {True: 15}

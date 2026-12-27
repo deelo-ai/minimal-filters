@@ -1,0 +1,9 @@
+('hyp', [3, 3, 20, 1]) explored<=3000 full: False 3002
+ adj False none 0.4
+ adj True none 0.7
+('hyp', [3, 4, 40, 0]) explored<=3000 full: False 3002
+ adj False none 0.0
+ adj True none 20.1
+('nuis', ['corr', 24, 0, 0.5, 0.05]) explored<=3000 full: False 3004
+ adj False none 20.2
+ adj True none 20.9

@@ -1,0 +1,1 @@
+kill 5 id k= 16 cands= 1081 SAT 2.1s

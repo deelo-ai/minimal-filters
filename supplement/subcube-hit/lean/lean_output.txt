@@ -1,0 +1,2 @@
+'SubcubeGadget.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubcubeGadget.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+0 |V(G)| 2 min G 1 min Bin 4 SSO(Bin) True formula ok True
+1 |V(G)| 2 min G 1 min Bin 4 SSO(Bin) True formula ok True
+2 |V(G)| 4 min G 2 min Bin 7 SSO(Bin) True formula ok True
+3 |V(G)| 5 min G 1 min Bin 4 SSO(Bin) True formula ok True
+4 |V(G)| 4 min G 1 min Bin 4 SSO(Bin) True formula ok True
+5 |V(G)| 3 min G 2 min Bin 7 SSO(Bin) True formula ok True
+6 |V(G)| 2 min G 1 min Bin 4 SSO(Bin) True formula ok True
+7 |V(G)| 3 min G 2 min Bin 7 SSO(Bin) True formula ok True
+8 |V(G)| 4 min G 1 min Bin 4 SSO(Bin) True formula ok True
+9 |V(G)| 2 min G 1 min Bin 4 SSO(Bin) True formula ok True
+10 |V(G)| 2 min G 1 min Bin 4 SSO(Bin) True formula ok True
+11 |V(G)| 4 min G 1 min Bin 4 SSO(Bin) True formula ok True
+12 |V(G)| 2 min G 1 min Bin 4 SSO(Bin) True formula ok True
+13 |V(G)| 2 min G 1 min Bin 4 SSO(Bin) True formula ok True
+14 |V(G)| 3 min G 1 min Bin 4 SSO(Bin) True formula ok True
+violations 0

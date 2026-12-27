@@ -1,0 +1,15 @@
+1 dir2 minF 3 T 14 cross 12 regions 232 info 145 SAT@min True UNSAT@min-1 True
+1 und3 minF 3 T 23 cross 12 regions 376 info 235 SAT@min False UNSAT@min-1 True
+5 dir2 minF 3 T 46 cross 106 regions 1302 info 1860 SAT@min True UNSAT@min-1 True
+5 und3 minF 3 T 87 cross 106 regions 2532 info 3500 SAT@min False UNSAT@min-1 True
+8 dir2 minF 3 T 17 cross 23 regions 248 info 175 SAT@min False UNSAT@min-1 True
+8 und3 minF 3 T 33 cross 23 regions 488 info 335 SAT@min True UNSAT@min-1 True
+13 dir2 minF 3 T 55 cross 184 regions 2044 info 1665 SAT@min False UNSAT@min-1 True
+13 und3 minF 3 T 109 cross 184 regions 4204 info 3285 SAT@min False UNSAT@min-1 True
+16 dir2 minF 4 T 19 cross 35 regions 365 info 195 SAT@min False UNSAT@min-1 True
+16 und3 minF 4 T 33 cross 35 regions 645 info 335 SAT@min False UNSAT@min-1 True
+18 dir2 minF 4 T 28 cross 43 regions 653 info 627 SAT@min False UNSAT@min-1 True
+18 und3 minF 4 T 55 cross 43 regions 1301 info 1221 SAT@min False UNSAT@min-1 True
+20 dir2 minF 3 T 36 cross 73 regions 923 info 803 SAT@min False UNSAT@min-1 True
+20 und3 minF 3 T 71 cross 73 regions 1868 info 1573 SAT@min False UNSAT@min-1 True
+22 dir2 minF 4 T 48 cross 86 regions 1234 info 1261 SAT@min False UNSAT@min-1 True

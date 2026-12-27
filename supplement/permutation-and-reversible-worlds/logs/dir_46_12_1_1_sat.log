@@ -1,0 +1,13 @@
+fam=['1'] h=1 T=3 |D|=26 (trie-part 3, P=23) D_ok=True pairs=46 chi=3 chi==hT:True | SAT min=7 (info states 43) in [hT+1,|D|]: True
+fam=['*'] h=1 T=3 |D|=26 (trie-part 3, P=23) D_ok=True pairs=40 chi=3 chi==hT:True | SAT min=7 (info states 33) in [hT+1,|D|]: True
+fam=['*', '0', '1'] h=2 T=3 |D|=38 (trie-part 6, P=32) D_ok=True pairs=105 chi=6 chi==hT:True | SAT min=11 (info states 76) in [hT+1,|D|]: True
+fam=['0'] h=1 T=3 |D|=26 (trie-part 3, P=23) D_ok=True pairs=46 chi=3 chi==hT:True | SAT min=7 (info states 43) in [hT+1,|D|]: True
+fam=['*', '0'] h=1 T=3 |D|=28 (trie-part 3, P=25) D_ok=True pairs=64 chi=3 chi==hT:True | SAT min=7 (info states 54) in [hT+1,|D|]: True
+fam=['0'] h=1 T=3 |D|=26 (trie-part 3, P=23) D_ok=True pairs=46 chi=3 chi==hT:True | SAT min=7 (info states 43) in [hT+1,|D|]: True
+fam=['*', '0', '1'] h=2 T=3 |D|=38 (trie-part 6, P=32) D_ok=True pairs=105 chi=6 chi==hT:True | SAT min=11 (info states 76) in [hT+1,|D|]: True
+fam=['*', '1'] h=1 T=3 |D|=28 (trie-part 3, P=25) D_ok=True pairs=64 chi=3 chi==hT:True | SAT min=7 (info states 54) in [hT+1,|D|]: True
+fam=['0', '1'] h=2 T=3 |D|=38 (trie-part 6, P=32) D_ok=True pairs=105 chi=6 chi==hT:True | SAT min=11 (info states 76) in [hT+1,|D|]: True
+fam=['0', '1'] h=2 T=3 |D|=38 (trie-part 6, P=32) D_ok=True pairs=105 chi=6 chi==hT:True | SAT min=11 (info states 76) in [hT+1,|D|]: True
+fam=['*', '0', '1'] h=2 T=3 |D|=38 (trie-part 6, P=32) D_ok=True pairs=105 chi=6 chi==hT:True | SAT min=11 (info states 76) in [hT+1,|D|]: True
+fam=['1'] h=1 T=3 |D|=26 (trie-part 3, P=23) D_ok=True pairs=46 chi=3 chi==hT:True | SAT min=7 (info states 43) in [hT+1,|D|]: True
+SUMMARY seed=46 N=12 m=1 n=1 bad=0

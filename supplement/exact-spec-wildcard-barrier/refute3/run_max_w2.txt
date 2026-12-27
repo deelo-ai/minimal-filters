@@ -1,0 +1,10 @@
+A 2 h 5 2A+tau 5 mu 0.5 tau* 4.0 ratio 1.25
+N 6 d 1 min class frac 0.5 1/(d+1) 0.5
+N 6 d 2 min class frac 0.328125 1/(d+1) 0.3333333333333333
+N 6 d 3 min class frac 0.1875 1/(d+1) 0.25
+N 10 d 1 min class frac 0.5 1/(d+1) 0.5
+N 10 d 2 min class frac 0.3330078125 1/(d+1) 0.3333333333333333
+N 10 d 3 min class frac 0.234375 1/(d+1) 0.25
+N 14 d 1 min class frac 0.5 1/(d+1) 0.5
+N 14 d 2 min class frac 0.33331298828125 1/(d+1) 0.3333333333333333
+N 14 d 3 min class frac 0.24609375 1/(d+1) 0.25

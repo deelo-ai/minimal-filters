@@ -1,0 +1,5 @@
+fam=['*1'] h=1 |D_und|=75 |D_dir|=50 hT=7 D_und_ok=True pairs=249 chi=7 
+fam=['*0'] h=1 |D_und|=75 |D_dir|=50 hT=7 D_und_ok=True pairs=249 chi=7 
+fam=['0*', '00'] h=1 |D_und|=78 |D_dir|=53 hT=7 D_und_ok=True pairs=345 chi=7 
+fam=['**'] h=1 |D_und|=75 |D_dir|=50 hT=7 D_und_ok=True pairs=156 chi=7 
+fam=['**', '0*'] h=1 |D_und|=80 |D_dir|=55 hT=7 D_und_ok=True pairs=254 chi=7 

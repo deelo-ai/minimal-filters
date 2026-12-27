@@ -1,0 +1,16 @@
+pad: checked 120 mismatches (dir and und) 0
+  (mode,min,k,min_padded) ('dir', 1, 2, 2) 22
+  (mode,min,k,min_padded) ('dir', 1, 3, 3) 17
+  (mode,min,k,min_padded) ('dir', 2, 2, 4) 2
+  (mode,min,k,min_padded) ('dir', 2, 3, 6) 4
+  (mode,min,k,min_padded) ('dir', 3, 2, 6) 4
+  (mode,min,k,min_padded) ('dir', 3, 3, 9) 5
+  (mode,min,k,min_padded) ('dir', 4, 2, 8) 2
+  (mode,min,k,min_padded) ('dir', 4, 3, 12) 2
+  (mode,min,k,min_padded) ('und', 1, 2, 2) 18
+  (mode,min,k,min_padded) ('und', 1, 3, 3) 24
+  (mode,min,k,min_padded) ('und', 2, 2, 4) 6
+  (mode,min,k,min_padded) ('und', 2, 3, 6) 5
+  (mode,min,k,min_padded) ('und', 3, 2, 6) 3
+  (mode,min,k,min_padded) ('und', 4, 2, 8) 3
+  (mode,min,k,min_padded) ('und', 4, 3, 12) 3

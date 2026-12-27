@@ -1,0 +1,17 @@
+row 0 3 6 48 7.1
+SUB 3 6 {(1, 1, 0): True, (0, 0, 1): True, (0, 1, 0): False}
+row 1 2 4 48 7.2
+row 2 3 5 80 7.3
+SUB 3 5 {(1, 1, 1): True, (0, 1, 1): True, (1, 1, 0): True, (1, 0, 0): False, (1, 0, 1): False}
+row 3 3 5 96 7.5
+SUB 3 5 {(1, 1, 1): True, (0, 1, 0): True, (0, 1, 1): True, (0, 0, 1): True, (1, 0, 0): False, (0, 0, 0): False}
+row 4 3 6 80 12.3
+SUB 3 6 {(1, 0, 0): True, (1, 1, 0): True, (0, 0, 0): False, (0, 1, 0): False, (1, 1, 1): False}
+row 5 2 4 48 12.3
+row 6 3 5 96 12.3
+SUB 3 5 {(0, 1, 0): True, (1, 0, 1): True, (0, 0, 1): True, (0, 0, 0): False, (0, 1, 1): False, (1, 0, 0): False}
+row 7 4 10 128 31.2
+SUB 4 10 {(1, 0, 1): True, (0, 1, 1): True, (0, 0, 1): True, (0, 0, 0): True, (1, 1, 0): False, (1, 0, 0): False, (1, 1, 1): False, (0, 1, 0): False}
+row 8 3 9 96 31.9
+row 9 3 7 96 60.4
+SUB 3 7 {(0, 1, 1): True, (1, 1, 0): True, (1, 1, 1): True, (1, 0, 1): True, (0, 0, 0): False, (0, 0, 1): False}

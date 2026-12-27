@@ -1,0 +1,6 @@
+2 4 mismatches 0
+3 13 mismatches 0
+4 41 mismatches 0
+5 131 mismatches 0
+6 428 mismatches 0
+7 1429 mismatches 0

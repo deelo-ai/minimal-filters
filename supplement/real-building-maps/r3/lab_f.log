@@ -1,0 +1,3 @@
+lab_f_scan: n=63 doors=68 reach=131 singletons=63 eps-incompatible pairs=8005
+k=64: UNSAT (291008 vars, 13070819 clauses) 10.2s
+k=65: SAT 7.3s

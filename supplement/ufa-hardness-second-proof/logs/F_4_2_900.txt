@@ -1,0 +1,13 @@
+l=4 T=2 |R|=4 |V|=171 |sets|=163 k=107 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.19s) OK
+l=4 T=2 |R|=4 |V|=171 |sets|=163 k=107 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.31s) OK
+l=4 T=2 |R|=4 |V|=171 |sets|=179 k=107 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(3.85s) OK
+l=4 T=2 |R|=4 |V|=171 |sets|=171 k=107 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.34s) OK
+l=4 T=2 |R|=4 |V|=171 |sets|=179 k=107 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.43s) OK
+l=4 T=2 |R|=4 |V|=171 |sets|=187 k=107 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.52s) OK
+l=4 T=2 |R|=4 |V|=171 |sets|=187 k=107 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.41s) OK
+l=4 T=2 |R|=4 |V|=171 |sets|=187 k=107 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.24s) OK
+l=4 T=2 |R|=4 |V|=171 |sets|=187 k=107 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.4s) OK
+l=4 T=2 |R|=4 |V|=171 |sets|=179 k=107 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(0.6s) OK
+l=4 T=2 |R|=4 |V|=171 |sets|=187 k=107 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.35s) OK
+l=4 T=2 |R|=4 |V|=171 |sets|=187 k=107 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.31s) OK
+summary {True: 12}

@@ -1,0 +1,22 @@
+<id>https://arxiv.org/api/eOLSlJLRMlTYzyPtgQ8Qa1zSRYk</id>
+<title>arXiv Query: search_query=all:formalization AND all:NEXP&amp;id_list=&amp;start=0&amp;max_results=10</title>
+<id>http://arxiv.org/abs/1312.4114v1</id>
+<title>EGuaranteeNash for Boolean Games is NEXP-Hard</title>
+<id>http://arxiv.org/abs/2402.03689v2</id>
+<title>No-exclaves percolation on random networks</title>
+<id>http://arxiv.org/abs/cs/0102013v5</id>
+<title>Quantum Multi-Prover Interactive Proof Systems with Limited Prior Entanglement</title>
+<id>http://arxiv.org/abs/2405.02232v1</id>
+<title>From Proof Complexity to Circuit Complexity via Interactive Protocols</title>
+<id>http://arxiv.org/abs/2305.11811v1</id>
+<title>Monte-Carlo Search for an Equilibrium in Dec-POMDPs</title>
+<id>http://arxiv.org/abs/2206.05243v1</id>
+<title>Quantum space, ground space traversal, and how to embed multi-prover interactive proofs into unentanglement</title>
+<id>http://arxiv.org/abs/2405.07373v3</id>
+<title>From Probability to Counterfactuals: the Increasing Complexity of Satisfiability in Pearl's Causal Hierarchy</title>
+<id>http://arxiv.org/abs/2612.11016v2</id>
+<title>Combining Shapes and Rules (Extended Version)</title>
+<id>http://arxiv.org/abs/1104.4306v1</id>
+<title>Quantitative Synthesis for Concurrent Programs</title>
+<id>http://arxiv.org/abs/2506.03613v1</id>
+<title>Training Cross-Morphology Embodied AI Agents: From Practical Challenges to Theoretical Foundations</title>

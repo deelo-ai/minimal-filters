@@ -1,0 +1,6 @@
+n=20 mode=TB,B nodes=2277624 bad=10020 min=521292 ex_heights=3 3 3 3 3 2 2 1 1 1 1 1 1 1 1 1 1 1 1 0  target=524288
+n=21 mode=TB,B nodes=6803839 bad=0 min=>=target target=1048576
+n=22 mode=TB,B nodes=11387292 bad=57420 min=2071760 ex_heights=4 4 4 4 3 3 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 0  target=2097152
+n=23 mode=TB,B nodes=47970027 bad=1144582 min=4056234 ex_heights=2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 0 0 -1 -1 -1 -1 -1 -1  target=4194304
+n=24 mode=TB,B nodes=79944710 bad=2722756 min=8112468 ex_heights=2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 0 0 -1 -1 -1 -1 -1  target=8388608
+n=25 mode=TB,B nodes=141904268 bad=4804012 min=15600900 ex_heights=2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 0 0 0 0 -1 -1 -1 -1 -1 -1  target=16777216

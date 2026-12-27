@@ -1,0 +1,1 @@
+part a: subcube/d pairs checked 10387 failures 0

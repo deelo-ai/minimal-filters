@@ -1,0 +1,1 @@
+U 4 id k= 14 cands= 149 UNSAT 0.2s

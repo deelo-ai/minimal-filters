@@ -1,0 +1,11 @@
+n=2 downsets=4 min max(TB,B,HB)=2 2^(n-1)=2 OK TBbrute_mismatches=0
+n=3 downsets=13 min max(TB,B,HB)=4 2^(n-1)=4 OK TBbrute_mismatches=0
+n=4 downsets=41 min max(TB,B,HB)=8 2^(n-1)=8 OK TBbrute_mismatches=0
+n=5 downsets=131 min max(TB,B,HB)=16 2^(n-1)=16 OK TBbrute_mismatches=0
+n=6 downsets=428 min max(TB,B,HB)=32 2^(n-1)=32 OK TBbrute_mismatches=0
+n=7 downsets=1429 min max(TB,B,HB)=64 2^(n-1)=64 OK TBbrute_mismatches=0
+n=8 downsets=4861 min max(TB,B,HB)=128 2^(n-1)=128 OK TBbrute_mismatches=n/a
+n=9 downsets=16795 min max(TB,B,HB)=256 2^(n-1)=256 OK TBbrute_mismatches=n/a
+n=10 downsets=58785 min max(TB,B,HB)=512 2^(n-1)=512 OK TBbrute_mismatches=n/a
+n=11 downsets=208011 min max(TB,B,HB)=1024 2^(n-1)=1024 OK TBbrute_mismatches=n/a
+n=12 downsets=742899 min max(TB,B,HB)=2048 2^(n-1)=2048 OK TBbrute_mismatches=n/a

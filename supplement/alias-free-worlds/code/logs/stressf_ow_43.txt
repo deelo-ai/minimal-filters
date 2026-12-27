@@ -1,0 +1,5 @@
+progress {'agree': 0, 'mismatch': 0, 'refuted': 0, 'sim': 0, 'worlds': 0, 'maxinfo': 0}
+progress {'agree': 60, 'mismatch': 0, 'refuted': 0, 'sim': 60, 'worlds': 10, 'maxinfo': 252}
+progress {'agree': 120, 'mismatch': 0, 'refuted': 0, 'sim': 120, 'worlds': 20, 'maxinfo': 252}
+progress {'agree': 180, 'mismatch': 0, 'refuted': 7, 'sim': 173, 'worlds': 30, 'maxinfo': 252}
+oneway 43 80 {'agree': 228, 'mismatch': 0, 'refuted': 7, 'sim': 221, 'worlds': 38, 'maxinfo': 252}

@@ -1,0 +1,8 @@
+{"seed": 1, "f": 0.2, "os": 76, "scc": 1, "reach": 25, "clb": 8, "cub": 8, "t": 0.43}
+{"seed": 1, "f": 0.2, "os": 30, "scc": 1, "reach": 27, "clb": 8, "cub": 8, "t": 0.7}
+{"seed": 1, "f": 0.1, "os": 7, "scc": 1, "reach": 27, "clb": 8, "cub": 8, "t": 0.7}
+{"seed": 1, "f": 0.1, "os": 9, "scc": 1, "reach": 35, "clb": 11, "cub": 11, "t": 1.25}
+{"seed": 0, "f": 0.3, "os": 6, "scc": 1, "reach": 34, "clb": 9, "cub": 9, "t": 0.35}
+{"seed": 1, "f": 0.3, "os": 295, "scc": 1, "reach": 27, "clb": 11, "cub": 11, "t": 0.75}
+{"seed": 0, "f": 0.3, "os": 9, "scc": 1, "reach": 35, "clb": 14, "cub": 14, "t": 0.87}
+{"seed": 0, "f": 0.2, "os": 4, "scc": 1, "reach": 34, "clb": 14, "cub": 14, "t": 0.59}

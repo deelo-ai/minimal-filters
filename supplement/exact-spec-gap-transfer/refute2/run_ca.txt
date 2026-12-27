@@ -1,0 +1,8 @@
+m 3 h 4 tau* 4.0 0.0s
+m 4 h 5 tau* 4.0 0.0s
+m 5 h 6 tau* 4.0 0.1s
+m 6 h 6 tau* 4.0 0.1s
+m 7 h 6 tau* 4.0 0.4s
+m 8 h 6 tau* 4.0 1.1s
+m 9 h 6 tau* 4.0 3.1s
+m 10 h 6 tau* 4.0 18.3s

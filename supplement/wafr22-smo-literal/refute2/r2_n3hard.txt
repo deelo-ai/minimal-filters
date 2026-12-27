@@ -1,0 +1,3 @@
+NO (width-5 chain): (False, False, True, 2018, 187.9, (1133951, 519327))
+NO at n=2 check: (True, True, True, 530, 10.9, (251395, 113407))
+YES (cycle): (True, True, True, 2018, 239.1, (1133951, 519327))

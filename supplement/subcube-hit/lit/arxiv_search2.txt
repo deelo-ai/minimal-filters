@@ -1,0 +1,26 @@
+### all:NEXP AND all:"hitting set"  total=FAILED
+### all:"covering array" AND all:constraints AND all:complexity  total=1
+http://arxiv.org/abs/2603.13963v1 SeqTG: Scalable Combinatorial Test Generation via Sequential Integer Linear Programming
+### all:separating AND all:DFA AND all:NFA  total=3
+http://arxiv.org/abs/0901.3763v1 Closures in Formal Languages: Concatenation, Separation, and Algorithms
+http://arxiv.org/abs/1704.07856v2 Separability by Piecewise Testable Languages is PTime-Complete
+http://arxiv.org/abs/2110.01279v1 On the Complexity of Intersection Non-emptiness for Star-Free Language Classes
+### all:"self-verifying" AND all:automata  total=FAILED
+### all:subcube AND all:"chromatic number"  total=FAILED
+### all:succinct AND all:"set cover"  total=7
+http://arxiv.org/abs/1404.6763v2 Semi-Streaming Set Cover
+http://arxiv.org/abs/2604.03234v1 Structural Segmentation of the Minimum Set Cover Problem: Exploiting Universe Decomposability for Metaheuristic Optimization
+http://arxiv.org/abs/1906.01599v1 Motivo: fast motif counting via succinct color coding and adaptive sampling
+http://arxiv.org/abs/2211.04994v1 A Nearly Time-Optimal Distributed Approximation of Minimum Cost $k$-Edge-Connected Spanning Subgraph
+http://arxiv.org/abs/1209.1055v1 Hardness of approximation for quantum problems
+http://arxiv.org/abs/2205.07709v5 Polynomial formulations as a barrier for reduction-based hardness proofs
+http://arxiv.org/abs/2507.11098v2 Faster algorithms for k-Orthogonal Vectors in low dimension
+### all:"combinatorial filter" AND all:minimization  total=7
+http://arxiv.org/abs/2002.07153v4 Cover Combinatorial Filters and their Minimization Problem (Extended Version)
+http://arxiv.org/abs/2011.03471v1 Accelerating combinatorial filter reduction through constraints
+http://arxiv.org/abs/2107.07111v2 On nondeterminism in combinatorial filters
+http://arxiv.org/abs/2209.04567v2 A general class of combinatorial filters that can be minimized efficiently
+http://arxiv.org/abs/2309.06664v4 A fixed-parameter tractable algorithm for combinatorial filter reduction
+http://arxiv.org/abs/1703.00812v1 Improper Filter Reduction
+http://arxiv.org/abs/2204.00184v1 Nondeterminism subject to output commitment in combinatorial filters
+### all:"partial assignments" AND all:cover AND all:"total assignments"  total=0

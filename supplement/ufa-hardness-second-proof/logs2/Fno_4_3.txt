@@ -1,0 +1,6 @@
+l=4 T=3 |R|=4 |V|=214 |sets|=231 k=155 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(1.61s) OK
+l=4 T=3 |R|=4 |V|=214 |sets|=243 k=155 HCT=Y sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=True(1.9s) OK
+l=4 T=3 |R|=4 |V|=214 |sets|=267 k=155 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(2.09s) OK
+l=4 T=3 |R|=4 |V|=214 |sets|=231 k=155 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.66s) OK
+l=4 T=3 |R|=4 |V|=214 |sets|=267 k=155 HCT=N sso=True spine_viol=0 locinj_viol=0 amb(P)=False amb(all)=True Kclique=True coverSAT@k=False(0.77s) OK
+summary {True: 5}

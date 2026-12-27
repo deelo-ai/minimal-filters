@@ -1,0 +1,8 @@
+t=2 m=3 |F|=12 h=4 tau*=4.0000 h/tau*=1.000  greedy bound (1+ln Delta)tau*=8.39
+t=2 m=4 |F|=24 h=5 tau*=4.0000 h/tau*=1.250  greedy bound (1+ln Delta)tau*=11.17
+t=2 m=5 |F|=40 h=6 tau*=4.0000 h/tau*=1.500  greedy bound (1+ln Delta)tau*=13.21
+t=2 m=6 |F|=60 h=6 tau*=4.0000 h/tau*=1.500  greedy bound (1+ln Delta)tau*=14.83
+t=2 m=7 |F|=84 h=6 tau*=4.0000 h/tau*=1.500  greedy bound (1+ln Delta)tau*=16.18
+t=2 m=8 |F|=112 h=6 tau*=4.0000 h/tau*=1.500  greedy bound (1+ln Delta)tau*=17.33
+t=2 m=9 |F|=144 h=6 tau*=4.0000 h/tau*=1.500  greedy bound (1+ln Delta)tau*=18.33
+t=2 m=10 |F|=180 h=6 tau*=nan h/tau*=1.500  greedy bound (1+ln Delta)tau*=19.23

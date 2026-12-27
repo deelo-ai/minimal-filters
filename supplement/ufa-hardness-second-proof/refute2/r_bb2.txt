@@ -1,0 +1,8 @@
+nv 11 Y 3 min(G) 5 min(Bin) 21 pred 21 aptaB 4452 OK 17.9
+nv 11 Y 3 min(G) 5 min(Bin) 21 pred 21 aptaB 2076 OK 2.7
+nv 11 Y 3 min(G) 5 min(Bin) 21 pred 21 aptaB 6780 OK 15.2
+nv 11 Y 3 min(G) 5 min(Bin) 21 pred 21 aptaB 4932 OK 9.4
+nv 11 Y 3 min(G) 5 min(Bin) 21 pred 21 aptaB 804 OK 0.7
+nv 11 Y 3 min(G) 5 min(Bin) 21 pred 21 aptaB 4476 OK 8.2
+nv 11 Y 3 min(G) 5 min(Bin) 21 pred 21 aptaB 9036 OK 17.4
+nv 11 Y 3 min(G) 5 min(Bin) 21 pred 21 aptaB 1956 OK 1.9

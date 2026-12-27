@@ -1,0 +1,2 @@
+G_4 id k=14 reach=15 incompat=55 fams=149 -> UNSAT 0s
+G_4 id k=15 reach=15 incompat=55 fams=149 -> SAT 0s

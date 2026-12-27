@@ -1,0 +1,43 @@
+== au:Shell+AND+ti:filter 7
+s/2309.06664v4 2023-09-13 A fixed-parameter tractable algorithm for combinatorial filter reduction
+s/2209.04567v2 2022-09-10 A general class of combinatorial filters that can be minimized efficiently
+s/2204.00184v1 2022-04-01 Nondeterminism subject to output commitment in combinatorial filters
+s/2107.07111v2 2021-07-15 On nondeterminism in combinatorial filters
+s/2011.03471v1 2020-11-06 Accelerating combinatorial filter reduction through constraints
+s/2002.07153v4 2020-02-15 Cover Combinatorial Filters and their Minimization Problem (Extended Version)
+s/1807.08856v1 2018-07-23 Toward a language-theoretic foundation for planning and filtering
+== ti:combinatorial+AND+ti:filters 20
+s/2610.33437v2 2026-10-24 Combinatorial Lock for Trojan-Resilient AI Engines via Hash-Assisted Spectral Filtering
+s/2604.03405v1 2026-04-03 Steering with Contingencies: Combinatorial Stabilization and Reach-Avoid Filters
+s/2603.08881v1 2026-03-09 From Word2Vec to Transformers: Text-Derived Composition Embeddings for Filtering Combinatorial Electrocatalysts
+s/2602.23340v2 2026-02-26 Combinatorial Properties of the Raisonnier Filter
+s/2405.20543v2 2024-05-31 Towards a General Recipe for Combinatorial Optimization with Multi-Filter GNNs
+s/2309.06664v4 2023-09-13 A fixed-parameter tractable algorithm for combinatorial filter reduction
+s/2303.09958v2 2023-03-17 A combinatorial study on product of filter large sets
+s/2209.04567v2 2022-09-10 A general class of combinatorial filters that can be minimized efficiently
+s/2204.00184v1 2022-04-01 Nondeterminism subject to output commitment in combinatorial filters
+s/2107.07111v2 2021-07-15 On nondeterminism in combinatorial filters
+s/2106.14435v2 2021-06-28 Central Sets Theorem along filters and some combinatorial consequences
+s/2106.10055v3 2021-06-18 Filtering variational quantum algorithms for combinatorial optimization
+s/2103.01123v1 2021-03-01 A combinatorial optimization approach to scenario filtering in portfolio selection
+s/2011.03471v1 2020-11-06 Accelerating combinatorial filter reduction through constraints
+s/2002.07153v4 2020-02-15 Cover Combinatorial Filters and their Minimization Problem (Extended Version)
+s/1705.09605v1 2017-05-26 Combinatorial Multi-Armed Bandits with Filtered Feedback
+bs/1401.2283v2 2014-01-10 Mathias forcing and combinatorial covering properties of filters
+bs/1111.5899v1 2011-11-25 Sampling, Filtering and Sparse Approximations on Combinatorial Graphs
+math/9509212v1 1995-09-18 Combinatorial aspects of F(sigma) filters with an application to N-sets
+math/9501209v1 1995-01-26 Filter games and combinatorial properties of winning strategies
+== abs:%22string+single-output%22 0
+== au:Zhang_Yulin+AND+au:Shell 12
+s/2407.00563v1 2024-06-30 An abstract theory of sensor eventification
+s/2309.06664v4 2023-09-13 A fixed-parameter tractable algorithm for combinatorial filter reduction
+s/2209.04567v2 2022-09-10 A general class of combinatorial filters that can be minimized efficiently
+s/2204.00184v1 2022-04-01 Nondeterminism subject to output commitment in combinatorial filters
+s/2107.07111v2 2021-07-15 On nondeterminism in combinatorial filters
+s/2106.00805v1 2021-06-01 Lattices of sensors reconsidered when less information is preferred
+s/2011.03471v1 2020-11-06 Accelerating combinatorial filter reduction through constraints
+s/2005.10994v1 2020-05-22 Abstractions for computing all robotic sensors that suffice to solve a planning problem
+s/2002.07153v4 2020-02-15 Cover Combinatorial Filters and their Minimization Problem (Extended Version)
+s/1810.03873v1 2018-10-09 What does my knowing your plans tell me?
+s/1809.09682v2 2018-09-25 Finding plans subject to stipulations on what information they divulge
+s/1806.00114v1 2018-05-31 Complete characterization of a class of privacy-preserving tracking problems

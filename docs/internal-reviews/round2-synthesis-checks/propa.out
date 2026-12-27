@@ -1,0 +1,12 @@
+'PropA.selfsust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PropA.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PropA.parEst_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PropA.lb2' does not depend on any axioms
+'PropA.lb3' does not depend on any axioms
+'PropA.D3_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PropA.H_of_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PropA.H_of_none' depends on axioms: [propext]
+
+real	0m5.333s
+user	0m3.804s
+sys	0m1.541s

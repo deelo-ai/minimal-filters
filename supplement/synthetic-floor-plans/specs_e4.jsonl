@@ -1,0 +1,216 @@
+{"kind": "ring", "nseg": 4, "pseed": 1, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 1, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 1, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 1, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 1, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 2, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 2, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 2, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 2, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 2, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 3, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 3, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 3, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 3, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 4, "pseed": 3, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 1, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 1, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 1, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 1, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 1, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 2, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 2, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 2, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 2, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 2, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 3, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 3, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 3, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 3, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 5, "pseed": 3, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 1, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 1, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 1, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 1, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 1, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 2, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 2, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 2, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 2, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 2, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 3, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 3, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 3, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 3, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 6, "pseed": 3, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 1, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 1, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 1, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 1, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 1, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 2, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 2, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 2, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 2, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 2, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 3, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 3, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 3, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 3, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 7, "pseed": 3, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 1, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 1, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 1, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 1, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 1, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 2, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 2, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 2, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 2, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 2, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 3, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 3, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 3, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 3, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 8, "pseed": 3, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 1, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 1, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 1, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 1, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 1, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 2, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 2, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 2, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 2, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 2, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 3, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 3, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 3, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 3, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 10, "pseed": 3, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 1, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 1, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 1, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 1, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 1, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 2, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 2, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 2, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 2, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 2, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 3, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 3, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 3, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 3, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 12, "pseed": 3, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 1, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 1, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 1, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 1, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 1, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 2, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 2, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 2, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 2, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 2, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 3, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 3, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 3, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 3, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 14, "pseed": 3, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 1, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 1, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 1, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 1, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 1, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 1, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 1, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 2, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 2, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 2, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 2, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 2, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 2, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 3, "closed": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 3, "closed": true, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 3, "closed": true, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 3, "closed": false, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 3, "closed": false, "sensing": "compass", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 3, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}
+{"kind": "ring", "nseg": 16, "pseed": 3, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}

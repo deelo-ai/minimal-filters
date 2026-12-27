@@ -1,0 +1,4 @@
+C3 shuffle-xor sep(A)=3 sep(prod)=3
+C3 shuffle-and sep(A)=3 sep(prod)=3
+C5 shuffle-xor sep(A)=3 sep(prod)=4
+C5 shuffle-and sep(A)=3 sep(prod)=5

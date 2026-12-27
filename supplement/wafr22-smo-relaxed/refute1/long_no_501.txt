@@ -1,0 +1,11 @@
+0 k 13 wit 3 univ False min<=k False min<=k-1 False 2.7s
+1 k 13 wit 3 univ False min<=k False min<=k-1 False 2.6s
+2 k 13 wit 3 univ False min<=k False min<=k-1 False 2.8s
+3 k 13 wit 4 univ False min<=k False min<=k-1 False 2.2s
+4 k 13 wit 3 univ False min<=k False min<=k-1 False 2.4s
+5 k 13 wit 3 univ False min<=k False min<=k-1 False 2.6s
+6 k 13 wit 3 univ False min<=k False min<=k-1 False 2.6s
+7 k 13 wit 4 univ False min<=k False min<=k-1 False 2.0s
+8 k 13 wit 4 univ False min<=k False min<=k-1 False 2.2s
+9 k 13 wit 3 univ False min<=k False min<=k-1 False 1.9s
+SUMMARY (univ,min<=k,min<=k-1) {(False, False, False): 10}

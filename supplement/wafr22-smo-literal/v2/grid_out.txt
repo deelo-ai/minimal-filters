@@ -1,0 +1,20 @@
+n 2 |F| = 13
+R1 nondet family size 8 valid: True
+R2 nondet family size 9 valid: True
+fooling set size 8 = n^2+2n: True pairwise incompatible: True
+deterministic closed cover of size 8 valid (R1): True
+n 3 |F| = 28
+R1 nondet family size 12 valid: True
+R2 nondet family size 13 valid: True
+fooling set size 15 = n^2+2n: True pairwise incompatible: True
+deterministic closed cover of size 15 valid (R1): True
+n 4 |F| = 49
+R1 nondet family size 16 valid: True
+R2 nondet family size 17 valid: True
+fooling set size 24 = n^2+2n: True pairwise incompatible: True
+deterministic closed cover of size 24 valid (R1): True
+n 5 |F| = 76
+R1 nondet family size 20 valid: True
+R2 nondet family size 21 valid: True
+fooling set size 35 = n^2+2n: True pairwise incompatible: True
+deterministic closed cover of size 35 valid (R1): True

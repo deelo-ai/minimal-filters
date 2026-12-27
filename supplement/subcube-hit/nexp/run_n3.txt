@@ -1,0 +1,21 @@
+n=3 d=3 b=2 m=31 |fam|=1634 NFA states=3162 K=256 h=276 tiling=False
+n=3 d=1 b=1 m=18 |fam|=568 NFA states=624 K=128 h=160 tiling=False
+n=3 d=1 b=1 m=18 |fam|=568 NFA states=624 K=128 h=160 tiling=False
+n=3 d=1 b=1 m=18 |fam|=568 NFA states=623 K=128 h=160 tiling=False
+n=3 d=1 b=1 m=18 |fam|=624 NFA states=692 K=128 h=160 tiling=False
+n=3 d=1 b=1 m=18 |fam|=512 NFA states=555 K=128 h=128 tiling=True
+n=3 d=3 b=2 m=31 |fam|=1242 NFA states=2319 K=256 h=256 tiling=True
+n=3 d=1 b=1 m=18 |fam|=512 NFA states=555 K=128 h=128 tiling=True
+n=3 d=2 b=1 m=18 |fam|=617 NFA states=693 K=128 h=128 tiling=True
+n=3 d=2 b=1 m=18 |fam|=673 NFA states=763 K=128 h=145 tiling=False
+n=3 d=2 b=1 m=18 |fam|=897 NFA states=1036 K=128 h=160 tiling=False
+n=3 d=3 b=2 m=31 |fam|=1746 NFA states=3401 K=256 h=288 tiling=False
+n=3 d=2 b=1 m=18 |fam|=729 NFA states=830 K=128 h=156 tiling=False
+n=3 d=3 b=2 m=31 |fam|=1074 NFA states=1957 K=256 h=256 tiling=True
+n=3 d=2 b=1 m=18 |fam|=729 NFA states=831 K=128 h=129 tiling=False
+n=3 d=3 b=2 m=31 |fam|=1522 NFA states=2923 K=256 h=277 tiling=False
+n=3 d=1 b=1 m=18 |fam|=568 NFA states=623 K=128 h=160 tiling=False
+n=3 d=3 b=2 m=31 |fam|=1130 NFA states=2076 K=256 h=256 tiling=True
+n=3 d=3 b=2 m=31 |fam|=1858 NFA states=3645 K=256 h=288 tiling=False
+n=3 d=1 b=1 m=18 |fam|=624 NFA states=692 K=128 h=160 tiling=False
+OK: 20 instances (tiling exists: 6, not: 14); NFA language == semantic family; h>=K always; h==K iff tiling exists

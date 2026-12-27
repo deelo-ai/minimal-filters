@@ -1,0 +1,9 @@
+{'n': 1, 'd': 1, 'beta': 0, 'b': 1, 'm': 14, 'Br': 37, 'NFA': 2220, 'NFA_bound': 575424, 'final_V_bound': 109307847938, 'final_poly': 1594323000000000000, 'k_bits': 41, 'k_bits_bound': 1800}
+{'n': 1, 'd': 2, 'beta': 0, 'b': 1, 'm': 14, 'Br': 45, 'NFA': 2700, 'NFA_bound': 2424832, 'final_V_bound': 132931335938, 'final_poly': 67108864000000000000, 'k_bits': 41, 'k_bits_bound': 3200}
+{'n': 2, 'd': 3, 'beta': 1, 'b': 2, 'm': 29, 'Br': 134, 'NFA': 16080, 'NFA_bound': 18413568, 'final_V_bound': 11791303197038, 'final_poly': 13060694016000000000000, 'k_bits': 75, 'k_bits_bound': 7200}
+{'n': 3, 'd': 4, 'beta': 1, 'b': 2, 'm': 31, 'Br': 250, 'NFA': 32000, 'NFA_bound': 77594624, 'final_V_bound': 30237289206438, 'final_poly': 549755813888000000000000, 'k_bits': 81, 'k_bits_bound': 12800}
+{'n': 4, 'd': 5, 'beta': 2, 'b': 4, 'm': 58, 'Br': 560, 'NFA': 132160, 'NFA_bound': 236800000, 'final_V_bound': 1397999996872962, 'final_poly': 10000000000000000000000000, 'k_bits': 139, 'k_bits_bound': 20000}
+{'n': 5, 'd': 16, 'beta': 2, 'b': 4, 'm': 60, 'Br': 5236, 'NFA': 1277584, 'NFA_bound': 12203800576, 'final_V_bound': 15422810404199938, 'final_poly': 282810057883082752000000000000, 'k_bits': 145, 'k_bits_bound': 96800}
+{'n': 10, 'd': 17, 'beta': 3, 'b': 8, 'm': 119, 'Br': 12748, 'NFA': 6119040, 'NFA_bound': 40754151424, 'final_V_bound': 1086324255308680838, 'final_poly': 6502111422497947648000000000000, 'k_bits': 275, 'k_bits_bound': 156800}
+{'n': 20, 'd': 100, 'beta': 3, 'b': 8, 'm': 139, 'Br': 800856, 'NFA': 448479360, 'NFA_bound': 61419821455168, 'final_V_bound': 147105995770298244438, 'final_poly': 1191817653772720942460132761000000000000, 'k_bits': 335, 'k_bits_bound': 2928200}
+all bounds consistent

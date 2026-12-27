@@ -1,0 +1,2 @@
+lab_f_scan n 63 doors 68 P 67 t 3 triangles 1 reach pred 131
+lab_f_scan k 64 UNSAT reach 131 17.4s

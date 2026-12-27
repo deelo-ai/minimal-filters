@@ -1,0 +1,30 @@
+n=2 mode=TB,B,HB nodes=7 bad=0 min=>=target target=2
+n=3 mode=TB,B,HB nodes=12 bad=0 min=>=target target=4
+n=4 mode=TB,B,HB nodes=23 bad=0 min=>=target target=8
+n=5 mode=TB,B,HB nodes=37 bad=0 min=>=target target=16
+n=6 mode=TB,B,HB nodes=125 bad=0 min=>=target target=32
+n=7 mode=TB,B,HB nodes=186 bad=0 min=>=target target=64
+n=8 mode=TB,B,HB nodes=316 bad=0 min=>=target target=128
+n=9 mode=TB,B,HB nodes=1003 bad=0 min=>=target target=256
+n=10 mode=TB,B,HB nodes=1566 bad=0 min=>=target target=512
+n=11 mode=TB,B,HB nodes=2656 bad=0 min=>=target target=1024
+n=12 mode=TB,B,HB nodes=8739 bad=0 min=>=target target=2048
+n=13 mode=TB,B,HB nodes=14122 bad=0 min=>=target target=4096
+n=14 mode=TB,B,HB nodes=22374 bad=0 min=>=target target=8192
+n=15 mode=TB,B,HB nodes=78861 bad=0 min=>=target target=16384
+n=16 mode=TB,B,HB nodes=117809 bad=0 min=>=target target=32768
+n=17 mode=TB,B,HB nodes=202568 bad=0 min=>=target target=65536
+n=18 mode=TB,B,HB nodes=687966 bad=0 min=>=target target=131072
+n=19 mode=TB,B,HB nodes=1068960 bad=0 min=>=target target=262144
+n=20 mode=TB,B,HB nodes=1779043 bad=0 min=>=target target=524288
+n=21 mode=TB,B,HB nodes=6210181 bad=0 min=>=target target=1048576
+n=22 mode=TB,B,HB nodes=9876776 bad=0 min=>=target target=2097152
+n=23 mode=TB,B,HB nodes=38016961 bad=0 min=>=target target=4194304
+n=24 mode=TB,B,HB nodes=57152086 bad=0 min=>=target target=8388608
+n=25 mode=TB,B,HB nodes=99626822 bad=0 min=>=target target=16777216
+n=26 mode=TB,B,HB nodes=348241454 bad=0 min=>=target target=33554432
+n=27 mode=TB,B,HB nodes=508145888 bad=0 min=>=target target=67108864
+n=28 mode=TB,B,HB nodes=2190194375 bad=0 min=>=target target=134217728
+n=29 mode=TB,B,HB nodes=3182119370 bad=2543304 min=267451297 ex_heights=5 5 5 5 5 4 4 3 3 2 2 2 1 1 1 1 1 0 0 0 0 0 -1 -1 -1 -1 -1 -1 -1  target=268435456
+n=30 mode=TB,B,HB nodes=5066503159 bad=0 min=>=target target=536870912
+n=31 mode=TB,B,HB nodes=20194772571 bad=23221732 min=1061283057 ex_heights=6 6 6 6 5 5 4 4 3 3 2 2 2 1 1 1 1 1 0 0 0 0 0 0 -1 -1 -1 -1 -1 -1 -1  target=1073741824

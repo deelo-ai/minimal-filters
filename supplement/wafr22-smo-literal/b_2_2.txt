@@ -1,0 +1,5 @@
+0 H [(1, 1), (2, 1)] V [(1, 2), (2, 1)] t0 2 tilings 0 SAT False agree True
+1 H [(1, 2)] V [(1, 2), (2, 2)] t0 1 tilings 0 SAT False agree True
+2 H [] V [(1, 1), (2, 2)] t0 1 tilings 0 SAT False agree True
+3 H [(1, 2)] V [(1, 1), (2, 1)] t0 2 tilings 0 SAT False agree True
+agree 4 / 4

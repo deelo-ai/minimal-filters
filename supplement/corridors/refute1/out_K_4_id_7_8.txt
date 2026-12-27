@@ -1,0 +1,2 @@
+K 4 id k=7 UNSAT verified=None 4.4s
+K 4 id k=8 SAT verified=True 0.8s

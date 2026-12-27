@@ -1,0 +1,2 @@
+K 5 id k=15 UNSAT reach=31 fams=1081 483.4s
+K 5 id k=16 SAT reach=31 fams=1081 0.8s

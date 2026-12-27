@@ -1,0 +1,61 @@
+fam=['**', '0*'] h=1 |D_und|=72 |D_dir|=47 hT=7 D_und_ok=True pairs=246 chi=7 
+fam=['10', '11'] h=2 |D_und|=91 |D_dir|=64 hT=14 D_und_ok=True pairs=437 chi=14 
+fam=['**', '*0', '*1', '1*'] h=2 |D_und|=99 |D_dir|=70 hT=14 D_und_ok=True pairs=525 chi=14 
+fam=['**', '*1', '0*', '1*', '11'] h=2 |D_und|=100 |D_dir|=71 hT=14 D_und_ok=True pairs=610 chi=14 
+fam=['*0', '00', '1*', '11'] h=2 |D_und|=100 |D_dir|=71 hT=14 D_und_ok=True pairs=619 chi=14 
+fam=['00'] h=1 |D_und|=69 |D_dir|=44 hT=7 D_und_ok=True pairs=168 chi=7 
+fam=['00', '01', '1*', '10', '11'] h=4 |D_und|=130 |D_dir|=101 hT=28 D_und_ok=True pairs=1151 chi=28 
+fam=['1*', '10', '11'] h=2 |D_und|=91 |D_dir|=64 hT=14 D_und_ok=True pairs=437 chi=14 
+fam=['**', '*0', '*1', '00', '01', '10'] h=3 |D_und|=120 |D_dir|=91 hT=21 D_und_ok=True pairs=992 chi=21 
+fam=['01'] h=1 |D_und|=69 |D_dir|=44 hT=7 D_und_ok=True pairs=168 chi=7 
+fam=['0*', '00', '01', '1*', '10', '11'] h=4 |D_und|=138 |D_dir|=109 hT=28 D_und_ok=True pairs=1477 chi=28 
+fam=['**', '00', '1*', '10'] h=2 |D_und|=93 |D_dir|=66 hT=14 D_und_ok=True pairs=532 chi=14 
+fam=['*0', '0*', '00', '1*', '10'] h=2 |D_und|=102 |D_dir|=75 hT=14 D_und_ok=True pairs=877 chi=14 
+fam=['**', '*1', '00', '10', '11'] h=3 |D_und|=115 |D_dir|=86 hT=21 D_und_ok=True pairs=894 chi=21 
+fam=['**', '0*', '01', '11'] h=2 |D_und|=93 |D_dir|=66 hT=14 D_und_ok=True pairs=532 chi=14 
+fam=['*1', '0*', '00', '10', '11'] h=3 |D_und|=118 |D_dir|=89 hT=21 D_und_ok=True pairs=981 chi=21 
+fam=['*0'] h=1 |D_und|=69 |D_dir|=44 hT=7 D_und_ok=True pairs=159 chi=7 
+fam=['**', '*1', '1*', '10', '11'] h=2 |D_und|=98 |D_dir|=71 hT=14 D_und_ok=True pairs=705 chi=14 
+fam=['**', '0*', '00', '10'] h=2 |D_und|=93 |D_dir|=66 hT=14 D_und_ok=True pairs=532 chi=14 
+fam=['**', '*1', '01'] h=1 |D_und|=76 |D_dir|=51 hT=7 D_und_ok=True pairs=352 chi=7 
+fam=['0*', '01', '1*', '10', '11'] h=3 |D_und|=115 |D_dir|=86 hT=21 D_und_ok=True pairs=885 chi=21 
+fam=['*0', '*1', '0*', '00', '10'] h=3 |D_und|=115 |D_dir|=86 hT=21 D_und_ok=True pairs=810 chi=21 
+fam=['**', '*1', '0*', '00', '1*', '10'] h=3 |D_und|=116 |D_dir|=87 hT=21 D_und_ok=True pairs=961 chi=21 
+fam=['**', '*0', '*1', '00', '10'] h=3 |D_und|=115 |D_dir|=86 hT=21 D_und_ok=True pairs=885 chi=21 
+fam=['**', '*0', '0*', '1*', '10', '11'] h=3 |D_und|=115 |D_dir|=86 hT=21 D_und_ok=True pairs=885 chi=21 
+fam=['**', '*0', '0*', '1*', '10', '11'] h=3 |D_und|=115 |D_dir|=86 hT=21 D_und_ok=True pairs=885 chi=21 
+fam=['**', '*0', '*1', '1*', '11'] h=2 |D_und|=102 |D_dir|=73 hT=14 D_und_ok=True pairs=621 chi=14 
+fam=['*1', '00', '01'] h=2 |D_und|=98 |D_dir|=71 hT=14 D_und_ok=True pairs=705 chi=14 
+fam=['*0', '10'] h=1 |D_und|=72 |D_dir|=47 hT=7 D_und_ok=True pairs=255 chi=7 
+fam=['**', '00', '10', '11'] h=3 |D_und|=112 |D_dir|=83 hT=21 D_und_ok=True pairs=798 chi=21 
+fam=['**', '00', '11'] h=2 |D_und|=94 |D_dir|=65 hT=14 D_und_ok=True pairs=445 chi=14 
+fam=['00', '10', '11'] h=3 |D_und|=112 |D_dir|=83 hT=21 D_und_ok=True pairs=798 chi=21 
+fam=['*1'] h=1 |D_und|=69 |D_dir|=44 hT=7 D_und_ok=True pairs=159 chi=7 
+fam=['**', '*0', '*1', '0*', '00', '10'] h=3 |D_und|=115 |D_dir|=86 hT=21 D_und_ok=True pairs=810 chi=21 
+fam=['*1', '00', '01', '1*', '10'] h=3 |D_und|=118 |D_dir|=89 hT=21 D_und_ok=True pairs=981 chi=21 
+fam=['**', '*0', '00', '01', '1*', '11'] h=3 |D_und|=118 |D_dir|=89 hT=21 D_und_ok=True pairs=981 chi=21 
+fam=['*1', '0*', '01', '1*', '11'] h=2 |D_und|=102 |D_dir|=75 hT=14 D_und_ok=True pairs=877 chi=14 
+fam=['*0', '*1', '00', '10'] h=3 |D_und|=115 |D_dir|=86 hT=21 D_und_ok=True pairs=885 chi=21 
+fam=['*0', '*1', '00', '11'] h=2 |D_und|=102 |D_dir|=73 hT=14 D_und_ok=True pairs=639 chi=14 
+fam=['01'] h=1 |D_und|=69 |D_dir|=44 hT=7 D_und_ok=True pairs=168 chi=7 
+fam=['**', '01', '11'] h=2 |D_und|=93 |D_dir|=66 hT=14 D_und_ok=True pairs=607 chi=14 
+fam=['0*', '01'] h=1 |D_und|=72 |D_dir|=47 hT=7 D_und_ok=True pairs=255 chi=7 
+fam=['**', '*0', '*1', '0*', '10'] h=2 |D_und|=102 |D_dir|=73 hT=14 D_und_ok=True pairs=630 chi=14 
+fam=['*1', '10'] h=2 |D_und|=94 |D_dir|=65 hT=14 D_und_ok=True pairs=436 chi=14 
+fam=['01'] h=1 |D_und|=69 |D_dir|=44 hT=7 D_und_ok=True pairs=168 chi=7 
+fam=['**', '*1', '01', '10'] h=2 |D_und|=97 |D_dir|=68 hT=14 D_und_ok=True pairs=541 chi=14 
+fam=['**', '10'] h=1 |D_und|=72 |D_dir|=47 hT=7 D_und_ok=True pairs=255 chi=7 
+fam=['0*'] h=1 |D_und|=69 |D_dir|=44 hT=7 D_und_ok=True pairs=159 chi=7 
+fam=['*1', '01', '1*', '10', '11'] h=3 |D_und|=115 |D_dir|=86 hT=21 D_und_ok=True pairs=885 chi=21 
+fam=['00'] h=1 |D_und|=69 |D_dir|=44 hT=7 D_und_ok=True pairs=168 chi=7 
+fam=['00', '1*'] h=2 |D_und|=90 |D_dir|=63 hT=14 D_und_ok=True pairs=436 chi=14 
+fam=['*1', '01', '11'] h=2 |D_und|=90 |D_dir|=63 hT=14 D_und_ok=True pairs=436 chi=14 
+fam=['*0', '*1', '00', '01', '11'] h=3 |D_und|=120 |D_dir|=91 hT=21 D_und_ok=True pairs=974 chi=21 
+fam=['*1'] h=1 |D_und|=69 |D_dir|=44 hT=7 D_und_ok=True pairs=159 chi=7 
+fam=['**', '00', '01', '1*', '10', '11'] h=4 |D_und|=130 |D_dir|=101 hT=28 D_und_ok=True pairs=1151 chi=28 
+fam=['*0', '0*', '00'] h=1 |D_und|=79 |D_dir|=54 hT=7 D_und_ok=True pairs=439 chi=7 
+fam=['**', '*1', '0*', '00', '01', '1*'] h=3 |D_und|=115 |D_dir|=86 hT=21 D_und_ok=True pairs=885 chi=21 
+fam=['**', '00', '1*', '11'] h=2 |D_und|=97 |D_dir|=68 hT=14 D_und_ok=True pairs=532 chi=14 
+fam=['*0'] h=1 |D_und|=69 |D_dir|=44 hT=7 D_und_ok=True pairs=159 chi=7 
+fam=['**', '*1', '0*', '00', '1*', '10'] h=3 |D_und|=116 |D_dir|=87 hT=21 D_und_ok=True pairs=961 chi=21 
+SUMMARY und seed=51 N=60 m=2 n=2 bad=0

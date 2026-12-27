@@ -1,0 +1,2 @@
+{(): True, (0,): True, (0, 0): False} sep 3 k=3 nodes 1093 26 states UNSAT 16s
+{(): False, (0,): False, (0, 0): True} sep 3 k=3 nodes 1093 26 states UNSAT 18s

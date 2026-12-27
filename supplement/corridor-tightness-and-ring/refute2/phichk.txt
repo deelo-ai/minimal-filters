@@ -1,0 +1,1 @@
+valid True size 8 phi 14

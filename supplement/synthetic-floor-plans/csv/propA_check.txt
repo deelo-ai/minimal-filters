@@ -1,0 +1,1 @@
+{"worlds": 432, "with_adjacent_office_pair": 404, "verified_min_eq_2": 404, "no_pair": 28}

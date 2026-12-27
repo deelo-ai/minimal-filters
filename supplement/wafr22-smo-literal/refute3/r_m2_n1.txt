@@ -1,0 +1,23 @@
+H [(1, 2), (2, 1)] V [(1, 2), (2, 1)] t0 1 |L| 782 k 83 fool 83 tileable True SAT(min<=k) True
+H [(1, 2)] V [(1, 2)] t0 1 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [(1, 1), (1, 2), (2, 2)] V [(1, 2), (2, 1)] t0 1 |L| 782 k 83 fool 83 tileable True SAT(min<=k) True
+H [(1, 1), (1, 2), (2, 1)] V [(1, 1)] t0 1 |L| 782 k 83 fool 83 tileable True SAT(min<=k) True
+H [(1, 2), (2, 2)] V [(1, 2), (2, 1), (2, 2)] t0 2 |L| 782 k 83 fool 83 tileable True SAT(min<=k) True
+H [(2, 1)] V [(1, 1), (1, 2)] t0 1 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [] V [(1, 2), (2, 1), (2, 2)] t0 1 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [(1, 1), (1, 2), (2, 2)] V [(1, 1), (2, 1)] t0 1 |L| 782 k 83 fool 83 tileable True SAT(min<=k) True
+H [(1, 2), (2, 2)] V [] t0 2 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [(1, 1), (1, 2)] V [(1, 1), (1, 2), (2, 1)] t0 1 |L| 782 k 83 fool 83 tileable True SAT(min<=k) True
+H [(1, 1)] V [(1, 2), (2, 1)] t0 1 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [(1, 2)] V [(1, 1), (1, 2), (2, 2)] t0 2 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [(1, 1), (1, 2)] V [(2, 1), (2, 2)] t0 2 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [(1, 2), (2, 1), (2, 2)] V [(1, 1), (2, 1)] t0 1 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [(1, 1), (1, 2), (2, 1), (2, 2)] V [] t0 1 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [] V [(1, 2), (2, 1)] t0 2 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [(1, 1), (1, 2), (2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 1 |L| 782 k 83 fool 83 tileable True SAT(min<=k) True
+H [(2, 1), (2, 2)] V [(1, 1)] t0 2 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [(1, 1)] V [(1, 2), (2, 1), (2, 2)] t0 2 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [(2, 2)] V [(1, 2)] t0 2 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [(2, 2)] V [(1, 1), (1, 2)] t0 2 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+H [] V [(1, 1), (1, 2), (2, 1)] t0 1 |L| 782 k 83 fool 83 tileable False SAT(min<=k) False
+agree 22 / 22

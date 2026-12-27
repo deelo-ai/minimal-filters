@@ -1,0 +1,35 @@
+<workdir>/deep2/lean-bin/v2/Compose2.lean:492:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<workdir>/deep2/lean-bin/v2/Compose2.lean:499:19: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Pfdm.sso_pfdmDec_iff_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.cover_no_conflict' depends on axioms: [propext]
+'Pfdm.cover_index_ne_of_conflict' depends on axioms: [propext]
+'Pfdm.F2_sso' depends on axioms: [propext, Quot.sound]
+'Pfdm.compress_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+<workdir>/deep2/lean-bin/v2/Compose2.lean:882:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<workdir>/deep2/lean-bin/v2/Compose2.lean:886:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<workdir>/deep2/lean-bin/v2/Compose2.lean:972:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<workdir>/deep2/lean-bin/v2/Compose2.lean:1216:46: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Pfdm.bin_F2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.bin_F2_sso' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.099s
+user	0m6.255s
+sys	0m1.160s

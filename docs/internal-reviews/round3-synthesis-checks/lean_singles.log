@@ -1,0 +1,105 @@
+== gap-closure/lean/GapClosure.lean
+exit 0
+'GapClosure.additive_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapClosure.additive_barrier_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapClosure.frac_clique_conormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapClosure.dist_states_differ' depends on axioms: [propext]
+'GapClosure.double_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m22.260s
+user	0m6.715s
+sys	0m3.685s
+== gap-lc/lean/CellCover.lean
+exit 0
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Sep.compatible_of_separates' does not depend on any axioms
+'Sep.cellCover_of_separator' does not depend on any axioms
+'Subcube.helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subcube.two_points_of_bipartite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subcube.indep_mem_pat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subcube.union_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Swap.four_mul_le_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Index.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subcube.points_of_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m9.949s
+user	0m5.525s
+sys	0m1.503s
+== gap-lp/lean/WeightClass.lean
+exit 0
+'WeightClass.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightClass.meets_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightClass.small_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m10.185s
+user	0m4.837s
+sys	0m2.008s
+== gap-lp/lean/Wildcard.lean
+exit 0
+'Wildcard.robust_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.robust_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.gap_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.yes_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.half_cover_gadget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wildcard.half_cover_test' depends on axioms: [propext]
+'Wildcard.two_points_classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m15.551s
+user	0m7.878s
+sys	0m1.745s
+== rev-polyk/lean/Pump.lean
+exit 0
+  piter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RevPolyK.killable_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RevPolyK.unkillable_survives' depends on axioms: [propext, Quot.sound]
+'RevPolyK.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RevPolyK.probe_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RevPolyK.refutation_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m11.775s
+user	0m5.354s
+sys	0m1.880s
+== robot-real/lean/IdBeamsFull.lean
+exit 0
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'IdBeams.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdBeams.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdBeams.lower_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdBeams.loc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdBeams.min_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdBeams.min_gt_of_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IdBeams.exists_n_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m13.426s
+user	0m5.425s
+sys	0m1.502s
+== sso-r1/lean/ProbeCollapse.lean
+exit 0
+'Pfdm.ProbeCollapse.ext_fooling_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.ProbeCollapse.ext_fooling_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.ProbeCollapse.probe_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m5.134s
+user	0m1.986s
+sys	0m0.701s
+== sso-r1/lean/TrackerDeath.lean
+exit 0
+'Pfdm.TrackerDeath.tracker_death' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.TrackerDeath.occupied_restrict_inc' depends on axioms: [propext, Quot.sound]
+'Pfdm.TrackerDeath.restrict_col' does not depend on any axioms
+'Pfdm.TrackerDeath.restrict_sso' does not depend on any axioms
+
+real	0m4.473s
+user	0m1.827s
+sys	0m0.710s

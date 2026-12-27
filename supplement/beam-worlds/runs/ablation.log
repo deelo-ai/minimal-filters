@@ -1,0 +1,12 @@
+0 dir noseparation min(F)=1 min(W)=1
+0 undir noseparation min(F)=1 min(W)=1
+1 dir noshadow min(F)=1 min(W)=1
+1 dir noseparation min(F)=1 min(W)=1
+1 undir noshadow min(F)=1 min(W)=1
+1 undir noseparation min(F)=1 min(W)=1
+2 dir noshadow min(F)=1 min(W)=3
+2 dir nocloset min(F)=1 min(W)=3
+2 dir noseparation min(F)=1 min(W)=2
+2 undir noshadow min(F)=1 min(W)=3
+2 undir nocloset min(F)=1 min(W)=4
+2 undir noseparation min(F)=1 min(W)=1

@@ -1,0 +1,5 @@
+m=1 n=1 fam=['0'] h=1 T=3 Pmax=4 |V|=16 cells=11 UNSAT@hT+2=True min=6 P=1 floor((min-3)/T)=1 0s
+m=1 n=1 fam=['0', '1'] h=2 T=3 Pmax=4 |V|=19 cells=15 UNSAT@hT+2=True min=10 P=2 floor((min-3)/T)=2 23s
+m=1 n=1 fam=['*'] h=1 T=3 Pmax=4 |V|=16 cells=8 UNSAT@hT+2=True min=6 P=1 floor((min-3)/T)=1 0s
+m=1 n=1 fam=['0', '*'] h=1 T=3 Pmax=4 |V|=19 cells=12 UNSAT@hT+2=True min=6 P=1 floor((min-3)/T)=1 0s
+m=1 n=1 fam=['0', '1', '*'] h=2 T=3 Pmax=4 |V|=22 cells=15 UNSAT@hT+2=True min=10 P=2 floor((min-3)/T)=2 17s

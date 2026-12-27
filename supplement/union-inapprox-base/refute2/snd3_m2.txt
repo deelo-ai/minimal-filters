@@ -1,0 +1,1 @@
+{'trials': 80, 'yes': 34, 'applicable': 0, 'minslack': None, 'bad': 0}

@@ -1,0 +1,1 @@
+N=70 k=10 t=5 uncovered t-sets=0 -> CA: True

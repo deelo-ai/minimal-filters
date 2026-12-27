@@ -1,0 +1,1 @@
+U 6 2c k=62 UNSAT reach=63 fams=9365 21.3s

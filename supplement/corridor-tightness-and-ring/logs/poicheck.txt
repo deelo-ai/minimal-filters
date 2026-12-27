@@ -1,0 +1,2 @@
+n=4: 200 random POI-closed families, bound violations: 0
+n=5: 100 random POI-closed families, bound violations: 0

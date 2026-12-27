@@ -1,0 +1,2 @@
+poi 6 id reach 63 cands 9365 built 0.1s
+poi 6 id k=31 UNSAT 344.8s

@@ -1,0 +1,3 @@
+'Pfdm.SSOBar.coexist' depends on axioms: [propext, Quot.sound]
+'Pfdm.SSOBar.reach_subsingleton_of_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.SSOBar.succ_unique_of_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

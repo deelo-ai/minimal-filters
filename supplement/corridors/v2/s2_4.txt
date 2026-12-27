@@ -1,0 +1,2 @@
+MIN=2^n-1 [[2, 8, 1, 4], [1, 0, 8, 2]] 15
+n 4 m 2 full-reach candidates 1071 with min=2^n-1: 1

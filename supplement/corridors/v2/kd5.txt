@@ -1,0 +1,1 @@
+kill n=5 k=15 chains=1081 -> False 29s

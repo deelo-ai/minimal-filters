@@ -1,0 +1,13 @@
+0 m 2 sizes [2, 3] n 20 k 13 univ True wit None min<=k True min<=k-1 False its 69 14 1.5s 
+1 m 2 sizes [2, 2] n 18 k 11 univ True wit None min<=k True min<=k-1 False its 59 12 0.8s 
+2 m 2 sizes [2, 3] n 20 k 13 univ True wit None min<=k True min<=k-1 False its 63 14 1.4s 
+3 m 2 sizes [2, 2] n 18 k 11 univ True wit None min<=k True min<=k-1 False its 58 12 1.0s 
+4 m 2 sizes [3, 2] n 20 k 13 univ True wit None min<=k True min<=k-1 False its 67 14 2.1s 
+5 m 2 sizes [3, 2] n 20 k 13 univ True wit None min<=k True min<=k-1 False its 68 14 1.6s 
+6 m 3 sizes [2, 2, 1] n 22 k 13 univ True wit None min<=k True min<=k-1 False its 73 14 1.7s 
+7 m 2 sizes [3, 2] n 20 k 13 univ True wit None min<=k True min<=k-1 False its 68 14 1.8s 
+8 m 2 sizes [2, 3] n 20 k 13 univ True wit None min<=k True min<=k-1 False its 64 14 1.8s 
+9 m 2 sizes [2, 2] n 18 k 11 univ True wit None min<=k True min<=k-1 False its 59 12 1.1s 
+10 m 2 sizes [3, 2] n 20 k 13 univ True wit None min<=k True min<=k-1 False its 68 14 1.7s 
+11 m 2 sizes [2, 3] n 20 k 13 univ True wit None min<=k True min<=k-1 False its 68 14 1.5s 
+SUMMARY (universal, min<=k, min<=k-1): {(True, True, False): 12}

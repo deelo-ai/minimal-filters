@@ -1,0 +1,11 @@
+m=1 D=0 T=1 P_max=4 threshold=False
+fam=['0', '1', '*'] h=2 clique=4 sim(hT+P_max+2=8)=True sim(hT+2=4)=False min=6 0.0s OK
+failures 0
+m=1 D=0 T=1 P_max=4 threshold=False
+fam=['1', '0'] h=2 clique=4 sim(hT+P_max+2=8)=True sim(hT+2=4)=False min=6 0.0s OK
+fam=['*', '1'] h=1 clique=2 sim(hT+P_max+2=7)=True sim(hT+2=3)=False min=4 0.0s OK
+fam=['1', '*'] h=1 clique=2 sim(hT+P_max+2=7)=True sim(hT+2=3)=False min=4 0.0s OK
+fam=['*', '0'] h=1 clique=2 sim(hT+P_max+2=7)=True sim(hT+2=3)=False min=4 0.0s OK
+fam=['0', '1', '*'] h=2 clique=4 sim(hT+P_max+2=8)=True sim(hT+2=4)=False min=6 0.0s OK
+fam=['*'] h=1 clique=2 sim(hT+P_max+2=7)=True sim(hT+2=3)=False min=4 0.0s OK
+failures 0

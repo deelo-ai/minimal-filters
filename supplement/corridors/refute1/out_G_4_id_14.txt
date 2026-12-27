@@ -1,0 +1,1 @@
+G 4 id k=14 UNSAT verified=None 92.1s

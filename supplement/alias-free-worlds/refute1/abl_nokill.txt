@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<workdir>/deep3/rev-polyk/refute1/indep_abl.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "<workdir>/deep3/rev-polyk/refute1/indep_abl.py", line 175, in main
+    b = certificate_search(n, delta, col, V0, t, out)
+  File "<workdir>/deep3/rev-polyk/refute1/indep_abl.py", line 158, in certificate_search
+    if process(0, frozenset(v for v in V0 if v != x)): return False
+       ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workdir>/deep3/rev-polyk/refute1/indep_abl.py", line 137, in process
+    assert None not in nt, "unkillable token died (Lemma 4(i) violated)"
+           ^^^^^^^^^^^^^^
+AssertionError: unkillable token died (Lemma 4(i) violated)

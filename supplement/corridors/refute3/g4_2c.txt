@@ -1,0 +1,1 @@
+G 4 2c k= 15 reach 15 SAT 39.0s

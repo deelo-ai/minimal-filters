@@ -1,0 +1,6 @@
+n=4 s=8: counterexample to Lemma Y none (UNSAT)
+n=4 s=9: counterexample to Lemma Y none (UNSAT)
+n=4 s=10: counterexample to Lemma Y none (UNSAT)
+n=4 s=11: counterexample to Lemma Y FOUND (SAT)
+[['0', '02'], ['1', '01'], ['2', '23'], ['12'], ['012'], ['3', '13'], ['03'], ['013'], ['023'], ['123'], ['0123']]
+n=4 s=12: counterexample to Lemma Y none (UNSAT)

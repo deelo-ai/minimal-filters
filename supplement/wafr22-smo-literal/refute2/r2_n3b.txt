@@ -1,0 +1,5 @@
+compare n=3 checkerboard (2406, True, True, 2947, [])
+cmp (True, True, 2947, [])
+H [(1, 1)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 1 (True, True, True, 1043, 24.5, (143003, 58659))
+cmp (True, True, 2947, [])
+H [(1, 1), (2, 1), (2, 2)] V [(1, 1), (2, 2)] t0 2 (True, True, True, 1043, 24.8, (143003, 58659))

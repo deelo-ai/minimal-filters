@@ -1,0 +1,8 @@
+YES: tau(P)=2 tau_f(P)=2.000
+  k=1 |V(G)|=36 |T(G)|=14 |D|=8 clique=5 tau(P^k)=2 m(G)=5 |Fyes|=8  (0.0s)
+  k=2 |V(G)|=102 |T(G)|=126 |D|=20 clique=13 tau(P^k)=4 m(G)=13 |Fyes|=23  (0.0s)
+  k=3 |V(G)|=205 |T(G)|=281 |D|=49 clique=27 tau(P^k)=8 m(G)=27 |Fyes|=77  (0.2s)
+  k=4 |V(G)|=266 |T(G)|=382 |D|=86 clique=47 tau(P^k)=16 m(G)=47 |Fyes|=153  (1.2s)
+NO: tau(P)=3 tau_f(P)=3.000
+  k=1 |V(G)|=260 |T(G)|=146 |D|=22 clique=8 tau(P^k)=3 m(G)=8 |Fyes|=18  (0.0s)
+  k=2 |V(G)|=584 |T(G)|=612 |D|=70 clique=27 tau(P^k)=9 m(G)=27 |Fyes|=89  (0.2s)

@@ -1,0 +1,7 @@
+n=2 d=1 m=16 |fam|=140 K=32 tiling=False disjoint-clique=32 h<=K:False h<=K-1:False | F_N(trie DFA, n'=1) |V|=39720 cells=1641 sso=True locinj_viol=0 A1amb=False A0amb=False OK
+n=2 d=1 m=16 |fam|=140 K=32 tiling=False disjoint-clique=32 h<=K:False h<=K-1:False | F_N(trie DFA, n'=1) |V|=39522 cells=1636 sso=True locinj_viol=0 A1amb=False A0amb=False OK
+n=2 d=2 m=16 |fam|=113 K=32 tiling=True disjoint-clique=32 h<=K:True h<=K-1:False | F_N(trie DFA, n'=1) |V|=28368 cells=1217 sso=True locinj_viol=0 A1amb=False A0amb=False OK
+n=2 d=2 m=16 |fam|=137 K=32 tiling=True disjoint-clique=32 h<=K:True h<=K-1:False | F_N(trie DFA, n'=1) |V|=39159 cells=1615 sso=True locinj_viol=0 A1amb=False A0amb=False OK
+n=2 d=2 m=16 |fam|=173 K=32 tiling=False disjoint-clique=32 h<=K:False h<=K-1:False | F_N(trie DFA, n'=1) |V|=47442 cells=1974 sso=True locinj_viol=0 A1amb=False A0amb=False OK
+n=2 d=1 m=16 |fam|=152 K=32 tiling=False disjoint-clique=32 h<=K:False h<=K-1:False | F_N(trie DFA, n'=1) |V|=45000 cells=1837 sso=True locinj_viol=0 A1amb=False A0amb=False OK
+summary {True: 6}

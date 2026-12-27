@@ -1,0 +1,1 @@
+C5 C5 sync-pair sep(A)= 3 sep(B)= 3 sep(prod)= 5 |sample|= 100 0.1s

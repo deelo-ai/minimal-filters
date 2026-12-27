@@ -1,0 +1,2 @@
+n 7 cands 94585 orbits 13513 built 2.5s
+G 7 2c k=126 UNSAT 23.1s

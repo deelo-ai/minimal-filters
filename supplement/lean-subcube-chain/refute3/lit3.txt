@@ -1,0 +1,70 @@
+=== abs:"Cook-Levin" AND abs:mechanised
+<title>arXiv Query: search_query=abs:"Cook-Levin" AND abs:mechanised&amp;id_list=&amp;start=0&amp;max_results=8</title>
+<id>http://arxiv.org/abs/2612.18470v1</id>
+<title>Formalising Computability and Complexity Theory in Interactive Theorem Provers: Models, Methods, and Emerging Directions</title>
+=== abs:"Cook-Levin" AND abs:Coq
+<title>arXiv Query: search_query=abs:"Cook-Levin" AND abs:Coq&amp;id_list=&amp;start=0&amp;max_results=8</title>
+=== abs:Isabelle AND abs:"NP-complete" AND abs:reductions
+<title>arXiv Query: search_query=abs:Isabelle AND abs:"NP-complete" AND abs:reductions&amp;id_list=&amp;start=0&amp;max_results=8</title>
+=== abs:Lean AND abs:"complexity theory" AND abs:formalization
+<title>arXiv Query: search_query=abs:Lean AND abs:"complexity theory" AND abs:formalization&amp;id_list=&amp;start=0&amp;max_results=8</title>
+<id>http://arxiv.org/abs/2210.12150v5</id>
+<title>Formalizing Chemical Physics using the Lean Theorem Prover</title>
+=== abs:"succinct" AND abs:"hitting set"
+<title>arXiv Query: search_query=abs:"succinct" AND abs:"hitting set"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+<id>http://arxiv.org/abs/2309.07612v2</id>
+<title>Lower Bounds from Succinct Hitting Sets</title>
+<id>http://arxiv.org/abs/1701.05328v2</id>
+<title>Succinct Hitting Sets and Barriers to Proving Algebraic Circuits Lower Bounds</title>
+<id>http://arxiv.org/abs/1701.01717v1</id>
+<title>Towards an algebraic natural proofs barrier via polynomial identity testing</title>
+<id>http://arxiv.org/abs/2205.07709v5</id>
+<title>Polynomial formulations as a barrier for reduction-based hardness proofs</title>
+=== abs:"combinatorial filter" AND abs:minimization
+<title>arXiv Query: search_query=abs:"combinatorial filter" AND abs:minimization&amp;id_list=&amp;start=0&amp;max_results=8</title>
+<id>http://arxiv.org/abs/2002.07153v4</id>
+<title>Cover Combinatorial Filters and their Minimization Problem (Extended Version)</title>
+<id>http://arxiv.org/abs/1703.00812v1</id>
+<title>Improper Filter Reduction</title>
+<id>http://arxiv.org/abs/2011.03471v1</id>
+<title>Accelerating combinatorial filter reduction through constraints</title>
+<id>http://arxiv.org/abs/2107.07111v2</id>
+<title>On nondeterminism in combinatorial filters</title>
+<id>http://arxiv.org/abs/2209.04567v2</id>
+<title>A general class of combinatorial filters that can be minimized efficiently</title>
+<id>http://arxiv.org/abs/2309.06664v4</id>
+<title>A fixed-parameter tractable algorithm for combinatorial filter reduction</title>
+=== abs:"NEXP" AND abs:"Coq"
+<title>arXiv Query: search_query=abs:"NEXP" AND abs:"Coq"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+=== abs:"Gray code" AND abs:formalization
+<title>arXiv Query: search_query=abs:"Gray code" AND abs:formalization&amp;id_list=&amp;start=0&amp;max_results=8</title>
+<id>http://arxiv.org/abs/2401.15291v1</id>
+<title>Improved Construction of Robust Gray Code</title>
+<id>http://arxiv.org/abs/1412.8295v1</id>
+<title>Extended multifractal formalism of some non-doubling measures</title>
+<id>http://arxiv.org/abs/2610.24758v1</id>
+<title>Optimal single-track Gray codes from Gray-ordered necklaces</title>
+<id>http://arxiv.org/abs/2205.00539v1</id>
+<title>Enumeration Classes Defined by Circuits</title>
+<id>http://arxiv.org/abs/2105.14261v6</id>
+<title>Computing with Infinite Objects: the Gray Code Case</title>
+<id>http://arxiv.org/abs/2612.28753v1</id>
+<title>Knuth's Arborescence Problem: Listing Trees One Arc Change at a Time</title>
+<id>http://arxiv.org/abs/2603.03470v1</id>
+<title>Bisynchronous FIFOs and the FITO Category Mistake: Silicon-Proven Interaction Primitives for Distributed Coordination</title>
+<id>http://arxiv.org/abs/2601.17930v2</id>
+<title>A Rigorous and Self--Contained Proof of the Grover--Rudolph State Preparation Algorithm</title>
+    <summary>Interactive theorem provers are now mature tools for high-assurance reasoning, but their application to computability and complexity theory raises distinctive challenges: the choice of how to represent computation affects both the structure of mechanised proofs and the treatment of resource bounds. This survey analyses mechanisations of computability and complexity theory along three structural dimensions: operational fidelity, compositionality and cost semantics. We cover universal machines, undecidability, reductions, Kolmogorov complexity, the Cook--Levin theorem, resource-bounded simulations, hierarchy and gap theorems, descriptive and implicit complexity, and circuit lower bounds, compare the developments along the three dimensions, and map the verified translations between models of computation. Reasoning directly about machine steps makes proofs hard to compose; the Rocq proof of the Cook--Levin theorem avoids this by implementing the reduction functions and analysing their running times in the weak call-by-value $λ$-calculus $L$. Its verified polynomial-time equivalence with Turing machines relates those bounds to the conventional machine model. We identify the transfer of resource bounds across models as a recurring obstacle and outline a research agenda centred on verified translations, compositional cost semantics and reusable formal libraries.</summary>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-11T13:09:53Z</published>
+    <arxiv:comment>32 pages, 1 figure, 2 tables. Survey</arxiv:comment>
+    <arxiv:primary_category term="cs.LO"/>
+    <author>
+      <name>Setareh Harfi</name>
+    </author>
+    <author>
+      <name>Hadi Shafei</name>
+    </author>
+  </entry>
+</feed>

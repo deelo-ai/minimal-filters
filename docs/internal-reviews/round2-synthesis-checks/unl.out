@@ -1,0 +1,6 @@
+'UnambLemma.unambiguous_of_spine' depends on axioms: [propext, Classical.choice]
+'UnambLemma.run_unique_of_locInj' depends on axioms: [propext, Classical.choice]
+
+real	0m1.573s
+user	0m1.236s
+sys	0m0.514s

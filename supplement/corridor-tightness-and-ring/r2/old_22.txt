@@ -1,0 +1,1 @@
+n=22 mode=TB,B nodes=11387292 bad=57420 min=2071760 ex_heights=4 4 4 4 3 3 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 0  target=2097152

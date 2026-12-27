@@ -1,0 +1,9 @@
+CANDIDATE (budget exhausted) [[1, 2, 0, 8], [4, 12, 2, 5]]
+CANDIDATE (budget exhausted) [[0, 8, 4, 2], [8, 1, 3, 4]]
+CANDIDATE (budget exhausted) [[0, 4, 1, 8], [8, 3, 4, 2]]
+CANDIDATE (budget exhausted) [[2, 6, 1, 8], [8, 0, 1, 4]]
+CANDIDATE (budget exhausted) [[12, 4, 1, 6], [0, 2, 1, 8]]
+CANDIDATE (budget exhausted) [[0, 3, 2, 8], [8, 1, 6, 4]]
+CANDIDATE (budget exhausted) [[4, 8, 5, 6], [2, 8, 0, 1]]
+CANDIDATE (budget exhausted) [[9, 12, 8, 2], [2, 4, 1, 0]]
+tried 3096 rejected 3088

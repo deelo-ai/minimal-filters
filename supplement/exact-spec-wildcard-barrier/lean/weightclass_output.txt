@@ -1,0 +1,3 @@
+'WeightClass.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightClass.meets_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightClass.small_class' depends on axioms: [propext, Classical.choice, Quot.sound]

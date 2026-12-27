@@ -1,0 +1,4 @@
+K2 K2 shuffle-pair sep(A)= 2 sep(B)= 2 sep(prod)= 4 |sample|= 24 0.0s
+K2 K2 sync-pair sep(A)= 2 sep(B)= 2 sep(prod)= 4 |sample|= 4 0.0s
+C3 C3 shuffle-pair sep(A)= 3 sep(B)= 3 sep(prod)= 9 |sample|= 216 0.1s
+C3 C3 sync-pair sep(A)= 3 sep(B)= 3 sep(prod)= 9 |sample|= 36 0.0s

@@ -1,0 +1,1 @@
+pipeline thm3->compress->merge->pad 60 bad 0 {False: 17, True: 43} last |V~| 25 r 2

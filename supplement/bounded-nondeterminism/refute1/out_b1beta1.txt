@@ -1,0 +1,41 @@
+0 |T| 1 Rh [] Rv [] D 97 k0 11 tiling False min<=k0 False min<=k0-1 None
+1 |T| 1 Rh [(0, 0)] Rv [(0, 0)] D 98 k0 11 tiling True min<=k0 True min<=k0-1 None
+2 |T| 2 Rh [(0, 0), (0, 1), (1, 0), (1, 1)] Rv [(0, 1)] D 200 k0 12 tiling True min<=k0 True min<=k0-1 None
+3 |T| 3 Rh [(0, 0), (0, 2), (1, 2), (2, 0)] Rv [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)] D 325 k0 13 tiling True min<=k0 True min<=k0-1 None
+4 |T| 1 Rh [] Rv [] D 97 k0 11 tiling False min<=k0 False min<=k0-1 None
+5 |T| 1 Rh [(0, 0)] Rv [] D 98 k0 11 tiling False min<=k0 False min<=k0-1 None
+6 |T| 3 Rh [(0, 0), (1, 0)] Rv [(0, 2), (1, 0), (1, 2), (2, 1)] D 332 k0 13 tiling False min<=k0 False min<=k0-1 None
+7 |T| 2 Rh [(0, 0), (1, 0), (1, 1)] Rv [(1, 1)] D 207 k0 12 tiling False min<=k0 False min<=k0-1 None
+8 |T| 2 Rh [(0, 1), (1, 0)] Rv [(0, 0), (1, 0), (1, 1)] D 207 k0 12 tiling True min<=k0 True min<=k0-1 None
+9 |T| 3 Rh [(0, 1), (0, 2), (2, 2)] Rv [(1, 0), (1, 1), (2, 1)] D 332 k0 13 tiling False min<=k0 False min<=k0-1 None
+10 |T| 3 Rh [(0, 1), (1, 0), (1, 2), (2, 0)] Rv [(0, 0), (0, 2), (1, 0), (2, 0)] D 332 k0 13 tiling True min<=k0 True min<=k0-1 None
+11 |T| 3 Rh [(0, 0), (2, 0)] Rv [(0, 0), (0, 1), (0, 2), (1, 1), (1, 2), (2, 1), (2, 2)] D 332 k0 13 tiling True min<=k0 True min<=k0-1 None
+12 |T| 1 Rh [(0, 0)] Rv [] D 98 k0 11 tiling False min<=k0 False min<=k0-1 None
+13 |T| 3 Rh [(0, 0), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)] Rv [(0, 0), (1, 0), (2, 0), (2, 1), (2, 2)] D 332 k0 13 tiling True min<=k0 True min<=k0-1 None
+14 |T| 3 Rh [(0, 1), (1, 0), (2, 2)] Rv [(0, 1), (1, 2), (2, 1), (2, 2)] D 332 k0 13 tiling False min<=k0 False min<=k0-1 None
+15 |T| 1 Rh [(0, 0)] Rv [] D 98 k0 11 tiling False min<=k0 False min<=k0-1 None
+16 |T| 2 Rh [(0, 1), (1, 0)] Rv [(0, 0)] D 207 k0 12 tiling False min<=k0 False min<=k0-1 None
+17 |T| 1 Rh [] Rv [] D 97 k0 11 tiling False min<=k0 False min<=k0-1 None
+18 |T| 1 Rh [] Rv [] D 97 k0 11 tiling False min<=k0 False min<=k0-1 None
+19 |T| 3 Rh [(0, 1), (0, 2), (1, 0), (2, 1)] Rv [(0, 0), (0, 2), (1, 1), (1, 2), (2, 0)] D 332 k0 13 tiling True min<=k0 True min<=k0-1 None
+20 |T| 3 Rh [(0, 1), (0, 2), (2, 0)] Rv [(0, 0), (0, 2), (1, 1), (1, 2), (2, 1)] D 332 k0 13 tiling True min<=k0 True min<=k0-1 None
+21 |T| 3 Rh [(0, 1), (0, 2), (1, 0), (1, 1), (2, 2)] Rv [(0, 2), (1, 0), (1, 1), (2, 0), (2, 1), (2, 2)] D 332 k0 13 tiling True min<=k0 True min<=k0-1 None
+22 |T| 3 Rh [(0, 1), (1, 0), (1, 1), (1, 2)] Rv [(0, 0), (0, 1), (1, 1), (2, 0), (2, 1)] D 332 k0 13 tiling True min<=k0 True min<=k0-1 None
+23 |T| 1 Rh [(0, 0)] Rv [] D 98 k0 11 tiling False min<=k0 False min<=k0-1 None
+24 |T| 3 Rh [(0, 0), (0, 1), (0, 2), (1, 0), (1, 2), (2, 1)] Rv [(0, 1), (0, 2), (1, 0), (1, 1), (2, 0), (2, 1)] D 332 k0 13 tiling True min<=k0 True min<=k0-1 None
+25 |T| 2 Rh [(0, 1), (1, 0), (1, 1)] Rv [(0, 0), (0, 1), (1, 1)] D 207 k0 12 tiling True min<=k0 True min<=k0-1 None
+26 |T| 2 Rh [(0, 0)] Rv [(1, 0)] D 207 k0 12 tiling False min<=k0 False min<=k0-1 None
+27 |T| 2 Rh [(0, 0), (0, 1), (1, 1)] Rv [(0, 1), (1, 1)] D 207 k0 12 tiling True min<=k0 True min<=k0-1 None
+28 |T| 1 Rh [(0, 0)] Rv [(0, 0)] D 98 k0 11 tiling True min<=k0 True min<=k0-1 None
+29 |T| 2 Rh [(0, 0)] Rv [(0, 0), (0, 1)] D 207 k0 12 tiling True min<=k0 True min<=k0-1 None
+30 |T| 1 Rh [(0, 0)] Rv [(0, 0)] D 98 k0 11 tiling True min<=k0 True min<=k0-1 None
+31 |T| 1 Rh [(0, 0)] Rv [(0, 0)] D 98 k0 11 tiling True min<=k0 True min<=k0-1 None
+32 |T| 1 Rh [] Rv [(0, 0)] D 98 k0 11 tiling False min<=k0 False min<=k0-1 None
+33 |T| 1 Rh [(0, 0)] Rv [] D 98 k0 11 tiling False min<=k0 False min<=k0-1 None
+34 |T| 2 Rh [(0, 0), (1, 0)] Rv [(0, 0), (1, 1)] D 207 k0 12 tiling True min<=k0 True min<=k0-1 None
+35 |T| 1 Rh [] Rv [] D 97 k0 11 tiling False min<=k0 False min<=k0-1 None
+36 |T| 2 Rh [(0, 0)] Rv [(0, 0), (0, 1)] D 207 k0 12 tiling True min<=k0 True min<=k0-1 None
+37 |T| 2 Rh [] Rv [(1, 0), (1, 1)] D 199 k0 12 tiling False min<=k0 False min<=k0-1 None
+38 |T| 3 Rh [(0, 0), (1, 0), (1, 1)] Rv [(0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 1)] D 332 k0 13 tiling True min<=k0 True min<=k0-1 None
+39 |T| 1 Rh [] Rv [] D 97 k0 11 tiling False min<=k0 False min<=k0-1 None
+all agree {False: 19, True: 21}

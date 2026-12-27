@@ -1,0 +1,560 @@
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "Freiburg101_scan", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "Freiburg52_scan", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "Freiburg79_scan", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "NLB", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "NLB", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "NLB", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "NLB", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "NLB", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "NLB", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "NLB", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "NLB", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "NLB", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "NLB", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "NLB", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_a_scan", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "lab_a_scan", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "lab_a_scan", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "lab_a_scan", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "lab_a_scan", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_a_scan", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "lab_a_scan", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "lab_a_scan", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "lab_a_scan", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "lab_a_scan", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_a_scan", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_b_scan", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "lab_b_scan", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "lab_b_scan", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "lab_b_scan", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "lab_b_scan", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_b_scan", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "lab_b_scan", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "lab_b_scan", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "lab_b_scan", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "lab_b_scan", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_b_scan", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_c_scan", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "lab_c_scan", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "lab_c_scan", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "lab_c_scan", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "lab_c_scan", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_c_scan", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "lab_c_scan", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "lab_c_scan", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "lab_c_scan", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "lab_c_scan", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_c_scan", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_d_scan", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "lab_d_scan", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "lab_d_scan", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "lab_d_scan", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "lab_d_scan", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_d_scan", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "lab_d_scan", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "lab_d_scan", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "lab_d_scan", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "lab_d_scan", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_d_scan", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_f_scan", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_f_scan", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_f_scan", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_intel", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "lab_intel", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "lab_intel", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "lab_intel", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "lab_intel", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_intel", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "lab_intel", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "lab_intel", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "lab_intel", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "lab_intel", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_intel", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_ipa", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "lab_ipa", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "lab_ipa", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "lab_ipa", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "lab_ipa", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "lab_ipa", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "lab_ipa", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "lab_ipa", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "lab_ipa", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "lab_ipa", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "lab_ipa", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_a", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "office_a", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "office_a", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_a", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "office_a", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_a", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "office_a", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "office_a", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "office_a", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "office_a", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_a", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_b", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "office_b", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "office_b", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_b", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "office_b", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_b", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "office_b", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "office_b", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "office_b", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "office_b", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_b", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_c", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "office_c", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "office_c", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_c", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "office_c", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_c", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "office_c", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "office_c", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "office_c", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "office_c", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_c", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_d", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "office_d", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "office_d", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_d", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "office_d", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_d", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "office_d", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "office_d", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "office_d", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "office_d", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_d", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_e", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "office_e", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "office_e", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_e", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "office_e", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_e", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "office_e", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "office_e", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "office_e", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "office_e", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_e", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_f", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "office_f", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "office_f", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_f", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "office_f", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_f", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "office_f", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "office_f", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "office_f", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "office_f", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_f", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_g", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "office_g", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "office_g", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_g", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "office_g", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_g", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "office_g", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "office_g", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "office_g", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "office_g", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_g", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_h", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "office_h", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "office_h", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_h", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "office_h", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_h", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "office_h", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "office_h", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "office_h", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "office_h", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_h", "sens": "idP@0.75", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_i", "sens": "id", "task": "room"}
+{"src": "ipa", "map": "office_i", "sens": "iddir", "task": "room"}
+{"src": "ipa", "map": "office_i", "sens": "compass", "task": "room"}
+{"src": "ipa", "map": "office_i", "sens": "place", "task": "room"}
+{"src": "ipa", "map": "office_i", "sens": "pcompass", "task": "room"}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.25", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.25", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.25", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.5", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.5", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.5", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.75", "task": "room", "seed": 0}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.75", "task": "room", "seed": 1}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.75", "task": "room", "seed": 2}
+{"src": "ipa", "map": "office_i", "sens": "id", "task": "place"}
+{"src": "ipa", "map": "office_i", "sens": "iddir", "task": "place"}
+{"src": "ipa", "map": "office_i", "sens": "compass", "task": "place"}
+{"src": "ipa", "map": "office_i", "sens": "place", "task": "place"}
+{"src": "ipa", "map": "office_i", "sens": "pcompass", "task": "place"}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.25", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.25", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.25", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.5", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.5", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.5", "task": "place", "seed": 2}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.75", "task": "place", "seed": 0}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.75", "task": "place", "seed": 1}
+{"src": "ipa", "map": "office_i", "sens": "idP@0.75", "task": "place", "seed": 2}

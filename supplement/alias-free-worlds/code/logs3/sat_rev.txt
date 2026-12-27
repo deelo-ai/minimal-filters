@@ -1,0 +1,1 @@
+rev 7 300 {'pairs': 130, 'nonsim': 5, 'comp_certs': 8, 'comp_fail': 0, 'rand_certs': 780, 'rand_acc': 6, 'sound_fail': 0, 'word_fail': 0, 'word_checked': 6, 'nonmember_tried': 79, 'maxorder': 362880}

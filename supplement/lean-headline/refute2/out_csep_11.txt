@@ -1,0 +1,1 @@
+tested 2000 min-pfdm-size histogram {2: 1758, 3: 216, '>3': 26} k>=2 mismatches 0 k=1 mismatches 0

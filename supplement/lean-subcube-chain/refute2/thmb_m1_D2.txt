@@ -1,0 +1,4 @@
+m=1 D=2 T=7 P_max=4 threshold_regime=True families=7
+fam=['0'] h=1 min=10 bounds=[10,13] P=1 nodes=150 OK
+fam=['1'] h=1 min=10 bounds=[10,13] P=1 nodes=150 OK
+fam=['*'] h=1 min=10 bounds=[10,13] P=1 nodes=143 OK

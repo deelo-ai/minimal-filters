@@ -1,0 +1,2 @@
+R 1 instances 50 bad 0 min distribution [(1, 40), (2, 10)]
+(|V(F)|, |V(F~)|) examples [(10, 9), (14, 10), (18, 14), (14, 10), (18, 11), (13, 10), (18, 11), (12, 9), (13, 10), (16, 11)] compressing instances: 46

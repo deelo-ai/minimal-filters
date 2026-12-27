@@ -1,0 +1,4 @@
+n=2 |V|=14 cells=13 kappa=3 sep_with_n_states=False sep_with_n+1=True t=0.0
+n=3 |V|=24 cells=23 kappa=3 sep_with_n_states=False sep_with_n+1=True t=0.0
+n=4 |V|=37 cells=41 kappa=3 sep_with_n_states=False sep_with_n+1=True t=0.7
+n=5 |V|=53 cells=75 kappa=3 sep_with_n_states=False sep_with_n+1=True t=8.8

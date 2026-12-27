@@ -1,0 +1,53 @@
+<workdir>/deep2/lean-bin/refute3/BinMut.lean:373:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<workdir>/deep2/lean-bin/refute3/BinMut.lean:377:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<workdir>/deep2/lean-bin/refute3/BinMut.lean:463:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<workdir>/deep2/lean-bin/refute3/BinMut.lean:707:46: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<workdir>/deep2/lean-bin/refute3/BinMut.lean:961:67: error: unsolved goals
+⊢ False
+'Pfdm.Bin.bin_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_pfdmDec_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.minStates_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.minStates_binFin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.binFin_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.card_BV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_singleColour' depends on axioms: [propext, Classical.choice]
+'Pfdm.Bin.bin_V0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.reach_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.Q_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.xhat_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.ext_simulates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.binG1_min' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Pfdm.Bin.reach_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.Bin.bin_sso' depends on axioms: [propext, Classical.choice, Quot.sound]
+checked 122 declarations in namespace Pfdm.Bin; non-standard axioms: [(Pfdm.Bin.binG1_min, [sorryAx])]
+axioms/opaque/unsafe/partial decls in Pfdm.Bin: []
+'Pfdm.Bin.minStates_binFin' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Pfdm.Bin.minStates_binFin : ∀ {Y : Type u_1} {C : Type u_2} {V : Type} [Fintype V] [inst : Fintype Y] [Nonempty Y]
+  (G : Pfdm.Filter V Y C) {γ0 γ1 : C},
+  γ0 ≠ γ1 →
+    G.V0.Nonempty →
+      Pfdm.Bin.minStates (Pfdm.Bin.binFin G γ0 γ1).toSpec = (Fintype.card Y + 1) * Pfdm.Bin.minStates G.toSpec + 1
+@Pfdm.PFDMDec : {Y : Type u_1} → {C : Type u_2} → Pfdm.Spec Y C → ℕ → Prop
+def Pfdm.PFDMDec.{u_3, u_4} : {Y : Type u_3} → {C : Type u_4} → Pfdm.Spec Y C → ℕ → Prop :=
+fun {Y} {C} S k => ∃ V' x F', F'.IsDeterministic ∧ Fintype.card V' ≤ k ∧ F'.Simulates S
+def Pfdm.Filter.Simulates.{u_2, u_3, u_4} : {V' : Type u_2} →
+  {Y : Type u_3} → {C : Type u_4} → Pfdm.Filter V' Y C → Pfdm.Spec Y C → Prop :=
+fun {V'} {Y} {C} F' S => S.L ⊆ F'.L ∧ ∀ s ∈ S.L, F'.out s ⊆ S.out s
+
+real	0m18.745s
+user	0m8.957s
+sys	0m0.774s

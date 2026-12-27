@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Lean / Lake build outputs (set up with `lake exe cache get && lake build` in lean/)
+.lake/
+*.olean
+*.ilean
+*.trace
+/supplement/lean-headline/work/out/
+/supplement/lean-subcube-chain/out/
+
+# LaTeX build files of the papers (run logs *.log elsewhere are committed results)
+/papers/**/*.aux
+/papers/**/*.log
+/papers/**/*.out
+/papers/**/*.fls
+/papers/**/*.fdb_latexmk
+/papers/**/*.bbl
+/papers/**/*.blg
+/papers/**/*.toc
+/papers/**/*.synctex.gz
+/papers/src/*.pdf
+
+# Third-party datasets (see docs/DATA.md); not redistributed
+/supplement/real-building-maps/data/
+
+# DRAT proofs and the drat-trim build (see docs/DATA.md); regenerable, not committed
+*.drat
+/supplement/certified-solver/ext/
+
+# Unpacked per-instance runs of the synthetic study (committed as runs.tar.xz)
+/supplement/synthetic-floor-plans/runs/

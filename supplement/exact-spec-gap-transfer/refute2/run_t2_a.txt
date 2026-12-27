@@ -1,0 +1,1 @@
+checked 150 fails 0 strict h(FxG)<h(F)h(G): 0 lower bound (c) tight: 150

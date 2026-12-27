@@ -1,0 +1,1 @@
+{'sets': 320, 'applicable': 0, 'minslack': None, 'bad': 0}

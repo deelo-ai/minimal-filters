@@ -1,0 +1,9 @@
+0 |V_F|=1 |E_F|=1 min(F)=1 |V_glob|=21 |Det_glob|=1872 min(W_glob)=1
+1 skipped (too many information states)
+2 skipped (too many information states)
+3 |V_F|=1 |E_F|=1 min(F)=1 |V_glob|=21 |Det_glob|=1872 min(W_glob)=1
+4 skipped (too many information states)
+5 |V_F|=1 |E_F|=1 min(F)=1 |V_glob|=21 |Det_glob|=1872 min(W_glob)=1
+6 |V_F|=1 |E_F|=0 min(F)=1 |V_glob|=9 |Det_glob|=84 min(W_glob)=1
+7 skipped (too many information states)
+ALL OK 4

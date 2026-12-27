@@ -1,0 +1,1 @@
+colouring TG/FG/FGso 200 bad 0 chi dist {2: 78, 3: 44, 8: 1, 6: 6, 5: 7, 4: 19, 7: 3}

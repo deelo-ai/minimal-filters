@@ -1,0 +1,6 @@
+n=1: 1 blocks = 2^(n-1), closed under all 2 monotone partial functions: OK
+n=2: 2 blocks = 2^(n-1), closed under all 8 monotone partial functions: OK
+n=3: 4 blocks = 2^(n-1), closed under all 38 monotone partial functions: OK
+n=4: 8 blocks = 2^(n-1), closed under all 192 monotone partial functions: OK
+n=5: 16 blocks = 2^(n-1), closed under all 1002 monotone partial functions: OK
+n=6: 32 blocks = 2^(n-1), closed under all 5336 monotone partial functions: OK

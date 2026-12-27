@@ -1,0 +1,34 @@
+{"spec": {"kind": "filter", "map": "office", "actions": "crash", "sensor": "none", "task": "room"}, "reach": 13, "their_reach": 13, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "filter", "map": "warehouse", "actions": "crash", "sensor": "none", "task": "room"}, "reach": 15, "their_reach": 15, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "filter", "map": "warehouse", "actions": "crash", "sensor": "zone", "task": "room"}, "reach": 21, "their_reach": 21, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "filter", "map": "hospital", "actions": "crash", "sensor": "none", "task": "room"}, "reach": 19, "their_reach": 19, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 6, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 16, "their_reach": 16, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 6, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 16, "their_reach": 16, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 6, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 12, "their_reach": 12, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 6, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 12, "their_reach": 12, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 6, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 13, "their_reach": 13, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 6, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 13, "their_reach": 13, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 8, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 27, "their_reach": 27, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 8, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 27, "their_reach": 27, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 8, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 21, "their_reach": 21, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 8, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 21, "their_reach": 21, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 8, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 22, "their_reach": 22, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 8, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 22, "their_reach": 22, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 10, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 38, "their_reach": 38, "lb": 10, "res": {"9": false, "10": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 10, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 38, "their_reach": 38, "lb": 10, "res": {"9": false, "10": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 10, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 26, "their_reach": 26, "lb": 10, "res": {"9": false, "10": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 10, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 26, "their_reach": 26, "lb": 10, "res": {"9": false, "10": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 10, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 33, "their_reach": 33, "lb": 10, "res": {"9": false, "10": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 10, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 33, "their_reach": 33, "lb": 10, "res": {"9": false, "10": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 12, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 53, "their_reach": 53, "lb": 12, "res": {"11": false, "12": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 12, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 53, "their_reach": 53, "lb": 12, "res": {"11": false, "12": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 12, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 36, "their_reach": 36, "lb": 12, "res": {"11": false, "12": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 12, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 36, "their_reach": 36, "lb": 12, "res": {"11": false, "12": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 12, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 42, "their_reach": 42, "lb": 12, "res": {"11": false, "12": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 12, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 42, "their_reach": 42, "lb": 12, "res": {"11": false, "12": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 16, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 60, "their_reach": 60, "lb": 16, "res": {"15": false, "16": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 16, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 60, "their_reach": 60, "lb": 16, "res": {"15": false, "16": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 16, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 53, "their_reach": 53, "lb": 16, "res": {"15": false, "16": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 16, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 53, "their_reach": 53, "lb": 16, "res": {"15": false, "16": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 16, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}, "reach": 60, "their_reach": 60, "lb": 16, "res": {"15": false, "16": true}, "agree": true}
+{"spec": {"kind": "filter", "corridor": 16, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}, "reach": 60, "their_reach": 60, "lb": 16, "res": {"15": false, "16": true}, "agree": true}

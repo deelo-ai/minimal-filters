@@ -1,0 +1,16 @@
+0 h 9 2A+tau 9 mu 0.25 OK
+1 h 8 2A+tau 8 mu 0.0 OK
+2 h 9 2A+tau 9 mu 0.25 OK
+3 h 9 2A+tau 9 mu 0.25 OK
+4 h 9 2A+tau 9 mu 0.25 OK
+5 h 9 2A+tau 9 mu 0.25 OK
+6 h 10 2A+tau 10 mu 0.5 OK
+7 h 9 2A+tau 9 mu 0.25 OK
+8 h 9 2A+tau 9 mu 0.25 OK
+9 h 9 2A+tau 9 mu 0.25 OK
+10 h 9 2A+tau 9 mu 0.25 OK
+11 h 8 2A+tau 8 mu 0.0 OK
+12 h 9 2A+tau 9 mu 0.25 OK
+13 h 8 2A+tau 8 mu 0.0 OK
+14 h 9 2A+tau 9 mu 0.25 OK
+mismatches 0 max mu 0.5

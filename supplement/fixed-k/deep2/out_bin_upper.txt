@@ -1,0 +1,13 @@
+ok n=1 M=1 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=82 det=True
+ok n=2 M=3 |Y|=7 min(T)=2 min(Bin)=17 |V(Bin)|=290 det=True
+ok n=1 M=2 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=82 det=True
+ok n=1 M=4 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=112 det=True
+ok n=2 M=2 |Y|=7 min(T)=2 min(Bin)=17 |V(Bin)|=290 det=True
+ok n=1 M=1 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=82 det=True
+ok n=1 M=1 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=102 det=True
+ok n=1 M=1 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=92 det=True
+ok n=1 M=1 |Y|=4 min(T)=2 min(Bin)=11 |V(Bin)|=82 det=True
+ok n=1 M=3 |Y|=4 min(T)=3 min(Bin)=16 |V(Bin)|=92 det=True
+ok n=2 M=3 |Y|=7 min(T)=2 min(Bin)=17 |V(Bin)|=258 det=True
+ok n=1 M=4 |Y|=4 min(T)=3 min(Bin)=16 |V(Bin)|=122 det=True
+trials 12 unsat 2 sat 10 bad 0

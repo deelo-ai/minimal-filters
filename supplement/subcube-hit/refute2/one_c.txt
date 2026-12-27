@@ -1,0 +1,2 @@
+['0*', '*1', '10'] h 2 T 7 Pmax 13 cells 38
+SAT(hT+2)= False 7.0s

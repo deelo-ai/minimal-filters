@@ -1,0 +1,2 @@
+G_5 id k=30 reach=31 incompat=285 fams=1081 -> UNSAT 3s
+G_5 id k=31 reach=31 incompat=285 fams=1081 -> SAT 2s

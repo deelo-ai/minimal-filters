@@ -1,0 +1,13 @@
+3 2 2 0.05 0.1 colour 0 98 59 False NO-UNSAT 112.3
+3 2 1 0.1 0 colour 1 84 59 False NO-UNSAT 126.0
+3 2 3 0.35 0 colour 2 112 59 True YES-explicit-ok 141.7
+3 2 2 0.2 0 colour 3 98 59 True YES-explicit-ok 96.1
+3 2 2 0.05 0.3 colour 4 98 59 False NO-UNSAT 76.4
+3 2 2 0.35 0.3 colour 5 98 59 False NO-UNSAT 56.2
+3 2 2 0.05 0 colour 6 98 59 True YES-explicit-ok 38.5
+3 2 1 0.1 0.1 colour 7 84 59 False NO-UNSAT 29.5
+3 2 3 0.35 0.1 colour 8 112 59 False NO-UNSAT 29.8
+3 2 1 0.05 0.1 colour 9 84 59 True YES-explicit-ok 31.6
+3 2 3 0.1 0.3 colour 10 112 59 False NO-UNSAT 30.1
+3 2 2 0.2 0 colour 11 98 59 False NO-UNSAT 14.6
+{'NO-UNSAT': 8, 'YES-explicit-ok': 4}

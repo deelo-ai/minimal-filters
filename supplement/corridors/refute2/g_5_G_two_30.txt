@@ -1,0 +1,1 @@
+G 5 two k= 30 cands= 1081 UNSAT 2.9s

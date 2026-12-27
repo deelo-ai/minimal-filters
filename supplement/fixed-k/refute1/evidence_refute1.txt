@@ -1,0 +1,10 @@
+Refuter #1 own code (core.py solver: SAT over Reach(F)x[k], cross-checked vs exhaustive enumeration in tcross.py)
+python3 tcross.py 1 300   -> cross ok 300  (random nondet filters, k=1,2,3; plus Thm3 tiny instances vs brute force)
+python3 t3.py 1 300       -> thm3/pad/thm5 ok [142, 158]   (min=2 iff SAT; padded min=3 iff SAT; Thm5 min=3 iff SAT, never 2)
+python3 t3.py 2 300       -> thm3/pad/thm5 ok [149, 151]
+python3 tcomp.py 1 200    -> compression ok 200 (min preserved + Claim B checked on all strings of length<=4; own cover-free codes)
+python3 tcomp.py 7 300    -> compression ok 300
+python3 tpipe.py 3 40     -> pipeline ok [13, 27] (Thm3 tree -> own compression: min<=2 iff SAT)
+python3 tcol.py 1 150 / 2 100 -> col ok (min(F_G)=chi, min(F_G^so)=chi+1, min(T_G)=chi; n>=2. n=1 degenerate: empty code)
+python3 tk1.py 1 300      -> k1 ok [179, 121] (min=1 iff UNSAT)
+python3 tcf.py            -> Lemma 6a greedy keeps >=N sets and is r-cover-free for r=1,2 (N<=16), r=3 (N<=4)

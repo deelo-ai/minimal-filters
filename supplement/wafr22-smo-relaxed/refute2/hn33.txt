@@ -1,0 +1,2 @@
+0 m 2 sizes [3, 1] n 18 k 11 univ False wit ab min<=k False min<=k-1 False its 58 12 0.4s 
+1 m 2 sizes [2, 2] n 18 k 11 univ False wit ab min<=k False min<=k-1 False its 61 12 0.9s 

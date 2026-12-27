@@ -1,0 +1,15 @@
+nv 9 Y 3 min(G) 3 min(Bin) 13 pred 13 aptaB 276 OK 0.3
+nv 9 Y 3 min(G) 3 min(Bin) 13 pred 13 aptaB 156 OK 0.2
+nv 9 Y 3 min(G) 3 min(Bin) 13 pred 13 aptaB 2100 OK 2.7
+nv 9 Y 3 min(G) 4 min(Bin) 17 pred 17 aptaB 2964 OK 6.0
+nv 9 Y 3 min(G) 3 min(Bin) 13 pred 13 aptaB 372 OK 0.3
+nv 9 Y 3 min(G) 3 min(Bin) 13 pred 13 aptaB 228 OK 0.2
+nv 9 Y 3 min(G) 3 min(Bin) 13 pred 13 aptaB 156 OK 0.1
+nv 9 Y 3 min(G) 3 min(Bin) 13 pred 13 aptaB 6612 OK 7.2
+nv 9 Y 3 min(G) 3 min(Bin) 13 pred 13 aptaB 204 OK 0.1
+nv 9 Y 3 min(G) 3 min(Bin) 13 pred 13 aptaB 660 OK 0.3
+nv 9 Y 3 min(G) 3 min(Bin) 13 pred 13 aptaB 156 OK 0.1
+nv 9 Y 3 min(G) 4 min(Bin) 17 pred 17 aptaB 540 OK 0.3
+nv 9 Y 3 min(G) 3 min(Bin) 13 pred 13 aptaB 2052 OK 0.8
+nv 9 Y 3 min(G) 4 min(Bin) 17 pred 17 aptaB 1524 OK 3.3
+nv 9 Y 3 min(G) 3 min(Bin) 13 pred 13 aptaB 1236 OK 0.5

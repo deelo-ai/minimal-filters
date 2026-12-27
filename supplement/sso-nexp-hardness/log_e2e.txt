@@ -1,0 +1,8 @@
+e2e 0 tiling True |V| 127 k 35 sat@k True 9.9
+e2e 1 tiling True |V| 127 k 35 sat@k True 8.7
+e2e 2 tiling True |V| 127 k 35 sat@k True 9.4
+e2e 3 tiling False |V| 127 k 35 sat@k False 10.3
+e2e 4 tiling True |V| 127 k 35 sat@k True 9.6
+e2e 5 tiling True |V| 127 k 35 sat@k True 9.3
+e2e 6 tiling True |V| 127 k 35 sat@k True 10.1
+e2e 7 tiling True |V| 127 k 35 sat@k True 10.1

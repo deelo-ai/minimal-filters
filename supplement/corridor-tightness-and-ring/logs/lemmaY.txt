@@ -1,0 +1,6 @@
+no good y: [['0', '02'], ['1', '01'], ['2', '12'], ['012']]
+no good y: [['0', '01'], ['1', '12'], ['2', '02'], ['012']]
+families 32 no good y 2 with a y-pure element 24 dist #good {3: 21, 2: 9, 0: 2}
+families 1498 no good y 0 with a y-pure element 1298 dist #good {4: 350, 3: 1084, 1: 64}
+4 no good y: 0 dist {4: 2789, 3: 193, 2: 15, 1: 3}
+5 no good y: 0 dist {5: 2723, 4: 263, 3: 13, 2: 1}

@@ -1,0 +1,1 @@
+ALL OK {'trials': 400, 's1': 260, 'collide': 2012, 'strict': 43}

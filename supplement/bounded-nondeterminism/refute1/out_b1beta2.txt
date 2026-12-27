@@ -1,0 +1,1 @@
+0 |T| 1 Rh [] Rv [(0, 0)] D 1136 k0 35 tiling False min<=k0 False min<=k0-1 None

@@ -1,0 +1,1 @@
+N=3 share=False: hypothesis holds on 7 instances, tau*=2A on all 7; others (93): tau*-2A in [0.0, 3.0]

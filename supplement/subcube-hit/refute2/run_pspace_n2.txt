@@ -1,0 +1,2 @@
+even&odd h(expected) 3 T 7 cells 41 SAT(hT+2) False min 26 prefix-excess P 3 1.8s
+even&mod3 h(expected) 4 T 7 cells 52 SAT(hT+2) False min 36 prefix-excess P 6 7.6s

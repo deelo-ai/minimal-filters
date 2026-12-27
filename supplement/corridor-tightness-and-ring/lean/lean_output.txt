@@ -1,0 +1,2 @@
+'ring_finite_7_20' does not depend on any axioms
+exit 0

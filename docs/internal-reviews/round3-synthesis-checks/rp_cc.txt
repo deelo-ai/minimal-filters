@@ -1,0 +1,1 @@
+oneway 41 150 {'pairs': 150, 'nonsim': 125, 'comp_certs': 296, 'comp_fail': 0, 'rand_certs': 900, 'rand_acc': 287, 'sound_fail': 0, 'word_fail': 0, 'word_checked': 279, 'nonmember_tried': 70, 'maxorder': 362880}

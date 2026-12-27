@@ -1,0 +1,1 @@
+(universal, R1 min<=k) counts: {(True, True): 39, (False, True): 21}

@@ -1,0 +1,89 @@
+{"spec": {"kind": "agents", "m": 3, "agents": 2, "V0": "known"}, "reach": 12, "their_reach": 12, "lb": 4, "res": {"3": false, "4": true}, "agree": true}
+{"spec": {"kind": "map", "name": "office", "sensing": "id", "task": "zone"}, "reach": 13, "their_reach": 13, "lb": 11, "res": {"10": false, "11": true}, "agree": true}
+{"spec": {"kind": "map", "name": "office", "sensing": "compass", "task": "zone"}, "reach": 13, "their_reach": 13, "lb": 7, "res": {"6": false, "7": true}, "agree": true}
+{"spec": {"kind": "map", "name": "office", "sensing": "directional", "task": "zone"}, "reach": 13, "their_reach": 13, "lb": 7, "res": {"6": false, "7": true}, "agree": true}
+{"spec": {"kind": "map", "name": "office", "sensing": "type", "task": "zone"}, "reach": 10, "their_reach": 10, "lb": 5, "res": {"4": false, "5": true}, "agree": true}
+{"spec": {"kind": "map", "name": "office_loop", "sensing": "id", "task": "zone"}, "reach": 14, "their_reach": 14, "lb": 10, "res": {"9": false, "10": true}, "agree": true}
+{"spec": {"kind": "map", "name": "office_loop", "sensing": "compass", "task": "zone"}, "reach": 27, "their_reach": 27, "lb": 12, "res": {"11": null, "12": true}, "agree": false}
+{"spec": {"kind": "map", "name": "office_loop", "sensing": "type", "task": "room"}, "reach": 3, "their_reach": 3, "lb": 2, "res": {"1": false, "2": true}, "agree": true}
+{"spec": {"kind": "map", "name": "office_loop", "sensing": "type", "task": "restricted"}, "reach": 3, "their_reach": 3, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "map", "name": "warehouse", "sensing": "compass", "task": "room"}, "reach": 15, "their_reach": 15, "lb": 7, "res": {"6": false, "7": true}, "agree": true}
+{"spec": {"kind": "map", "name": "office_loop", "sensing": "compass", "task": "restricted"}, "reach": 27, "their_reach": 27, "lb": 9, "res": {"8": null, "9": true}, "agree": false}
+{"spec": {"kind": "map", "name": "warehouse", "sensing": "type", "task": "zone"}, "reach": 12, "their_reach": 12, "lb": 2, "res": {"1": false, "2": true}, "agree": true}
+{"spec": {"kind": "map", "name": "hospital", "sensing": "id", "task": "restricted"}, "reach": 14, "their_reach": 14, "lb": 2, "res": {"1": false, "2": true}, "agree": true}
+{"spec": {"kind": "map", "name": "hospital", "sensing": "directional", "task": "room"}, "reach": 19, "their_reach": 19, "lb": 10, "res": {"9": false, "10": true}, "agree": true}
+{"spec": {"kind": "map", "name": "hospital", "sensing": "type", "task": "room"}, "reach": 17, "their_reach": 17, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "map", "name": "hospital", "sensing": "type", "task": "zone"}, "reach": 17, "their_reach": 17, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 0, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}, "reach": 18, "their_reach": 18, "lb": 7, "res": {"6": false, "7": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 1, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}, "reach": 14, "their_reach": 14, "lb": 3, "res": {"2": false, "3": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 2, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}, "reach": 6, "their_reach": 6, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 2, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}, "reach": 21, "their_reach": 21, "lb": 4, "res": {"3": false, "4": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 3, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}, "reach": 21, "their_reach": 21, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 4, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}, "reach": 12, "their_reach": 12, "lb": 2, "res": {"1": false, "2": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 0, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}, "reach": 38, "their_reach": 38, "lb": 7, "res": {"6": false, "7": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 1, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}, "reach": 27, "their_reach": 27, "lb": 3, "res": {"2": false, "3": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 2, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}, "reach": 10, "their_reach": 10, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 2, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}, "reach": 20, "their_reach": 20, "lb": 3, "res": {"2": false, "3": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 3, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}, "reach": 24, "their_reach": 24, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 4, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}, "reach": 38, "their_reach": 38, "lb": 3, "res": {"2": false, "3": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 16, "seed": 1, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}, "reach": 44, "their_reach": 44, "lb": 7, "res": {"6": false, "7": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 16, "seed": 2, "types": 2, "loops": 0.3, "sensing": "compass", "task": "restricted"}, "reach": 38, "their_reach": 38, "lb": 7, "res": {"6": false, "7": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 16, "seed": 3, "types": 3, "loops": 0.3, "sensing": "type", "task": "restricted"}, "reach": 56, "their_reach": 56, "lb": 9, "res": {"8": null, "9": true}, "agree": false}
+{"spec": {"kind": "bsp", "rooms": 16, "seed": 4, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}, "reach": 56, "their_reach": 56, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 20, "seed": 1, "types": 3, "loops": 0.3, "sensing": "compass", "task": "restricted"}, "reach": 44, "their_reach": 44, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 20, "seed": 3, "types": 2, "loops": 0.3, "sensing": "type", "task": "restricted"}, "reach": 20, "their_reach": 20, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 0, "types": 3, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 15, "their_reach": 15, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 1, "types": 2, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 5, "their_reach": 5, "lb": 2, "res": {"1": false, "2": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 1, "types": 3, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 11, "their_reach": 11, "lb": 5, "res": {"4": false, "5": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 2, "types": 2, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 11, "their_reach": 11, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 3, "types": 2, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 5, "their_reach": 5, "lb": 2, "res": {"1": false, "2": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 3, "types": 3, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 16, "their_reach": 16, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 8, "seed": 4, "types": 2, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 17, "their_reach": 17, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 0, "types": 2, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 38, "their_reach": 38, "lb": 15, "res": {"14": null, "15": true}, "agree": false}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 0, "types": 6, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 21, "their_reach": 21, "lb": 12, "res": {"11": false, "12": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 1, "types": 1, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 1, "their_reach": 1, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 1, "types": 2, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 27, "their_reach": 27, "lb": 11, "res": {"10": false, "11": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 1, "types": 4, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 23, "their_reach": 23, "lb": 11, "res": {"10": false, "11": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 1, "types": 6, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 17, "their_reach": 17, "lb": 12, "res": {"11": false, "12": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 2, "types": 1, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 1, "their_reach": 1, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 2, "types": 2, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 24, "their_reach": 24, "lb": 11, "res": {"10": false, "11": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 2, "types": 4, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 32, "their_reach": 32, "lb": 9, "res": {"8": false, "9": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 2, "types": 6, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 21, "their_reach": 21, "lb": 12, "res": {"11": false, "12": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 3, "types": 1, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 1, "their_reach": 1, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 3, "types": 2, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 24, "their_reach": 24, "lb": 12, "res": {"11": false, "12": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 3, "types": 4, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 21, "their_reach": 21, "lb": 12, "res": {"11": false, "12": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 3, "types": 6, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 19, "their_reach": 19, "lb": 12, "res": {"11": false, "12": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 4, "types": 1, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 1, "their_reach": 1, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 4, "types": 4, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 38, "their_reach": 38, "lb": 10, "res": {"9": false, "10": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 12, "seed": 4, "types": "distinct", "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 28, "their_reach": 28, "lb": 14, "res": {"13": null, "14": true}, "agree": false}
+{"spec": {"kind": "bsp", "rooms": 16, "seed": 0, "types": 3, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 35, "their_reach": 35, "lb": 15, "res": {"14": false, "15": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 16, "seed": 2, "types": 2, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 38, "their_reach": 38, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 16, "seed": 3, "types": 2, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 11, "their_reach": 11, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 16, "seed": 4, "types": 2, "loops": 0.3, "sensing": "type", "task": "room"}, "reach": 25, "their_reach": 25, "lb": 1, "res": {"0": false, "1": true}, "agree": true}
+{"spec": {"kind": "bsp", "rooms": 20, "seed": 1, "types": 2, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 55, "their_reach": 55, "lb": 23, "res": {"22": null, "23": null}, "agree": false}
+{"spec": {"kind": "bsp", "rooms": 20, "seed": 2, "types": 3, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 36, "their_reach": 36, "lb": 17, "res": {"16": null, "17": true}, "agree": false}
+{"spec": {"kind": "bsp", "rooms": 20, "seed": 3, "types": 3, "loops": 0.3, "sensing": "compass", "task": "room"}, "reach": 49, "their_reach": 49, "lb": 21, "res": {"20": null, "21": true}, "agree": false}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 1, "closed": true, "sensing": "directional", "task": "room"}, "reach": 7, "their_reach": 7, "lb": 5, "res": {"4": false, "5": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}, "reach": 11, "their_reach": 11, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 2, "closed": true, "sensing": "directional", "task": "room"}, "reach": 7, "their_reach": 7, "lb": 5, "res": {"4": false, "5": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}, "reach": 16, "their_reach": 16, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 2, "closed": false, "sensing": "compass", "task": "room"}, "reach": 11, "their_reach": 11, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 3, "closed": true, "sensing": "type", "task": "room"}, "reach": 5, "their_reach": 5, "lb": 2, "res": {"1": false, "2": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}, "reach": 6, "their_reach": 6, "lb": 2, "res": {"1": false, "2": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 4, "pseed": 3, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}, "reach": 9, "their_reach": 9, "lb": 3, "res": {"2": false, "3": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 5, "pseed": 1, "closed": true, "sensing": "compass", "task": "room"}, "reach": 14, "their_reach": 14, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 5, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}, "reach": 15, "their_reach": 15, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 5, "pseed": 2, "closed": true, "sensing": "directional", "task": "room"}, "reach": 8, "their_reach": 8, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 5, "pseed": 2, "closed": false, "sensing": "directional", "task": "room"}, "reach": 22, "their_reach": 22, "lb": 7, "res": {"6": false, "7": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 5, "pseed": 2, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}, "reach": 8, "their_reach": 8, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 5, "pseed": 3, "closed": true, "sensing": "type", "task": "room"}, "reach": 6, "their_reach": 6, "lb": 2, "res": {"1": false, "2": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 5, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}, "reach": 6, "their_reach": 6, "lb": 2, "res": {"1": false, "2": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 5, "pseed": 3, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}, "reach": 13, "their_reach": 13, "lb": 6, "res": {"5": false, "6": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 1, "closed": true, "sensing": "compass", "task": "room"}, "reach": 19, "their_reach": 19, "lb": 9, "res": {"8": false, "9": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 1, "closed": false, "sensing": "compass", "task": "room"}, "reach": 20, "their_reach": 20, "lb": 10, "res": {"9": false, "10": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 2, "closed": true, "sensing": "directional", "task": "room"}, "reach": 12, "their_reach": 12, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 2, "closed": true, "sensing": "compass", "task": "room"}, "reach": 18, "their_reach": 18, "lb": 9, "res": {"8": false, "9": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 2, "closed": true, "oneway_beams": true, "sensing": "directional", "task": "room"}, "reach": 12, "their_reach": 12, "lb": 8, "res": {"7": false, "8": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 3, "closed": true, "sensing": "type", "task": "room"}, "reach": 6, "their_reach": 6, "lb": 2, "res": {"1": false, "2": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 3, "closed": false, "sensing": "type", "task": "room"}, "reach": 7, "their_reach": 7, "lb": 2, "res": {"1": false, "2": true}, "agree": true}
+{"spec": {"kind": "ring", "nseg": 6, "pseed": 3, "closed": false, "oneway_beams": true, "sensing": "directional", "task": "room"}, "reach": 15, "their_reach": 15, "lb": 5, "res": {"4": false, "5": true}, "agree": true}

@@ -1,0 +1,1 @@
+n=64 t=5 k=10 missing=38 iters=2364411 time=600s

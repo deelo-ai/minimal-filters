@@ -1,0 +1,3 @@
+n 7 chains 94585 orbits 13513 0.2s
+encoded 2.8s
+rot+notzero 7 id k=84 UNSAT 1592.2s

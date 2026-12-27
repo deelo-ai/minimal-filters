@@ -1,0 +1,4 @@
+l2C4 F |V_F|=80 k=21  |Det|=58
+  fooling clique verified inside this filter: size 21 (paper: 21)
+  simulator with 20 states exists: False   (0.0s)
+  simulator with 21 states exists: True   (1.1s)

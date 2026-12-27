@@ -1,0 +1,2 @@
+office_e: n=32 doors=62 reach=95 singletons=32 eps-incompatible pairs=3729
+k=38: UNSAT (94392 vars, 3782553 clauses) 151.1s

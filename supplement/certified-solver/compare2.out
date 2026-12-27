@@ -1,0 +1,21 @@
+| suite | n | lazy solved | eager solved | lazy only | eager only | lb lazy>eager / < (both have bounds) | ub lazy<eager / > |
+|---|---|---|---|---|---|---|---|
+| lit | 31 | 31 | 31 | 0 | 0 | 0 / 0 | 0 / 0 |
+| box | 22 | 20 | 20 | 0 | 0 | 1 / 0 | 2 / 0 |
+| e2 | 48 | 30 | 30 | 0 | 0 | 3 / 4 | 17 / 0 |
+| nuis | 63 | 62 | 61 | 1 | 0 | 0 / 0 | 0 / 0 |
+| sso | 36 | 36 | 35 | 1 | 0 | 0 / 0 | 0 / 0 |
+| hyp | 54 | 26 | 25 | 2 | 1 | 1 / 5 | 5 / 0 |
+| loc | 24 | 4 | 4 | 0 | 0 | 7 / 7 | 16 / 0 |
+| ring | 20 | 9 | 9 | 0 | 0 | 0 / 5 | 8 / 0 |
+
+TOTAL n=298 lazy=218 eager=215  lazy-only=4 eager-only=1
+time ratio lazy/eager on 214 instances solved by both: median 1.00, quartiles 0.33 / 2.17; lazy faster on 107
+
+lazy-only:
+   ('["nuis", ["corr", 24, 0, 0.5, 0.15]]', 6, 'eager died (timeout)')
+   ('["sso", [32, 40, 0]]', 26, 'eager died (no result (crash/oom?))')
+   ('["hyp", [3, 4, 10, 0]]', 17, 'search')
+   ('["hyp", [3, 5, 40, 2]]', 4, 'eager died (timeout)')
+eager-only:
+   ('["hyp", [3, 5, 40, 0]]', 1, 'lazy unsolved')

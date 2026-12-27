@@ -1,0 +1,1 @@
+CANDIDATE (budget exhausted) [[12, 14, 5, 12], [4, 8, 2, 1], [6, 8, 2, 0]]

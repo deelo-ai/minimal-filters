@@ -1,0 +1,9 @@
+seed 9001 l 1 T 2 nodes 71 k 23 HCT True SAT@k True 0.3 SAT@k-1 False 0.2 OK
+seed 9002 l 1 T 2 nodes 73 k 23 HCT True SAT@k True 0.2 SAT@k-1 False 0.2 OK
+seed 9003 l 1 T 2 nodes 75 k 23 HCT False SAT@k False 0.2 SAT@k-1 False 0.2 SAT@k+1 False OK
+seed 9004 l 1 T 2 nodes 73 k 23 HCT True SAT@k True 0.2 SAT@k-1 False 0.1 OK
+seed 9005 l 1 T 2 nodes 77 k 23 HCT True SAT@k True 0.2 SAT@k-1 False 0.2 OK
+seed 9006 l 1 T 2 nodes 73 k 23 HCT False SAT@k False 0.1 SAT@k-1 False 0.1 SAT@k+1 True OK
+seed 9007 l 1 T 2 nodes 75 k 23 HCT True SAT@k True 0.2 SAT@k-1 False 0.2 OK
+seed 9008 l 1 T 2 nodes 73 k 23 HCT True SAT@k True 0.2 SAT@k-1 False 0.1 OK
+counts {(True, True): 6, (False, True): 2}

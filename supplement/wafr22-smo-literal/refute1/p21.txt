@@ -1,0 +1,41 @@
+0 H [(1, 2), (2, 1)] V [(1, 1), (1, 2), (2, 2)] t0 1 k 83 tileable True SAT True agree True 0.3s
+1 H [(1, 1), (1, 2), (2, 1), (2, 2)] V [(1, 1), (2, 1), (2, 2)] t0 1 k 83 tileable True SAT True agree True 0.3s
+2 H [(1, 1), (1, 2), (2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 1 k 83 tileable True SAT True agree True 0.3s
+3 H [(2, 1)] V [(1, 1), (1, 2), (2, 1)] t0 2 k 83 tileable False SAT False agree True 0.3s
+4 H [(1, 1), (2, 1), (2, 2)] V [(1, 1), (2, 1), (2, 2)] t0 2 k 83 tileable True SAT True agree True 0.3s
+5 H [(1, 2), (2, 2)] V [(1, 1), (2, 1), (2, 2)] t0 1 k 83 tileable True SAT True agree True 0.3s
+6 H [(1, 1), (1, 2), (2, 1)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 1 k 83 tileable True SAT True agree True 0.3s
+7 H [(1, 2), (2, 2)] V [] t0 2 k 83 tileable False SAT False agree True 0.3s
+8 H [(1, 1), (1, 2), (2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 1 k 83 tileable True SAT True agree True 0.3s
+9 H [(1, 1), (1, 2), (2, 2)] V [(1, 1), (1, 2)] t0 2 k 83 tileable False SAT False agree True 0.3s
+10 H [(1, 1), (1, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 2 k 83 tileable False SAT False agree True 0.3s
+11 H [(1, 1), (1, 2), (2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 1)] t0 1 k 83 tileable True SAT True agree True 0.3s
+12 H [] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 1 k 83 tileable False SAT False agree True 0.3s
+13 H [(1, 1), (1, 2), (2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 2 k 83 tileable True SAT True agree True 0.3s
+14 H [(1, 1), (2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 2 k 83 tileable True SAT True agree True 0.3s
+15 H [(1, 1), (1, 2), (2, 1)] V [(1, 2), (2, 2)] t0 1 k 83 tileable False SAT False agree True 0.3s
+16 H [(1, 1), (1, 2), (2, 2)] V [(1, 1), (1, 2), (2, 1)] t0 2 k 83 tileable True SAT True agree True 0.3s
+17 H [(1, 1), (1, 2)] V [] t0 1 k 83 tileable False SAT False agree True 0.3s
+18 H [(2, 1)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 2 k 83 tileable True SAT True agree True 0.3s
+19 H [(2, 1)] V [(2, 1), (2, 2)] t0 1 k 83 tileable False SAT False agree True 0.3s
+20 H [(1, 1), (1, 2), (2, 1)] V [(1, 2)] t0 1 k 83 tileable False SAT False agree True 0.3s
+21 H [(1, 1), (1, 2), (2, 1), (2, 2)] V [(1, 2), (2, 1), (2, 2)] t0 2 k 83 tileable True SAT True agree True 0.3s
+22 H [(1, 1), (2, 2)] V [(1, 1), (1, 2)] t0 1 k 83 tileable True SAT True agree True 0.3s
+23 H [(2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 1)] t0 1 k 83 tileable False SAT False agree True 0.3s
+24 H [(1, 1), (1, 2), (2, 2)] V [(1, 2), (2, 1), (2, 2)] t0 2 k 83 tileable True SAT True agree True 0.4s
+25 H [(1, 1), (2, 1)] V [(2, 2)] t0 1 k 83 tileable False SAT False agree True 0.3s
+26 H [(1, 1), (1, 2), (2, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 1 k 83 tileable True SAT True agree True 0.3s
+27 H [(1, 1), (1, 2), (2, 1), (2, 2)] V [(1, 1), (2, 1), (2, 2)] t0 1 k 83 tileable True SAT True agree True 0.3s
+28 H [] V [(1, 1)] t0 2 k 83 tileable False SAT False agree True 0.3s
+29 H [(1, 1), (2, 1), (2, 2)] V [(1, 1)] t0 1 k 83 tileable True SAT True agree True 0.3s
+30 H [(1, 1), (1, 2), (2, 1), (2, 2)] V [(1, 1), (1, 2)] t0 1 k 83 tileable True SAT True agree True 0.3s
+31 H [(1, 1), (1, 2), (2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 1)] t0 1 k 83 tileable True SAT True agree True 0.2s
+32 H [(1, 2), (2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 1), (2, 2)] t0 1 k 83 tileable True SAT True agree True 0.2s
+33 H [(1, 1), (1, 2), (2, 1), (2, 2)] V [(1, 1), (1, 2), (2, 1)] t0 1 k 83 tileable True SAT True agree True 0.3s
+34 H [(1, 1), (1, 2), (2, 2)] V [] t0 2 k 83 tileable False SAT False agree True 0.3s
+35 H [(1, 1), (2, 1)] V [(1, 1), (1, 2), (2, 2)] t0 1 k 83 tileable True SAT True agree True 0.2s
+36 H [(1, 2), (2, 2)] V [(1, 2), (2, 2)] t0 2 k 83 tileable True SAT True agree True 0.3s
+37 H [(1, 1), (2, 1), (2, 2)] V [(1, 1), (2, 2)] t0 1 k 83 tileable True SAT True agree True 0.3s
+38 H [(2, 2)] V [(1, 1), (2, 1)] t0 2 k 83 tileable False SAT False agree True 0.3s
+39 H [(1, 1), (2, 2)] V [(1, 1), (2, 1)] t0 2 k 83 tileable True SAT True agree True 0.3s
+agree 40 / 40

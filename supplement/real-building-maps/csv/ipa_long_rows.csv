@@ -1,0 +1,6 @@
+src,map,sens,task,seed,g_n,g_P,g_tri,g_tpairs,g_ncomp,g_nbig,g_n2,g_iso,g_pred_trifree,g_maxdeg,g_cyclomatic,n,nd,Y,C,reach,maxbel,nsing,u_lb,u_ub,u_t,l_lb,l_ub,l_t,u_opt,l_opt,error
+ipa,NLB,compass,room,,56,61,6,14,1,56,0,0,56,48,6,56,67,4,56,113,56,12,19,56,348.06,88,88,1.06,0,1,
+ipa,NLB,id,room,,56,61,6,14,1,56,0,0,56,48,6,,,,,,,,,,,,,,0,0,"/analyse_real.py"", line 67, in certified     info = certify("
+ipa,lab_b_scan,compass,room,,24,24,0,0,1,24,0,0,24,7,1,24,24,4,24,108,24,12,20,20,8.96,90,94,304.65,1,0,
+ipa,lab_f_scan,id,room,,63,67,1,3,1,63,0,0,63,11,5,63,68,68,63,131,63,63,65,66,490.04,84,84,1.77,0,1,
+ipa,lab_d_scan,compass,room,,15,18,2,5,1,15,0,0,15,7,4,15,21,4,15,83,15,13,19,21,385.55,71,71,0.65,0,1,

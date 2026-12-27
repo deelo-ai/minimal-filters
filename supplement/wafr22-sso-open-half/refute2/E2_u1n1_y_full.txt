@@ -1,0 +1,7 @@
+u1n1 univ True full y spec n 24 L 21 rigid 10
+ k 11 False it 2 4s
+ k 12 False it 2 9s
+ k 13 False it 2 17s
+ k 14 False it 3 31s
+ k 15 False it 4 71s
+ k 16 False it 4 229s

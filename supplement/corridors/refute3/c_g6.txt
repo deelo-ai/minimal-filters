@@ -1,0 +1,1 @@
+G 6 2c k= 62 reach 63 cands 9365 UNSAT  122.9s

@@ -1,0 +1,71 @@
+2016-03-03 1603.00955v1 Decentralized State Estimation via a Hybrid of Consensus and Covariance intersection
+2018-05-31 1806.00114v1 Complete characterization of a class of privacy-preserving tracking problems
+2018-06-13 1806.05157v1 Robot Design: Formalisms, Representations, and the Role of the Designer
+2018-07-23 1807.08856v1 Toward a language-theoretic foundation for planning and filtering
+2018-09-25 1809.09682v2 Finding plans subject to stipulations on what information they divulge
+2018-10-09 1810.03873v1 What does my knowing your plans tell me?
+2019-02-27 1902.10662v2 Non-Uniform Robot Densities in Vibration Driven Swarms Using Phase Separation Theory
+2019-09-09 1909.03584v1 Reality as a simulation of reality: robot illusions, fundamental limits, and a physical demonstration
+2019-09-18 1909.08585v1 Decoupling stochastic optimal control problems for efficient solution: insights from experiments across a wide range of noise regimes
+2020-02-15 2002.07153v4 Cover Combinatorial Filters and their Minimization Problem (Extended Version)
+2020-02-21 2002.10505v3 Experiments with Tractable Feedback in Robotic Planning under Uncertainty: Insights over a wide range of noise regimes (Extended Report)
+2020-05-22 2005.10994v1 Abstractions for computing all robotic sensors that suffice to solve a planning problem
+2020-06-07 2006.04003v1 Every Action Based Sensor
+2020-11-04 2011.02135v1 Planning to Chronicle
+2020-11-06 2011.03471v1 Accelerating combinatorial filter reduction through constraints
+2021-02-25 2102.13212v1 Motion Planning for a Pair of Tethered Robots
+2021-03-12 2103.07029v2 Sensor selection for detecting deviations from a planned itinerary
+2021-06-01 2106.00805v1 Lattices of sensors reconsidered when less information is preferred
+2021-07-15 2107.07111v2 On nondeterminism in combinatorial filters
+2022-04-01 2204.00184v1 Nondeterminism subject to output commitment in combinatorial filters
+2022-08-05 2208.03351v1 Planning under periodic observations: bounds and bounding-based solutions
+2022-09-10 2209.04567v2 A general class of combinatorial filters that can be minimized efficiently
+2023-05-16 2305.09105v3 Optimizing pre-scheduled, intermittently-observed MDPs
+2023-07-25 2307.13203v2 Sensor selection for fine-grained behavior verification that respects privacy (extended version)
+2023-09-13 2309.06664v4 A fixed-parameter tractable algorithm for combinatorial filter reduction
+2024-05-18 2405.11402v1 A Model for Optimal Resilient Planning Subject to Fallible Actuators
+2024-06-30 2407.00563v1 An abstract theory of sensor eventification
+2025-03-07 2503.05623v1 Limits of specifiability for sensor-based robotic planning tasks
+--- au:%22Shell+Dylan%22
+2012-03-08 1203.1740v3 An Input-Output Simulation Approach to Controlling Multi-AffineSystems for Linear Temporal Logic Specifications
+2013-05-14 1305.3010v1 Light output simulation of LYSO single crystal
+2015-05-22 1505.06033v2 The effect of ionic diffusion on extracellular potentials in neural tissue
+2015-06-15 1506.04489v2 Multivariate emulation of computer simulators: model selection and diagnostics with application to a humanitarian relief model
+2016-09-25 1609.07714v1 Inference for spatial processes using imperfect data from measurements and numerical simulations
+2017-11-20 1711.07529v1 Dissipativity of system abstractions obtained using approximate input-output simulation
+2019-10-04 1910.01896v1 On the Effectiveness of OTFS for Joint Radar and Communication
+2019-10-08 1910.03632v6 Distilling Importance Sampling for Likelihood Free Inference
+2019-12-23 1912.10772v1 Self-ordering and cavity cooling using a train of ultrashort pulses
+2021-01-11 2103.13321v1 Network Reconfiguration Impact on Renewable Energy System and Energy Storage System in Day-Ahead Scheduling
+2021-01-31 2102.00391v4 Multi-output calibration of a honeycomb seal via on-site surrogates
+2021-02-17 2102.08680v1 Performance Dependency of LSTM and NAR Beamformers With Respect to Sensor Array Properties in V2I Scenario
+2021-02-18 2102.09437v2 hesim: Health Economic Simulation Modeling and Decision Analysis
+2021-11-05 2111.03535v1 Multivariable Super-Twisting Algorithm for Systems with Uncertain Input Matrix and Perturbations
+2023-05-17 2305.10161v1 Collective Large-scale Wind Farm Multivariate Power Output Control Based on Hierarchical Communication Multi-Agent Proximal Policy Optimization
+2023-07-07 2307.03368v2 Waveform-Domain Adaptive Matched Filtering for Suppressing Interrupted-Sampling Repeater Jamming
+2023-12-04 2312.02373v1 Understanding heat dissipation factors for fixed-tilt and single-axis tracked open-rack photovoltaic modules: experimental insights
+2024-04-25 2404.17063v1 WheelPose: Data Synthesis Techniques to Improve Pose Estimation Performance on Wheelchair Users
+2024-09-07 2409.04843v3 Leveraging Sound Source Trajectories for Universal Sound Separation
+2024-09-30 2410.00116v4 Bayesian Calibration for Prediction in a Multi-Output Transposition Context
+2025-01-24 2501.14946v1 Modernizing full posterior inference for surrogate modeling of categorical-output simulation experiments
+2025-04-02 2504.01697v1 Single-atom-at-a-time adsorption studies of $^{211}$Bi and its precursor $^{211}$Pb on SiO$_{2}$ surfaces
+2025-05-27 2505.21648v1 Design and Analysis of a Grid-connected DC Fast Charging Station for Dhaka-Chittagong Highway
+2026-06-04 2606.06164v1 On the training of physics-informed neural operators for solving parametric partial differential equations
+2026-07-31 2608.00287v1 Multi-output Orthogonal Gaussian Processes for Noisy Simulator Outputs
+2026-09-30 2609.40094v1 Accelerating Quantum Dense-Output Simulation through Locality
+2026-10-07 2610.09931v4 Sufficient quantum provenance: retained fields and certified recording precision
+2026-11-04 2611.06731v1 Template Gap Reconstruction for Shell Output Simulation with Small Language Models
+2026-11-25 2611.34849v1 Real2SimLab: A Unified Platform for Real-to-Simulation Transfer
+--- all:%22output+simulating%22
+2017-03-01 1703.00812v1 Improper Filter Reduction
+2018-07-23 1807.08856v1 Toward a language-theoretic foundation for planning and filtering
+2020-02-15 2002.07153v4 Cover Combinatorial Filters and their Minimization Problem (Extended Version)
+2020-11-06 2011.03471v1 Accelerating combinatorial filter reduction through constraints
+2021-07-15 2107.07111v2 On nondeterminism in combinatorial filters
+2022-04-01 2204.00184v1 Nondeterminism subject to output commitment in combinatorial filters
+2022-09-10 2209.04567v2 A general class of combinatorial filters that can be minimized efficiently
+2023-09-13 2309.06664v4 A fixed-parameter tractable algorithm for combinatorial filter reduction
+2026-01-24 2601.17570v1 Quantum-Inspired Episode Selection for Monte Carlo Reinforcement Learning via QUBO Optimization
+--- all:%22combinatorial+filter%22
+--- all:%22string+single-output%22
+--- ti:%22self-verifying%22+AND+ti:minimi

@@ -1,0 +1,17 @@
+7000 [3] universal True min<=k True k 9
+7001 [3, 1] universal True min<=k True k 11
+7004 [3] universal True min<=k True k 9
+7005 [2, 2] universal True min<=k True k 11
+7007 [3, 1] universal True min<=k True k 11
+7008 [4] universal True min<=k True k 11
+7009 [3, 1] universal True min<=k True k 11
+7006 [2, 2] universal False min<=k False k 11
+7011 [3] universal False min<=k False k 9
+7012 [3] universal False min<=k False k 9
+7010 [4] universal False min<=k False k 11
+7014 [3] universal False min<=k False k 9
+7015 [3, 1] universal False min<=k False k 11
+
+real	8m20.032s
+user	0m0.050s
+sys	0m0.013s

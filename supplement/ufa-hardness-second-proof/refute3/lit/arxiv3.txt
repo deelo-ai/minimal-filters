@@ -1,0 +1,26 @@
+== all:%22consistent+DFA%22
+    http://arxiv.org/abs/2207.13509v3	    Understanding density driven errors for reaction barrier heights
+== all:separability+AND+all:DFA+AND+all:states+AND+all:complexity
+    http://arxiv.org/abs/2610.10399v1	    The smallest programmable machine and the hardness of analyzing it
+    http://arxiv.org/abs/2512.10972v1	    Quantifying the Dynamics of Consciousness using Hierarchical Integration, Organised Complexity and Metastability
+    http://arxiv.org/abs/2210.00946v1	    A generic polynomial time approach to separation by first-order logic without quantifier alternation
+    http://arxiv.org/abs/2110.01279v1	    On the Complexity of Intersection Non-emptiness for Star-Free Language Classes
+    http://arxiv.org/abs/2609.39153v3	    Concurrent Semantic Search and Mission Execution for LTL Missions in Unknown Environments
+    http://arxiv.org/abs/1604.06406v2	    A computer code for forward calculation and inversion of the H/V spectral ratio under the diffuse field assumption
+== all:%22minimal+consistent%22+AND+all:automaton
+    http://arxiv.org/abs/2601.15940v1	    Layered automata: A canonical model for automata over infinite words
+    http://arxiv.org/abs/1410.5352v4	    Minimisation of Multiplicity Tree Automata
+== all:%22don%27t+care%22+AND+all:nondeterministic+AND+all:automata
+== all:compressed+AND+all:sample+AND+all:DFA
+== all:%22separating+automata%22+AND+all:complexity
+    http://arxiv.org/abs/2109.08322v1	    New Algorithms for Combinations of Objectives using Separating Automata
+    http://arxiv.org/abs/1807.10546v2	    Universal trees grow inside separating automata: Quasi-polynomial lower bounds for parity games
+    http://arxiv.org/abs/2205.00744v1	    Smaller Progress Measures and Separating Automata for Parity Games
+    http://arxiv.org/abs/1902.07175v3	    An application of communication complexity, Kolmogorov complexity and extremal combinatorics to parity games
+    http://arxiv.org/abs/1812.07072v2	    The complexity of mean payoff games using universal graphs
+    http://arxiv.org/abs/1910.03919v1	    Parity Games: Another View on Lehtinen's Algorithm
+== all:%22regular+separability%22+AND+all:size
+    http://arxiv.org/abs/1702.05334v4	    Regular Separability of Well Structured Transition Systems
+    http://arxiv.org/abs/2406.01008v1	    Separability in Büchi Vass and Singly Non-Linear Systems of Inequalities
+    http://arxiv.org/abs/1706.09523v4	    Bayesian regression tree models for causal inference: regularization, confounding, and heterogeneous effects
+== all:unambiguous+AND+all:finite+AND+all:automata+AND+all:NEXP

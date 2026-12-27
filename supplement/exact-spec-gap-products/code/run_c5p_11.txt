@@ -1,0 +1,1 @@
+perfect states 11 SAT 29.7s

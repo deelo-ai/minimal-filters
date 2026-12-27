@@ -1,0 +1,4 @@
+b=1 beta=1 n=1: D=191 log2D-2n=5.577
+b=1 beta=2 n=2: D=1521 log2D-2n=6.571
+b=1 beta=3 n=3: D=10615 log2D-2n=7.374
+b=1 beta=4 n=4: D=59549 log2D-2n=7.862

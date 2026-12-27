@@ -1,0 +1,36 @@
+== all:"group languages" AND all:separation 8
+   2205.01632v2 Group separation strikes back
+   1902.04957v1 Separation and covering for group based concatenation hierarchies
+   2210.00946v1 A generic polynomial time approach to separation by first-order logic without quantifier alternation
+   2307.09376v1 Closing star-free closure
+   2201.06826v1 Characterizing level one in group-based concatenation hierarchies
+   2402.10080v2 Navigational hierarchies of regular languages
+   1904.11863v1 On all things star-free
+   2607.11953v4 When Does Reward Teach State? A Hidden-Automaton Instrument and a Group-Language Warning Signal
+== all:"permutation automata" AND all:minimal 2
+   2605.10852v2 A Unary-to-Nonunary Transition in the Accepting-State Spectrum of Right Quotient for Permutation Automata
+   2605.13385v3 Exact Accepting-State Spectrum for Reversal of Permutation Automata
+== all:"incompletely specified" AND all:minimization 4
+   2206.10228v1 Effective Reductions of Mealy Machines
+   2105.07784v1 Multi-output, multi-level, multi-gate design using non-linear programming
+   2012.02530v2 Logic Synthesis Meets Machine Learning: Trading Exactness for Generalization
+   1812.03653v1 Analysis of the error in constitutive equation approach for time-harmonic elasticity imaging
+== all:"combinatorial filter" 9
+   2011.03471v1 Accelerating combinatorial filter reduction through constraints
+   2107.07111v2 On nondeterminism in combinatorial filters
+   2002.07153v4 Cover Combinatorial Filters and their Minimization Problem (Extended Version)
+   2309.06664v4 A fixed-parameter tractable algorithm for combinatorial filter reduction
+   1807.08856v1 Toward a language-theoretic foundation for planning and filtering
+   2209.04567v2 A general class of combinatorial filters that can be minimized efficiently
+   1703.00812v1 Improper Filter Reduction
+   2204.00184v1 Nondeterminism subject to output commitment in combinatorial filters
+   2601.17570v1 Quantum-Inspired Episode Selection for Monte Carlo Reinforcement Learning via QUBO Optimization
+== all:"inverse automata" AND all:complexity 2
+   2604.01041v2 Lower Bounds on Inverse Cellular Automata via Proof Complexity
+   2502.10103v2 Membership and Conjugacy in Inverse Semigroups
+== all:"reversible" AND all:"filter" AND all:robot AND all:minimal 0
+== abs:"cover automata" AND abs:minimization 3
+   1405.5601v1 Simplifying Nondeterministic Finite Cover Automata
+   0705.1986v1 On the Hopcroft's minimization algorithm
+   1806.08232v1 A connection between String Covers and Cover Deterministic Finite Tree Automata Minimization
+== all:"Shell" AND all:"filter" AND all:"NEXP" 0

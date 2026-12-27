@@ -1,0 +1,1 @@
+Wp 5 2c k=30 UNSAT reach=31 fams=1081 2.4s

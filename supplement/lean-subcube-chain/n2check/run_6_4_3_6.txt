@@ -1,0 +1,6 @@
+n=3 d=5 b=4 m=56 |F|=3396 NFA states=11849: Lean family == L(NFA) == paper family
+n=3 d=3 b=2 m=31 |F|=1410 NFA states=2682: Lean family == L(NFA) == paper family
+n=3 d=1 b=1 m=18 |F|=568 NFA states=624: Lean family == L(NFA) == paper family
+n=3 d=4 b=2 m=31 |F|=1850 NFA states=3650: Lean family == L(NFA) == paper family
+OK: 4 instances
+exit 0

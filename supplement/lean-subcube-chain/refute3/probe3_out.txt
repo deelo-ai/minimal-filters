@@ -1,0 +1,19 @@
+@tiling_iff_pfdm : ∀ {m : ℕ} (I : Inst) {Q : Type} (N : ThmB.NFA Q) (e : Coord (AB I) (Jb I) ≃ Fin m),
+  (∀ (p : Fin m → Option Bool), ThmB.Acc N m p ↔ p ∘ ⇑e ∈ family I) →
+    ∀ (D : ℕ),
+      Fintype.card (PIdx m) + 1 < Fintype.card (WIdx D) →
+        (Tiling I ↔ PFDMDec (FB N m D).toSpec (budget I * Fintype.card (WIdx D) + Fintype.card (PIdx m) + 2))
+@FB_sso : ∀ {Q : Type} {N : ThmB.NFA Q} {m D : ℕ}, SSO (FB N m D) (col m D)
+tiling_iff_pfdm2 : ∀ (I : Inst) {Q : Type} {m : ℕ} (N : ThmB.NFA Q) (e : Coord (AB I) (Jb I) ≃ Fin m),
+  (∀ (p : Fin m → Option Bool), ThmB.Acc N m p ↔ p ∘ ⇑e ∈ family I) →
+    ∀ (D : ℕ),
+      Fintype.card (PIdx m) + 1 < Fintype.card (WIdx D) →
+        (Tiling I ↔
+          PFDMDec (F2 (FB N m D) (col m D)).toSpec (budget I * Fintype.card (WIdx D) + Fintype.card (PIdx m) + 2 + 1))
+Gray.edge_form : ∀ (n x : ℕ),
+  x + 1 < 2 ^ n →
+    ∃ u,
+      u.length < n ∧
+        List.ofFn (Gray.edge n x) = List.map some u ++ none :: Gray.tailL (n - 1 - u.length) ∧
+          (x % 2 = 1 ↔ u.length + 1 < n)
+Gray.gray_parity : ∀ (n x : ℕ), x < 2 ^ n → List.count true (List.ofFn (Gray.gray n x)) % 2 = x % 2

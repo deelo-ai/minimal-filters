@@ -1,0 +1,1 @@
+gap regime verified: instances with nonempty intersection 426 empty 174 ; min<=T*2^r-1 iff intersection empty, in every case

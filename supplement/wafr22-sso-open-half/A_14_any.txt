@@ -1,0 +1,8 @@
+0 [3] univ True w None k 22 n 27 [('ssoL', True)] 9.9s
+1 [1] univ True w None k 14 n 19 [('ssoL', True)] 0.9s
+2 [1, 1] univ True w None k 24 n 33 [('ssoL', True)] 13.0s
+3 [2] univ False w (1,) k 18 n 25 [('ssoL', False)] 1.7s
+4 [1] univ True w None k 14 n 19 [('ssoL', True)] 0.8s
+5 [3] univ False w () k 22 n 33 [('ssoL', False)] 15.0s
+6 [3] univ False w (1,) k 22 n 29 [('ssoL', False)] 7.4s
+7 [3] univ False w (0,) k 22 n 31 [('ssoL', False)] 8.3s

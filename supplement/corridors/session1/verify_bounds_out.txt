@@ -1,0 +1,23 @@
+chain simulator: 300 random filters, violations: 0
+SSO: 300 random SSO filters; violations: 0; max min(F) seen per n: {2: 2, 3: 3, 4: 4, 5: 3} bound g(n-1)+1: {2: 2, 3: 3, 4: 4, 5: 5}
+SSO family n=2 parts=[1] |Y|=1 |Reach|=2 fooling-set lower bound=2 clique-simulator size=2 g(n-1)+1=2
+SSO family n=3 parts=[2] |Y|=3 |Reach|=3 fooling-set lower bound=3 clique-simulator size=3 g(n-1)+1=3
+SSO family n=4 parts=[3] |Y|=4 |Reach|=4 fooling-set lower bound=4 clique-simulator size=4 g(n-1)+1=4
+SSO family n=5 parts=[2, 2] |Y|=6 |Reach|=9 fooling-set lower bound=5 clique-simulator size=5 g(n-1)+1=5
+SSO family n=6 parts=[3, 2] |Y|=7 |Reach|=12 fooling-set lower bound=7 clique-simulator size=7 g(n-1)+1=7
+SSO family n=7 parts=[3, 3] |Y|=8 |Reach|=16 fooling-set lower bound=10 clique-simulator size=10 g(n-1)+1=10
+SSO family n=8 parts=[3, 2, 2] |Y|=10 |Reach|=20 fooling-set lower bound=13 clique-simulator size=13 g(n-1)+1=13
+SSO family n=9 parts=[3, 3, 2] |Y|=11 |Reach|=27 fooling-set lower bound=None clique-simulator size=19 g(n-1)+1=19
+SSO family n=10 parts=[3, 3, 3] |Y|=12 |Reach|=37 fooling-set lower bound=None clique-simulator size=28 g(n-1)+1=28
+SSO const-alphabet family n=2 parts=[1] |Y|=1 |Reach|=2 fooling lower bound=2 clique-simulator=2 g(n-1)+1=2
+SSO const-alphabet family n=3 parts=[2] |Y|=2 |Reach|=3 fooling lower bound=3 clique-simulator=3 g(n-1)+1=3
+SSO const-alphabet family n=4 parts=[3] |Y|=2 |Reach|=4 fooling lower bound=4 clique-simulator=4 g(n-1)+1=4
+SSO const-alphabet family n=5 parts=[2, 2] |Y|=3 |Reach|=9 fooling lower bound=5 clique-simulator=5 g(n-1)+1=5
+SSO const-alphabet family n=6 parts=[3, 2] |Y|=4 |Reach|=12 fooling lower bound=7 clique-simulator=7 g(n-1)+1=7
+SSO const-alphabet family n=7 parts=[3, 3] |Y|=3 |Reach|=16 fooling lower bound=10 clique-simulator=10 g(n-1)+1=10
+SSO const-alphabet family n=8 parts=[3, 2, 2] |Y|=5 |Reach|=20 fooling lower bound=13 clique-simulator=13 g(n-1)+1=13
+SSO const-alphabet family n=9 parts=[3, 3, 2] |Y|=5 |Reach|=27 fooling lower bound=19 clique-simulator=19 g(n-1)+1=19
+SSO const-alphabet family n=10 parts=[3, 3, 3] |Y|=3 |Reach|=37 fooling lower bound=None clique-simulator=28 g(n-1)+1=28
+SSO const-alphabet family n=11 parts=[3, 3, 2, 2] |Y|=6 |Reach|=47 fooling lower bound=None clique-simulator=37 g(n-1)+1=37
+SSO const-alphabet family n=12 parts=[3, 3, 3, 2] |Y|=5 |Reach|=66 fooling lower bound=None clique-simulator=55 g(n-1)+1=55
+partition lemma checked n=2..30

@@ -1,0 +1,4 @@
+n=2 |V|=11 letters=11 cells=15 kappa=3 no_2_state_sep=True explicit_3_state_DFA_separates=True t=0.0s
+n=3 |V|=15 letters=22 cells=35 kappa=3 no_3_state_sep=True explicit_4_state_DFA_separates=True t=0.0s
+n=4 |V|=19 letters=37 cells=91 kappa=3 no_4_state_sep=True explicit_5_state_DFA_separates=True t=0.1s
+n=5 |V|=23 letters=56 cells=255 kappa=3 no_5_state_sep=True explicit_6_state_DFA_separates=True t=0.8s

@@ -1,0 +1,26 @@
+100 nR 1 |V| 57 k 35 HCT False SAT False family None agree True 9.8s
+101 nR 3 |V| 77 k 35 HCT False SAT False family None agree True 10.7s
+102 nR 1 |V| 57 k 35 HCT True SAT True family (True, 35) agree True 7.9s
+103 nR 3 |V| 77 k 35 HCT True SAT True family (True, 35) agree True 11.2s
+104 nR 1 |V| 57 k 35 HCT False SAT False family None agree True 8.5s
+105 nR 3 |V| 77 k 35 HCT False SAT False family None agree True 9.4s
+106 nR 3 |V| 77 k 35 HCT False SAT False family None agree True 10.5s
+107 nR 1 |V| 57 k 35 HCT True SAT True family (True, 35) agree True 8.4s
+108 nR 1 |V| 57 k 35 HCT False SAT False family None agree True 8.8s
+109 nR 2 |V| 67 k 35 HCT True SAT True family (True, 35) agree True 9.5s
+110 nR 2 |V| 67 k 35 HCT False SAT False family None agree True 9.2s
+111 nR 1 |V| 57 k 35 HCT True SAT True family (True, 35) agree True 8.1s
+112 nR 2 |V| 67 k 35 HCT True SAT True family (True, 35) agree True 10.1s
+113 nR 1 |V| 57 k 35 HCT True SAT True family (True, 35) agree True 9.0s
+114 nR 1 |V| 57 k 35 HCT False SAT False family None agree True 9.1s
+115 nR 2 |V| 67 k 35 HCT True SAT True family (True, 35) agree True 7.5s
+116 nR 3 |V| 77 k 35 HCT False SAT False family None agree True 10.9s
+117 nR 1 |V| 57 k 35 HCT False SAT False family None agree True 7.7s
+118 nR 3 |V| 77 k 35 HCT True SAT True family (True, 35) agree True 12.9s
+119 nR 2 |V| 67 k 35 HCT True SAT True family (True, 35) agree True 11.7s
+120 nR 3 |V| 77 k 35 HCT False SAT False family None agree True 14.4s
+121 nR 1 |V| 57 k 35 HCT False SAT False family None agree True 11.1s
+122 nR 3 |V| 77 k 35 HCT True SAT True family (True, 35) agree True 12.1s
+123 nR 1 |V| 57 k 35 HCT False SAT False family None agree True 12.0s
+124 nR 2 |V| 67 k 35 HCT False SAT False family None agree True 10.7s
+{(False, True): 14, (True, True): 11}

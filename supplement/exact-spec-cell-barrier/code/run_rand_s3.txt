@@ -1,0 +1,18 @@
+strict (2, 2.0, 3) cells 11 |R| 12
+strict (2, 2.0, 3) cells 12 |R| 12
+strict (2, 2.0, 3) cells 21 |R| 15
+strict (2, 2.0, 3) cells 13 |R| 14
+strict (2, 2.0, 3) cells 9 |R| 8
+strict (2, 2.0, 3) cells 11 |R| 11
+strict (2, 2.0, 3) cells 32 |R| 20
+strict (2, 2.0, 3) cells 14 |R| 11
+strict (2, 2.0, 3) cells 12 |R| 12
+strict (2, 2.0, 3) cells 9 |R| 9
+strict (2, 2.0, 3) cells 13 |R| 11
+strict (2, 2.0, 3) cells 11 |R| 10
+strict (2, 2.0, 3) cells 22 |R| 16
+strict (2, 2.0, 3) cells 9 |R| 9
+strict (2, 2.0, 3) cells 9 |R| 10
+instances 200 tries 3594
+(kappa, minsep) histogram: {(1, 1): 130, (2, 2): 55, (2, 3): 15}
+all checks passed: kappa == MIS-cover number (Helly), kappa_f <= kappa <= minsep

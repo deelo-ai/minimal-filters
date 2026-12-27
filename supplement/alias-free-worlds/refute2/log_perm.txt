@@ -1,0 +1,1 @@
+mode=perm seed=2 tested=239 skipped=1 mismatches=0 maxorbit=2520

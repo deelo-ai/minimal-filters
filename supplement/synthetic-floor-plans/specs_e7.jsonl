@@ -1,0 +1,66 @@
+{"kind": "filter", "map": "office", "actions": "crash", "sensor": "none", "task": "room"}
+{"kind": "filter", "map": "office", "actions": "crash", "sensor": "zone", "task": "room"}
+{"kind": "filter", "map": "office", "actions": "step", "sensor": "none", "task": "room"}
+{"kind": "filter", "map": "office", "actions": "step", "sensor": "zone", "task": "room"}
+{"kind": "filter", "map": "office", "actions": "both", "sensor": "none", "task": "room"}
+{"kind": "filter", "map": "office", "actions": "both", "sensor": "zone", "task": "room"}
+{"kind": "filter", "map": "warehouse", "actions": "crash", "sensor": "none", "task": "room"}
+{"kind": "filter", "map": "warehouse", "actions": "crash", "sensor": "zone", "task": "room"}
+{"kind": "filter", "map": "warehouse", "actions": "step", "sensor": "none", "task": "room"}
+{"kind": "filter", "map": "warehouse", "actions": "step", "sensor": "zone", "task": "room"}
+{"kind": "filter", "map": "warehouse", "actions": "both", "sensor": "none", "task": "room"}
+{"kind": "filter", "map": "warehouse", "actions": "both", "sensor": "zone", "task": "room"}
+{"kind": "filter", "map": "hospital", "actions": "crash", "sensor": "none", "task": "room"}
+{"kind": "filter", "map": "hospital", "actions": "crash", "sensor": "zone", "task": "room"}
+{"kind": "filter", "map": "hospital", "actions": "step", "sensor": "none", "task": "room"}
+{"kind": "filter", "map": "hospital", "actions": "step", "sensor": "zone", "task": "room"}
+{"kind": "filter", "map": "hospital", "actions": "both", "sensor": "none", "task": "room"}
+{"kind": "filter", "map": "hospital", "actions": "both", "sensor": "zone", "task": "room"}
+{"kind": "filter", "corridor": 6, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 6, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 6, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 6, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 6, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 6, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 8, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 8, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 8, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 8, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 8, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 8, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 10, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 10, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 10, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 10, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 10, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 10, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 12, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 12, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 12, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 12, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 12, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 12, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 16, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 16, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 16, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 16, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 16, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 16, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 20, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 20, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 20, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 20, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 20, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 20, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 24, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 24, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 24, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 24, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 24, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 24, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 32, "cseed": 0, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 32, "cseed": 0, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 32, "cseed": 1, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 32, "cseed": 1, "actions": "both", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 32, "cseed": 2, "actions": "step", "sensor": "zone", "task": "cell"}
+{"kind": "filter", "corridor": 32, "cseed": 2, "actions": "both", "sensor": "zone", "task": "cell"}

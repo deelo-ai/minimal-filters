@@ -1,0 +1,17 @@
+seed 400 l 2 T 2 nodes 189 k 35 HCT True SAT@k True 37.8 SAT@k-1 False 32.7 OK
+seed 401 l 2 T 2 nodes 208 k 35 HCT False SAT@k False 45.8 SAT@k-1 False 31.3 SAT@k+1 True OK
+seed 402 l 2 T 2 nodes 185 k 35 HCT True SAT@k True 20.6 SAT@k-1 False 15.6 OK
+seed 403 l 2 T 2 nodes 187 k 35 HCT True SAT@k True 11.9 SAT@k-1 False 12.0 OK
+seed 404 l 2 T 2 nodes 197 k 35 HCT True SAT@k True 9.4 SAT@k-1 False 7.3 OK
+seed 405 l 2 T 2 nodes 185 k 35 HCT True SAT@k True 11.0 SAT@k-1 False 11.7 OK
+seed 406 l 2 T 2 nodes 193 k 35 HCT True SAT@k True 10.0 SAT@k-1 False 7.8 OK
+seed 407 l 2 T 2 nodes 199 k 35 HCT True SAT@k True 9.5 SAT@k-1 False 8.5 OK
+seed 408 l 2 T 2 nodes 185 k 35 HCT True SAT@k True 11.9 SAT@k-1 False 8.4 OK
+seed 409 l 2 T 2 nodes 203 k 35 HCT False SAT@k False 9.7 SAT@k-1 False 9.5 SAT@k+1 False OK
+seed 410 l 2 T 2 nodes 201 k 35 HCT False SAT@k False 9.5 SAT@k-1 False 8.4 SAT@k+1 False OK
+seed 411 l 2 T 2 nodes 193 k 35 HCT True SAT@k True 11.3 SAT@k-1 False 11.2 OK
+seed 412 l 2 T 2 nodes 201 k 35 HCT False SAT@k False 8.3 SAT@k-1 False 7.5 SAT@k+1 False OK
+seed 413 l 2 T 2 nodes 207 k 35 HCT False SAT@k False 6.1 SAT@k-1 False 5.0 SAT@k+1 False OK
+seed 414 l 2 T 2 nodes 181 k 35 HCT True SAT@k True 7.4 SAT@k-1 False 7.0 OK
+seed 415 l 2 T 2 nodes 203 k 35 HCT True SAT@k True 6.5 SAT@k-1 False 7.8 OK
+seed 416 l 2 T 2 nodes 181 k 35 HCT True SAT@k True 6.4 SAT@k-1 False 5.1 OK

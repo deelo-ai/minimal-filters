@@ -1,0 +1,12 @@
+== all:succinct+AND+all:OBDD+AND+all:complexity
+<id>https://arxiv.org/api/4tVCd3x/DiwRiqGB4eKsDjow0gs</id>	<title>arXiv Query: search_query=all:succinct AND all:OBDD AND all:complexity&amp;id_list=&amp;start=0&amp;max_results=8</title>
+<id>http://arxiv.org/abs/2604.05537v1</id>	<title>A canonical generalization of OBDD</title>
+<id>http://arxiv.org/abs/1802.04544v1</id>	<title>On the Relative Succinctness of Sentential Decision Diagrams</title>
+<id>http://arxiv.org/abs/2605.12378v3</id>	<title>Proof Systems Based on Structured Circuits</title>
+<id>http://arxiv.org/abs/2609.21842v1</id>	<title>Restructuring Tree Decision Diagrams</title>
+<id>http://arxiv.org/abs/2611.10842v2</id>	<title>Factor Rank: A Canonical Algebraic Generalization of Tree Decision Diagrams</title>
+<id>http://arxiv.org/abs/2311.10040v3</id>	<title>A characterization of efficiently compilable constraint languages</title>
+== all:separating+AND+all:automaton+AND+all:unambiguous+AND+all:minimal
+== ti:%22don%27t+care%22+AND+abs:automata
+<id>https://arxiv.org/api/8ZDciHEU+a40fR/OXlK2mJPZhGA</id>	<title>arXiv Query: search_query=ti:"don't care" AND abs:automata&amp;id_list=&amp;start=0&amp;max_results=8</title>
+<id>http://arxiv.org/abs/2211.08787v6</id>	<title>On Minimization and Learning of Deterministic $ω$-Automata in the Presence of Don't Care Words</title>

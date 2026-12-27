@@ -1,0 +1,64 @@
+== all:%22orientation-preserving%22+AND+all:%22partial%22+AND+all:injective+AND+all:rank
+http://arxiv.org/abs/2401.02185v1 On semigroups of orientation-preserving partial permutations with restricted range
+== abs:POPI
+http://arxiv.org/abs/2401.02185v1 On semigroups of orientation-preserving partial permutations with restricted range
+http://arxiv.org/abs/2510.17881v4 POPI: Personalizing LLMs via Optimized Natural Language Preference Inference
+http://arxiv.org/abs/2612.27099v1 Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations
+http://arxiv.org/abs/0901.2879v1 Downsizing among disk galaxies and the role of the environment
+http://arxiv.org/abs/astro-ph/9504048v1 COSMIC LITHIUM: GOING UP OR COMING DOWN ?
+http://arxiv.org/abs/1802.07473v1 Merger of multiple accreting black holes concordant with gravitational wave events
+http://arxiv.org/abs/1908.06194v1 Conv2Warp: An unsupervised deformable image registration with continuous convolution and warping
+http://arxiv.org/abs/2611.06085v1 GeoBiaset: A Counterfactual Benchmark for Demographic Bias in World-Level Geolocalization
+http://arxiv.org/abs/0906.2876v3 Signatures of intrinsic Li depletion and Li-Na anti-correlation in the metal-poor globular cluster NGC6397
+== all:%22combinatorial+filters%22
+http://arxiv.org/abs/2002.07153v4 Cover Combinatorial Filters and their Minimization Problem (Extended Version)
+http://arxiv.org/abs/2107.07111v2 On nondeterminism in combinatorial filters
+http://arxiv.org/abs/2011.03471v1 Accelerating combinatorial filter reduction through constraints
+http://arxiv.org/abs/2209.04567v2 A general class of combinatorial filters that can be minimized efficiently
+http://arxiv.org/abs/2309.06664v4 A fixed-parameter tractable algorithm for combinatorial filter reduction
+http://arxiv.org/abs/2204.00184v1 Nondeterminism subject to output commitment in combinatorial filters
+http://arxiv.org/abs/1703.00812v1 Improper Filter Reduction
+http://arxiv.org/abs/1807.08856v1 Toward a language-theoretic foundation for planning and filtering
+http://arxiv.org/abs/2601.17570v1 Quantum-Inspired Episode Selection for Monte Carlo Reinforcement Learning via QUBO Optimization
+== all:%22filter+minimization%22
+http://arxiv.org/abs/2107.07111v2 On nondeterminism in combinatorial filters
+http://arxiv.org/abs/2002.07153v4 Cover Combinatorial Filters and their Minimization Problem (Extended Version)
+http://arxiv.org/abs/2207.07872v1 NeFSAC: Neurally Filtered Minimal Samples
+http://arxiv.org/abs/1307.1262v1 Minimal R_1, minimal regular and minimal presober topologies
+http://arxiv.org/abs/1812.11511v1 $n$-normal residuated lattices
+http://arxiv.org/abs/2608.13507v1 Safety-Critical Control for Quadrotor UAVs via Decentralized Navigation Functions
+http://arxiv.org/abs/0707.3704v3 A Cartan-Eilenberg approach to Homotopical Algebra
+http://arxiv.org/abs/1310.6046v1 PyGFit: A Tool for Extracting PSF Matched Photometry
+http://arxiv.org/abs/2410.02001v2 Conditional Optimal Filter Selection for Multispectral Object Classification
+http://arxiv.org/abs/2509.19597v1 From Space to Time: Enabling Adaptive Safety with Learned Value Functions via Disturbance Recasting
+http://arxiv.org/abs/2611.21036v1 Non-Myopic Safety Filtering with Learned Intervention Cost-to-Go
+http://arxiv.org/abs/2501.02620v2 Back to Base: Towards Hands-Off Learning via Safe Resets with Reach-Avoid Safety Filters
+http://arxiv.org/abs/2409.09883v2 Robots that Suggest Safe Alternatives
+http://arxiv.org/abs/1701.02928v2 Robust Guaranteed-Cost Adaptive Quantum Phase Estimation
+http://arxiv.org/abs/2603.10065v2 The Epistemic Support-Point Filter: Jaynesian Maximum Entropy Meets Popperian Falsification
+http://arxiv.org/abs/2406.03583v2 Towards robust radiomics and radiogenomics predictive models for brain tumor characterization
+http://arxiv.org/abs/2605.25546v1 Safety-Critical Whole-Body Control for Humanoid Robots via Input-to-State Safe Control Barrier Functions
+== all:%22nondeterministic+filter%22+AND+all:deterministic
+http://arxiv.org/abs/2107.07111v2 On nondeterminism in combinatorial filters
+== all:%22output+simulating%22
+http://arxiv.org/abs/1203.1740v3 An Input-Output Simulation Approach to Controlling Multi-AffineSystems for Linear Temporal Logic Specifications
+http://arxiv.org/abs/1711.07529v1 Dissipativity of system abstractions obtained using approximate input-output simulation
+http://arxiv.org/abs/1305.3010v1 Light output simulation of LYSO single crystal
+http://arxiv.org/abs/2609.40094v1 Accelerating Quantum Dense-Output Simulation through Locality
+http://arxiv.org/abs/2611.06731v1 Template Gap Reconstruction for Shell Output Simulation with Small Language Models
+http://arxiv.org/abs/2501.14946v1 Modernizing full posterior inference for surrogate modeling of categorical-output simulation experiments
+http://arxiv.org/abs/2111.03535v1 Multivariable Super-Twisting Algorithm for Systems with Uncertain Input Matrix and Perturbations
+http://arxiv.org/abs/1506.04489v2 Multivariate emulation of computer simulators: model selection and diagnostics with application to a humanitarian relief model
+http://arxiv.org/abs/2102.00391v4 Multi-output calibration of a honeycomb seal via on-site surrogates
+http://arxiv.org/abs/2505.21648v1 Design and Analysis of a Grid-connected DC Fast Charging Station for Dhaka-Chittagong Highway
+http://arxiv.org/abs/2410.00116v4 Bayesian Calibration for Prediction in a Multi-Output Transposition Context
+http://arxiv.org/abs/2102.08680v1 Performance Dependency of LSTM and NAR Beamformers With Respect to Sensor Array Properties in V2I Scenario
+http://arxiv.org/abs/1910.03632v6 Distilling Importance Sampling for Likelihood Free Inference
+http://arxiv.org/abs/2103.13321v1 Network Reconfiguration Impact on Renewable Energy System and Energy Storage System in Day-Ahead Scheduling
+http://arxiv.org/abs/2608.00287v1 Multi-output Orthogonal Gaussian Processes for Noisy Simulator Outputs
+http://arxiv.org/abs/1609.07714v1 Inference for spatial processes using imperfect data from measurements and numerical simulations
+http://arxiv.org/abs/2102.09437v2 hesim: Health Economic Simulation Modeling and Decision Analysis
+http://arxiv.org/abs/2610.09931v4 Sufficient quantum provenance: retained fields and certified recording precision
+http://arxiv.org/abs/1912.10772v1 Self-ordering and cavity cooling using a train of ultrashort pulses
+http://arxiv.org/abs/2404.17063v1 WheelPose: Data Synthesis Techniques to Improve Pose Estimation Performance on Wheelchair Users
+== all:%22determinization%22+AND+all:%22set-valued+output%22

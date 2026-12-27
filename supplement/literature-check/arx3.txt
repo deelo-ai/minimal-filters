@@ -1,0 +1,13 @@
+###  au:Fernau AND au:Krebs
+1611.03739v3 | Diminishable Parameterized Problems and Strict Polynomial Kernelization | Henning Fernau, Till Fluschnik, Danny Hermelin, Andreas Krebs
+###  au:Fernau AND abs:consistency AND abs:DFA
+###  au:Fernau AND au:Heggernes
+###  abs:"DFA consistency"
+1710.09208v2 | Minimal Synthesis of String To String Functions From Examples | Jad Hamza, Viktor Kunčak
+2602.01355v2 | Aggregation Queries over Unstructured Text: Benchmark and Agentic Method | Haojia Zhu, Qinyuan Xu, Haoyu Li, Yuxi Liu
+2604.13479v2 | Learning Class Difficulty via Dynamic Focal Attention for Histopathology Segmentation | Lakmali Nadeesha Kumari Rathukohe Mudiyanselage, Sen-Ching Samson Cheung
+2604.24302v2 | Differentiable Faithfulness Alignment for Cross-Model Circuit Transfer | Shun Shao, Binxu Wang, Shay B. Cohen, Anna Korhonen
+2402.02627v1 | Stability Analysis of Various Symbolic Rule Extraction Methods from Recurrent Neural Network | Neisarg Dave, Daniel Kifer, C. Lee Giles, Ankur Mali
+###  abs:"limited nondeterminism" AND abs:automata
+2504.13784v2 | The complexity of reachability problems in strongly connected finite automata | Stefan Kiefer, Andrew Ryzhikov
+###  abs:"succinct" AND abs:"NEXP" AND abs:"approximat"

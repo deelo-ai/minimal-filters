@@ -1,0 +1,18 @@
+<workdir>/deep/param/lean/Param.lean:49:13: warning: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<workdir>/deep/param/lean/Param.lean:82:52: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<workdir>/deep/param/lean/Param.lean:183:12: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Pfdm.pfdmDec_iff_completeSim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.pfdmDec_iff_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.pfdmDec_pad_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pfdm.claimA' depends on axioms: [propext, Classical.choice, Quot.sound]

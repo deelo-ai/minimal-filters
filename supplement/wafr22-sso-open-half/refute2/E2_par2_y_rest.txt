@@ -1,0 +1,7 @@
+par2 univ True rest y spec n 28 L 24 rigid 12
+ k 13 False it 2 9s
+ k 14 False it 2 24s
+ k 15 False it 2 43s
+ k 16 False it 2 62s
+ k 17 False it 2 85s
+ k 18 False it 4 222s

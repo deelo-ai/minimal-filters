@@ -1,0 +1,101 @@
+fam=['*1', '01', '1*', '10'] h=2 T=7 |D|=71 (trie-part 14, P=57) D_ok=True pairs=607 chi=14 chi==hT:True
+fam=['**', '*1', '1*', '10', '11'] h=2 T=7 |D|=71 (trie-part 14, P=57) D_ok=True pairs=693 chi=14 chi==hT:True
+fam=['10'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=156 chi=7 chi==hT:True
+fam=['*0', '*1', '0*', '00', '01', '1*'] h=3 T=7 |D|=91 (trie-part 21, P=70) D_ok=True pairs=971 chi=21 chi==hT:True
+fam=['*0', '00', '01'] h=2 T=7 |D|=71 (trie-part 14, P=57) D_ok=True pairs=693 chi=14 chi==hT:True
+fam=['*0', '*1', '0*', '00', '01'] h=2 T=7 |D|=76 (trie-part 14, P=62) D_ok=True pairs=791 chi=14 chi==hT:True
+fam=['1*'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=147 chi=7 chi==hT:True
+fam=['*0', '*1', '0*', '00', '1*', '11'] h=2 T=7 |D|=79 (trie-part 14, P=65) D_ok=True pairs=801 chi=14 chi==hT:True
+fam=['0*'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=147 chi=7 chi==hT:True
+fam=['**', '*0', '*1', '0*', '00', '01'] h=2 T=7 |D|=75 (trie-part 14, P=61) D_ok=True pairs=772 chi=14 chi==hT:True
+fam=['**', '*0', '*1', '0*', '00'] h=2 T=7 |D|=71 (trie-part 14, P=57) D_ok=True pairs=609 chi=14 chi==hT:True
+fam=['0*', '00', '01', '1*'] h=3 T=7 |D|=83 (trie-part 21, P=62) D_ok=True pairs=777 chi=21 chi==hT:True
+fam=['*0', '*1', '00', '10'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=873 chi=21 chi==hT:True
+fam=['00', '01'] h=2 T=7 |D|=64 (trie-part 14, P=50) D_ok=True pairs=425 chi=14 chi==hT:True
+fam=['*1', '01'] h=1 T=7 |D|=47 (trie-part 7, P=40) D_ok=True pairs=243 chi=7 chi==hT:True
+fam=['**', '*0', '0*', '00', '1*', '11'] h=2 T=7 |D|=74 (trie-part 14, P=60) D_ok=True pairs=694 chi=14 chi==hT:True
+fam=['*1'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=147 chi=7 chi==hT:True
+fam=['**', '*0', '0*'] h=1 T=7 |D|=51 (trie-part 7, P=44) D_ok=True pairs=331 chi=7 chi==hT:True
+fam=['00'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=156 chi=7 chi==hT:True
+fam=['*0', '0*', '00', '01', '1*', '10'] h=3 T=7 |D|=89 (trie-part 21, P=68) D_ok=True pairs=969 chi=21 chi==hT:True
+fam=['**', '*1', '0*', '01', '10'] h=2 T=7 |D|=71 (trie-part 14, P=57) D_ok=True pairs=607 chi=14 chi==hT:True
+fam=['**', '*0', '*1', '0*', '00', '10'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=798 chi=21 chi==hT:True
+fam=['**', '*0', '*1', '0*', '10'] h=2 T=7 |D|=73 (trie-part 14, P=59) D_ok=True pairs=618 chi=14 chi==hT:True
+fam=['**', '*0', '00', '10', '11'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=882 chi=21 chi==hT:True
+fam=['**', '0*'] h=1 T=7 |D|=47 (trie-part 7, P=40) D_ok=True pairs=234 chi=7 chi==hT:True
+fam=['00', '10'] h=2 T=7 |D|=63 (trie-part 14, P=49) D_ok=True pairs=424 chi=14 chi==hT:True
+fam=['*1', '10'] h=2 T=7 |D|=65 (trie-part 14, P=51) D_ok=True pairs=424 chi=14 chi==hT:True
+fam=['10'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=156 chi=7 chi==hT:True
+fam=['**', '*1', '0*', '00', '01'] h=2 T=7 |D|=71 (trie-part 14, P=57) D_ok=True pairs=693 chi=14 chi==hT:True
+fam=['*1', '01', '1*', '11'] h=2 T=7 |D|=69 (trie-part 14, P=55) D_ok=True pairs=607 chi=14 chi==hT:True
+fam=['**', '*1', '0*', '1*', '10', '11'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=873 chi=21 chi==hT:True
+fam=['0*'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=147 chi=7 chi==hT:True
+fam=['**', '*0', '0*', '01', '11'] h=3 T=7 |D|=81 (trie-part 21, P=60) D_ok=True pairs=784 chi=21 chi==hT:True
+fam=['00', '01', '1*', '11'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=873 chi=21 chi==hT:True
+fam=['**', '*1', '0*', '1*', '10'] h=2 T=7 |D|=71 (trie-part 14, P=57) D_ok=True pairs=607 chi=14 chi==hT:True
+fam=['*0', '0*', '11'] h=2 T=7 |D|=68 (trie-part 14, P=54) D_ok=True pairs=520 chi=14 chi==hT:True
+fam=['*0', '01', '1*', '10'] h=2 T=7 |D|=71 (trie-part 14, P=57) D_ok=True pairs=616 chi=14 chi==hT:True
+fam=['*0', '10', '11'] h=2 T=7 |D|=71 (trie-part 14, P=57) D_ok=True pairs=693 chi=14 chi==hT:True
+fam=['**', '01', '10', '11'] h=3 T=7 |D|=83 (trie-part 21, P=62) D_ok=True pairs=786 chi=21 chi==hT:True
+fam=['**', '*0', '*1', '01', '10'] h=2 T=7 |D|=73 (trie-part 14, P=59) D_ok=True pairs=627 chi=14 chi==hT:True
+fam=['*1', '01', '10'] h=2 T=7 |D|=68 (trie-part 14, P=54) D_ok=True pairs=520 chi=14 chi==hT:True
+fam=['*0', '00', '1*', '11'] h=2 T=7 |D|=71 (trie-part 14, P=57) D_ok=True pairs=607 chi=14 chi==hT:True
+fam=['**', '*0', '00', '01', '1*', '10'] h=3 T=7 |D|=89 (trie-part 21, P=68) D_ok=True pairs=1044 chi=21 chi==hT:True
+fam=['**', '01', '1*', '11'] h=2 T=7 |D|=66 (trie-part 14, P=52) D_ok=True pairs=520 chi=14 chi==hT:True
+fam=['00', '01', '10', '11'] h=4 T=7 |D|=109 (trie-part 28, P=81) D_ok=True pairs=1465 chi=28 chi==hT:True
+fam=['*0', '0*', '00', '1*', '11'] h=2 T=7 |D|=74 (trie-part 14, P=60) D_ok=True pairs=703 chi=14 chi==hT:True
+fam=['*0', '0*', '00', '01', '11'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=882 chi=21 chi==hT:True
+fam=['**'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=138 chi=7 chi==hT:True
+fam=['*0', '00', '01', '1*', '10'] h=3 T=7 |D|=89 (trie-part 21, P=68) D_ok=True pairs=969 chi=21 chi==hT:True
+fam=['0*', '00', '1*', '10', '11'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=873 chi=21 chi==hT:True
+fam=['*0', '0*', '00', '01', '10'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=957 chi=21 chi==hT:True
+fam=['*1', '00', '01', '1*'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=873 chi=21 chi==hT:True
+fam=['01', '10', '11'] h=3 T=7 |D|=83 (trie-part 21, P=62) D_ok=True pairs=786 chi=21 chi==hT:True
+fam=['**'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=138 chi=7 chi==hT:True
+fam=['*1', '1*', '11'] h=1 T=7 |D|=54 (trie-part 7, P=47) D_ok=True pairs=427 chi=7 chi==hT:True
+fam=['**', '01'] h=1 T=7 |D|=47 (trie-part 7, P=40) D_ok=True pairs=243 chi=7 chi==hT:True
+fam=['*0', '01', '1*'] h=2 T=7 |D|=68 (trie-part 14, P=54) D_ok=True pairs=520 chi=14 chi==hT:True
+fam=['0*', '00', '01', '11'] h=3 T=7 |D|=83 (trie-part 21, P=62) D_ok=True pairs=786 chi=21 chi==hT:True
+fam=['00'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=156 chi=7 chi==hT:True
+fam=['0*', '1*', '11'] h=2 T=7 |D|=68 (trie-part 14, P=54) D_ok=True pairs=511 chi=14 chi==hT:True
+fam=['10'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=156 chi=7 chi==hT:True
+fam=['*0'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=147 chi=7 chi==hT:True
+fam=['**', '0*', '00', '01', '1*', '11'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=873 chi=21 chi==hT:True
+fam=['*0', '*1', '0*'] h=2 T=7 |D|=68 (trie-part 14, P=54) D_ok=True pairs=513 chi=14 chi==hT:True
+fam=['*0', '*1', '0*', '1*', '11'] h=2 T=7 |D|=76 (trie-part 14, P=62) D_ok=True pairs=705 chi=14 chi==hT:True
+fam=['*1', '0*', '00', '01', '11'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=957 chi=21 chi==hT:True
+fam=['*0', '0*', '00', '1*', '10'] h=2 T=7 |D|=75 (trie-part 14, P=61) D_ok=True pairs=865 chi=14 chi==hT:True
+fam=['**', '*0', '11'] h=2 T=7 |D|=65 (trie-part 14, P=51) D_ok=True pairs=424 chi=14 chi==hT:True
+fam=['**', '00', '11'] h=2 T=7 |D|=65 (trie-part 14, P=51) D_ok=True pairs=433 chi=14 chi==hT:True
+fam=['11'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=156 chi=7 chi==hT:True
+fam=['**', '0*', '1*', '10', '11'] h=3 T=7 |D|=83 (trie-part 21, P=62) D_ok=True pairs=777 chi=21 chi==hT:True
+fam=['*1', '0*', '00', '01', '1*', '10'] h=3 T=7 |D|=89 (trie-part 21, P=68) D_ok=True pairs=969 chi=21 chi==hT:True
+fam=['*0', '*1', '00', '01', '1*'] h=3 T=7 |D|=91 (trie-part 21, P=70) D_ok=True pairs=953 chi=21 chi==hT:True
+fam=['00', '11'] h=2 T=7 |D|=65 (trie-part 14, P=51) D_ok=True pairs=433 chi=14 chi==hT:True
+fam=['**', '00', '01', '1*', '10'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=873 chi=21 chi==hT:True
+fam=['*0', '*1', '00', '01', '1*', '11'] h=3 T=7 |D|=94 (trie-part 21, P=73) D_ok=True pairs=1049 chi=21 chi==hT:True
+fam=['**', '*0', '*1', '00', '1*', '11'] h=2 T=7 |D|=76 (trie-part 14, P=62) D_ok=True pairs=714 chi=14 chi==hT:True
+fam=['0*', '00', '01', '1*', '10', '11'] h=4 T=7 |D|=109 (trie-part 28, P=81) D_ok=True pairs=1465 chi=28 chi==hT:True
+fam=['*0', '00', '01', '11'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=882 chi=21 chi==hT:True
+fam=['*0', '*1', '0*', '01', '10'] h=2 T=7 |D|=76 (trie-part 14, P=62) D_ok=True pairs=714 chi=14 chi==hT:True
+fam=['01', '1*'] h=2 T=7 |D|=65 (trie-part 14, P=51) D_ok=True pairs=424 chi=14 chi==hT:True
+fam=['**', '*0', '*1', '0*', '1*'] h=2 T=7 |D|=73 (trie-part 14, P=59) D_ok=True pairs=609 chi=14 chi==hT:True
+fam=['0*', '11'] h=2 T=7 |D|=65 (trie-part 14, P=51) D_ok=True pairs=424 chi=14 chi==hT:True
+fam=['**', '*1', '1*'] h=1 T=7 |D|=51 (trie-part 7, P=44) D_ok=True pairs=331 chi=7 chi==hT:True
+fam=['10'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=156 chi=7 chi==hT:True
+fam=['*0', '0*', '00', '1*', '10'] h=2 T=7 |D|=75 (trie-part 14, P=61) D_ok=True pairs=865 chi=14 chi==hT:True
+fam=['11'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=156 chi=7 chi==hT:True
+fam=['0*', '01', '10'] h=2 T=7 |D|=68 (trie-part 14, P=54) D_ok=True pairs=520 chi=14 chi==hT:True
+fam=['**', '*1', '0*'] h=1 T=7 |D|=51 (trie-part 7, P=44) D_ok=True pairs=331 chi=7 chi==hT:True
+fam=['**', '*0', '*1', '00', '1*'] h=2 T=7 |D|=73 (trie-part 14, P=59) D_ok=True pairs=618 chi=14 chi==hT:True
+fam=['**', '*1', '00', '01', '1*'] h=3 T=7 |D|=86 (trie-part 21, P=65) D_ok=True pairs=873 chi=21 chi==hT:True
+fam=['1*', '11'] h=1 T=7 |D|=47 (trie-part 7, P=40) D_ok=True pairs=243 chi=7 chi==hT:True
+fam=['0*', '01'] h=1 T=7 |D|=47 (trie-part 7, P=40) D_ok=True pairs=243 chi=7 chi==hT:True
+fam=['0*', '01', '1*'] h=2 T=7 |D|=68 (trie-part 14, P=54) D_ok=True pairs=511 chi=14 chi==hT:True
+fam=['0*'] h=1 T=7 |D|=44 (trie-part 7, P=37) D_ok=True pairs=147 chi=7 chi==hT:True
+fam=['**', '*1', '0*', '01', '10', '11'] h=3 T=7 |D|=89 (trie-part 21, P=68) D_ok=True pairs=960 chi=21 chi==hT:True
+fam=['01', '11'] h=2 T=7 |D|=63 (trie-part 14, P=49) D_ok=True pairs=424 chi=14 chi==hT:True
+fam=['**', '*0', '10'] h=1 T=7 |D|=51 (trie-part 7, P=44) D_ok=True pairs=340 chi=7 chi==hT:True
+fam=['**', '*1', '0*'] h=1 T=7 |D|=51 (trie-part 7, P=44) D_ok=True pairs=331 chi=7 chi==hT:True
+fam=['*0', '0*', '00', '11'] h=2 T=7 |D|=71 (trie-part 14, P=57) D_ok=True pairs=616 chi=14 chi==hT:True
+SUMMARY seed=41 N=100 m=2 n=2 bad=0

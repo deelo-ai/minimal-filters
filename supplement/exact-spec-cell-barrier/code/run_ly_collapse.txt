@@ -1,0 +1,10 @@
+trial 6: LC value 3/4 (NO), |U|+|W| = 4, h = 4
+trial 11: LC value 3/4 (NO), |U|+|W| = 4, h = 4
+trial 16: LC value 3/4 (NO), |U|+|W| = 4, h = 4
+trial 17: LC value 3/4 (NO), |U|+|W| = 4, h = 4
+trial 25: LC value 3/4 (NO), |U|+|W| = 4, h = 4
+trial 32: LC value 3/4 (NO), |U|+|W| = 4, h = 4
+trial 1: LC value 8/9 (NO), |U|+|W| = 6, h = 6
+trial 2: LC value 8/9 (NO), |U|+|W| = 6, h = 6
+trial 3: LC value 8/9 (NO), |U|+|W| = 6, h = 6
+trial 4: LC value 7/9 (NO), |U|+|W| = 6, h = 6

@@ -1,0 +1,30 @@
+== all:%22consistent%20DFA%22
+<title>arXiv Query: search_query=all:"consistent DFA"&amp;id_list=&amp;start=0&amp;max_results=15</title>
+<id>http://arxiv.org/abs/2207.13509v3</id>
+<title>Understanding density driven errors for reaction barrier heights</title>
+== all:%22separating%20DFA%22
+<title>arXiv Query: search_query=all:"separating DFA"&amp;id_list=&amp;start=0&amp;max_results=15</title>
+<id>http://arxiv.org/abs/2405.18871v1</id>
+<title>DFAMiner: Mining minimal separating DFAs from labelled samples</title>
+<id>http://arxiv.org/abs/2605.15294v1</id>
+<title>An $L^{\#}$ Based Algorithm for Active Learning of Minimal Separating Automata</title>
+<id>http://arxiv.org/abs/2411.08815v2</id>
+<title>Learning real-time one-counter automata using polynomially many queries</title>
+<id>http://arxiv.org/abs/1706.07982v2</id>
+<title>The nature of three-body interactions in DFT: exchange and polarization effects</title>
+== abs:%22minimal%20separating%22%20AND%20abs:automat*
+<title>arXiv Query: search_query=abs:"minimal separating" AND abs:automat*&amp;id_list=&amp;start=0&amp;max_results=15</title>
+<id>http://arxiv.org/abs/2405.18871v1</id>
+<title>DFAMiner: Mining minimal separating DFAs from labelled samples</title>
+<id>http://arxiv.org/abs/2411.08815v2</id>
+<title>Learning real-time one-counter automata using polynomially many queries</title>
+<id>http://arxiv.org/abs/2009.13349v2</id>
+<title>A Large Scale Benchmark and an Inclusion-Based Algorithm for Continuous Collision Detection</title>
+== all:%22DFA%20identification%22
+<title>arXiv Query: search_query=all:"DFA identification"&amp;id_list=&amp;start=0&amp;max_results=15</title>
+<id>http://arxiv.org/abs/1602.05028v2</id>
+<title>Symmetry Breaking Predicates for SAT-based DFA Identification</title>
+== abs:%22succinct%22%20AND%20abs:inapproximab*%20AND%20abs:NEXP
+<title>arXiv Query: search_query=abs:"succinct" AND abs:inapproximab* AND abs:NEXP&amp;id_list=&amp;start=0&amp;max_results=15</title>
+== abs:%22pitt%22%20AND%20abs:warmuth
+<title>arXiv Query: search_query=abs:"pitt" AND abs:warmuth&amp;id_list=&amp;start=0&amp;max_results=15</title>

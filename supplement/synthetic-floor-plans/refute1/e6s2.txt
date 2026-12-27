@@ -1,0 +1,5 @@
+{"kind": "bsp", "rooms": 12, "seed": 2, "types": 3, "loops": 0.3, "oneway": 0.0, "sensing": "type", "task": "room"}
+{"kind": "bsp", "rooms": 12, "seed": 2, "types": 3, "loops": 0.3, "oneway": 0.25, "sensing": "type", "task": "room"}
+{"kind": "bsp", "rooms": 12, "seed": 2, "types": 3, "loops": 0.3, "oneway": 0.5, "sensing": "type", "task": "room"}
+{"kind": "bsp", "rooms": 12, "seed": 2, "types": 3, "loops": 0.3, "oneway": 0.75, "sensing": "type", "task": "room"}
+{"kind": "bsp", "rooms": 12, "seed": 2, "types": 3, "loops": 0.3, "oneway": 1.0, "sensing": "type", "task": "room"}

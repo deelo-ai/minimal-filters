@@ -1,0 +1,61 @@
+fam=['*01'] h=1 #eps=2 n=7 T=255 P*=195 P_dir=83 P_und=142 item_ok=True par_ok=True 
+fam=['**0', '*0*', '*11', '0**', '0*1', '1*1'] h=3 #eps=7 n=9 T=1023 P*=719 P_dir=144 P_und=221 item_ok=True par_ok=True 
+fam=['*1*', '*10', '00*'] h=2 #eps=4 n=7 T=255 P*=243 P_dir=102 P_und=163 item_ok=True par_ok=True 
+fam=['*10', '100', '11*', '110'] h=2 #eps=6 n=8 T=511 P*=449 P_dir=124 P_und=191 item_ok=True par_ok=True 
+fam=['**0', '0**', '0*1', '010'] h=2 #eps=4 n=7 T=255 P*=243 P_dir=109 P_und=172 item_ok=True par_ok=True 
+fam=['**1', '0**', '10*'] h=2 #eps=4 n=7 T=255 P*=243 P_dir=104 P_und=167 item_ok=True par_ok=True 
+fam=['**1', '*0*', '1*1'] h=1 #eps=3 n=7 T=255 P*=211 P_dir=98 P_und=157 item_ok=True par_ok=True 
+fam=['01*', '1**'] h=2 #eps=3 n=7 T=255 P*=211 P_dir=100 P_und=163 item_ok=True par_ok=True 
+fam=['*0*', '*10', '0**', '00*', '000', '01*'] h=2 #eps=7 n=9 T=1023 P*=719 P_dir=134 P_und=207 item_ok=True par_ok=True 
+fam=['*01'] h=1 #eps=2 n=7 T=255 P*=195 P_dir=83 P_und=142 item_ok=True par_ok=True 
+fam=['0**', '00*', '000'] h=1 #eps=3 n=7 T=255 P*=211 P_dir=91 P_und=150 item_ok=True par_ok=True 
+fam=['*00', '110'] h=2 #eps=4 n=7 T=255 P*=243 P_dir=100 P_und=163 item_ok=True par_ok=True 
+fam=['*0*', '*01', '*10', '010'] h=2 #eps=6 n=8 T=511 P*=449 P_dir=122 P_und=191 item_ok=True par_ok=True 
+fam=['*00'] h=1 #eps=2 n=7 T=255 P*=195 P_dir=83 P_und=142 item_ok=True par_ok=True 
+fam=['*0*', '*1*', '01*', '010', '10*'] h=2 #eps=7 n=9 T=1023 P*=719 P_dir=130 P_und=205 item_ok=True par_ok=True 
+fam=['*10', '0**', '0*0', '1*1'] h=2 #eps=6 n=8 T=511 P*=449 P_dir=118 P_und=189 item_ok=True par_ok=True 
+fam=['**1', '*01', '0*0', '1*0'] h=3 #eps=5 n=8 T=511 P*=321 P_dir=124 P_und=193 item_ok=True par_ok=True 
+fam=['0**', '010', '1*1'] h=2 #eps=5 n=8 T=511 P*=321 P_dir=114 P_und=185 item_ok=True par_ok=True 
+fam=['***'] h=1 #eps=0 n=7 T=255 P*=183 P_dir=83 P_und=142 item_ok=True par_ok=True 
+fam=['0**'] h=1 #eps=1 n=7 T=255 P*=187 P_dir=83 P_und=142 item_ok=True par_ok=True 
+fam=['000', '01*', '010'] h=2 #eps=5 n=8 T=511 P*=321 P_dir=111 P_und=178 item_ok=True par_ok=True 
+fam=['*00', '*10', '00*', '010', '1*1', '111'] h=3 #eps=9 n=11 T=4095 P*=2283 P_dir=166 P_und=255 item_ok=True par_ok=True 
+fam=['*10', '01*', '1**', '1*0'] h=2 #eps=6 n=8 T=511 P*=449 P_dir=116 P_und=185 item_ok=True par_ok=True 
+fam=['1*0', '100', '11*', '111'] h=2 #eps=5 n=8 T=511 P*=321 P_dir=117 P_und=186 item_ok=True par_ok=True 
+fam=['***', '*01', '0**', '010'] h=2 #eps=5 n=8 T=511 P*=321 P_dir=112 P_und=181 item_ok=True par_ok=True 
+fam=['*01', '0*1', '11*', '110'] h=2 #eps=6 n=8 T=511 P*=449 P_dir=122 P_und=193 item_ok=True par_ok=True 
+fam=['*00', '00*', '011', '1*0'] h=3 #eps=7 n=9 T=1023 P*=719 P_dir=140 P_und=217 item_ok=True par_ok=True 
+fam=['*00', '*11', '0**', '000', '11*', '110'] h=3 #eps=9 n=11 T=4095 P*=2283 P_dir=160 P_und=249 item_ok=True par_ok=True 
+fam=['*00', '*11', '000', '10*'] h=3 #eps=8 n=10 T=2047 P*=1245 P_dir=144 P_und=227 item_ok=True par_ok=True 
+fam=['0**', '1*0', '10*'] h=2 #eps=4 n=7 T=255 P*=243 P_dir=108 P_und=169 item_ok=True par_ok=True 
+fam=['0*0', '001', '1*1'] h=3 #eps=5 n=8 T=511 P*=321 P_dir=126 P_und=195 item_ok=True par_ok=True 
+fam=['*1*', '0**', '010', '1**', '1*0', '110'] h=2 #eps=7 n=9 T=1023 P*=719 P_dir=136 P_und=209 item_ok=True par_ok=True 
+fam=['0*0'] h=1 #eps=2 n=7 T=255 P*=195 P_dir=83 P_und=142 item_ok=True par_ok=True 
+fam=['*00', '000', '1*1'] h=2 #eps=5 n=8 T=511 P*=321 P_dir=112 P_und=181 item_ok=True par_ok=True 
+fam=['**1', '1*1', '10*'] h=1 #eps=3 n=7 T=255 P*=211 P_dir=101 P_und=160 item_ok=True par_ok=True 
+fam=['001', '010', '011'] h=3 #eps=6 n=8 T=511 P*=449 P_dir=124 P_und=193 item_ok=True par_ok=True 
+fam=['0*1', '000'] h=2 #eps=4 n=7 T=255 P*=243 P_dir=99 P_und=160 item_ok=True par_ok=True 
+fam=['0**', '01*', '1*1'] h=2 #eps=4 n=7 T=255 P*=243 P_dir=106 P_und=171 item_ok=True par_ok=True 
+fam=['*01', '0*0'] h=2 #eps=4 n=7 T=255 P*=243 P_dir=98 P_und=159 item_ok=True par_ok=True 
+fam=['*1*', '001', '1**', '10*', '100', '101'] h=4 #eps=8 n=10 T=2047 P*=1245 P_dir=153 P_und=236 item_ok=True par_ok=True 
+fam=['**0', '**1', '*1*', '01*', '1*1'] h=2 #eps=7 n=9 T=1023 P*=719 P_dir=135 P_und=212 item_ok=True par_ok=True 
+fam=['***', '0*0', '0*1', '1*0', '10*', '110'] h=4 #eps=7 n=9 T=1023 P*=719 P_dir=151 P_und=228 item_ok=True par_ok=True 
+fam=['**0', '1**', '1*0', '101'] h=2 #eps=5 n=8 T=511 P*=321 P_dir=116 P_und=183 item_ok=True par_ok=True 
+fam=['*0*', '0*1', '001', '1*0', '111'] h=3 #eps=7 n=9 T=1023 P*=719 P_dir=144 P_und=221 item_ok=True par_ok=True 
+fam=['**1', '0**', '00*'] h=1 #eps=3 n=7 T=255 P*=211 P_dir=96 P_und=155 item_ok=True par_ok=True 
+fam=['011'] h=1 #eps=3 n=7 T=255 P*=211 P_dir=83 P_und=142 item_ok=True par_ok=True 
+fam=['*11', '001'] h=2 #eps=4 n=7 T=255 P*=243 P_dir=98 P_und=159 item_ok=True par_ok=True 
+fam=['0**', '0*0'] h=1 #eps=2 n=7 T=255 P*=195 P_dir=87 P_und=146 item_ok=True par_ok=True 
+fam=['011', '1**', '11*', '110'] h=2 #eps=6 n=8 T=511 P*=449 P_dir=116 P_und=185 item_ok=True par_ok=True 
+fam=['**1'] h=1 #eps=1 n=7 T=255 P*=187 P_dir=83 P_und=142 item_ok=True par_ok=True 
+fam=['0**'] h=1 #eps=1 n=7 T=255 P*=187 P_dir=83 P_und=142 item_ok=True par_ok=True 
+fam=['**0', '011', '1**', '10*', '11*', '111'] h=3 #eps=8 n=10 T=2047 P*=1245 P_dir=148 P_und=231 item_ok=True par_ok=True 
+fam=['00*', '011'] h=2 #eps=4 n=7 T=255 P*=243 P_dir=101 P_und=164 item_ok=True par_ok=True 
+fam=['*0*', '*10', '0*1', '000', '01*', '011'] h=3 #eps=8 n=10 T=2047 P*=1245 P_dir=156 P_und=237 item_ok=True par_ok=True 
+fam=['***', '*01', '*10', '001', '1**', '10*'] h=3 #eps=8 n=10 T=2047 P*=1245 P_dir=148 P_und=231 item_ok=True par_ok=True 
+fam=['0**', '1*0', '101', '11*', '111'] h=4 #eps=7 n=9 T=1023 P*=719 P_dir=144 P_und=221 item_ok=True par_ok=True 
+fam=['10*'] h=1 #eps=2 n=7 T=255 P*=195 P_dir=83 P_und=142 item_ok=True par_ok=True 
+fam=['*10'] h=1 #eps=2 n=7 T=255 P*=195 P_dir=83 P_und=142 item_ok=True par_ok=True 
+fam=['**0', '*0*', '00*', '010', '1**', '111'] h=3 #eps=8 n=10 T=2047 P*=1245 P_dir=154 P_und=237 item_ok=True par_ok=True 
+fam=['***'] h=1 #eps=0 n=7 T=255 P*=183 P_dir=83 P_und=142 item_ok=True par_ok=True 
+SUMMARY count seed=14 N=60 m=3 bad=0 worst P_und/P*=0.776

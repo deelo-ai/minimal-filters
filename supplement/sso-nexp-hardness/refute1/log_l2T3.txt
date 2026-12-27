@@ -1,0 +1,21 @@
+200 nR 1 |V| 67 k 47 HCT False SAT False family None agree True 24.7s
+201 nR 1 |V| 67 k 47 HCT True SAT True family (True, 47) agree True 25.6s
+202 nR 2 |V| 82 k 47 HCT True SAT True family (True, 47) agree True 27.3s
+203 nR 1 |V| 67 k 47 HCT True SAT True family (True, 47) agree True 24.2s
+204 nR 2 |V| 82 k 47 HCT True SAT True family (True, 47) agree True 30.9s
+205 nR 2 |V| 82 k 47 HCT True SAT True family (True, 47) agree True 34.7s
+206 nR 1 |V| 67 k 47 HCT True SAT True family (True, 47) agree True 22.6s
+207 nR 3 |V| 97 k 47 HCT True SAT True family (True, 47) agree True 39.3s
+208 nR 2 |V| 82 k 47 HCT True SAT True family (True, 47) agree True 33.8s
+209 nR 3 |V| 97 k 47 HCT True SAT True family (True, 47) agree True 31.2s
+210 nR 2 |V| 82 k 47 HCT True SAT True family (True, 47) agree True 30.2s
+211 nR 3 |V| 97 k 47 HCT True SAT True family (True, 47) agree True 31.0s
+212 nR 2 |V| 82 k 47 HCT True SAT True family (True, 47) agree True 29.9s
+213 nR 1 |V| 67 k 47 HCT True SAT True family (True, 47) agree True 26.5s
+214 nR 3 |V| 97 k 47 HCT True SAT True family (True, 47) agree True 31.5s
+215 nR 1 |V| 67 k 47 HCT True SAT True family (True, 47) agree True 25.0s
+216 nR 1 |V| 67 k 47 HCT True SAT True family (True, 47) agree True 20.8s
+217 nR 2 |V| 82 k 47 HCT True SAT True family (True, 47) agree True 34.4s
+218 nR 2 |V| 82 k 47 HCT True SAT True family (True, 47) agree True 22.5s
+219 nR 3 |V| 97 k 47 HCT True SAT True family (True, 47) agree True 11.5s
+{(False, True): 1, (True, True): 19}

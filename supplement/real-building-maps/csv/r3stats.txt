@@ -1,0 +1,34 @@
+== ipa.jsonl instances 560 with finite tracker 558
+ U: certified 521/560; reach of certified: median 22, p90 52, max 134; #reach>100: 4; n median 26
+    certified in <10 s: 494/521 = 0.948 of certified, 0.882 of ALL 560
+    uncertified 39: reach values [40, 41, 42, 49, 51]..[134, 560, 560, 5141, 5141]
+ L: certified 550/560; reach of certified: median 24.0, p90 57, max 134; #reach>100: 7; n median 26.0
+    certified in <10 s: 545/550 = 0.991 of certified, 0.973 of ALL 560
+    uncertified 10: reach values [97, 107, 108, 108, 560]..[108, 560, 560, 5141, 5141]
+   ('compass', 'place'): inst 20 U-cert 13 reach med 25.5 max 5141
+   ('compass', 'room'): inst 20 U-cert 13 reach med 25.5 max 5141
+   ('id', 'place'): inst 20 U-cert 8 reach med 53.5 max 131
+   ('id', 'room'): inst 20 U-cert 17 reach med 52.0 max 95
+   ('idP', 'place'): inst 180 U-cert 179 reach med 22.5 max 97
+   ('idP', 'room'): inst 180 U-cert 173 reach med 22.5 max 97
+   ('iddir', 'place'): inst 20 U-cert 20 reach med 27.0 max 64
+   ('iddir', 'room'): inst 20 U-cert 20 reach med 27.0 max 64
+   ('pcompass', 'place'): inst 20 U-cert 20 reach med 17.0 max 107
+   ('pcompass', 'room'): inst 20 U-cert 19 reach med 17.0 max 107
+   ('place', 'place'): inst 20 U-cert 20 reach med 10.5 max 134
+   ('place', 'room'): inst 20 U-cert 19 reach med 10.5 max 134
+== he.jsonl instances 8000 with finite tracker 8000
+ U: certified 7975/8000; reach of certified: median 8, p90 16, max 63; #reach>100: 0; n median 6
+    certified in <10 s: 7966/7975 = 0.999 of certified, 0.996 of ALL 8000
+    uncertified 25: reach values [38, 42, 42, 44, 44]..[74, 74, 74, 81, 81]
+ L: certified 8000/8000; reach of certified: median 8.0, p90 16, max 81; #reach>100: 0; n median 6.0
+    certified in <10 s: 7998/8000 = 1.000 of certified, 1.000 of ALL 8000
+    uncertified 0: reach values []..
+   ('cat', 'room'): inst 1000 U-cert 1000 reach med 7.0 max 60
+   ('ccompass', 'room'): inst 1000 U-cert 999 reach med 7.0 max 54
+   ('compass', 'place'): inst 1000 U-cert 987 reach med 9.0 max 81
+   ('compass', 'room'): inst 1000 U-cert 991 reach med 9.0 max 81
+   ('id', 'place'): inst 1000 U-cert 998 reach med 12.0 max 56
+   ('id', 'room'): inst 1000 U-cert 1000 reach med 12.0 max 56
+   ('idP', 'place'): inst 1000 U-cert 1000 reach med 6.0 max 30
+   ('idP', 'room'): inst 1000 U-cert 1000 reach med 6.0 max 30

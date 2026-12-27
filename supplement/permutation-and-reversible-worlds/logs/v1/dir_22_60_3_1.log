@@ -1,0 +1,34 @@
+fam=['0*1', '000'] h=2 T=3 |D|=81 (trie-part 6, P=75) D_ok=True pairs=316 chi=6 chi==hT:True
+fam=['*1*', '*11', '01*', '010', '11*'] h=2 T=3 |D|=115 (trie-part 6, P=109) D_ok=True pairs=472 chi=6 chi==hT:True
+fam=['**1', '0**', '0*1', '00*', '001', '10*'] h=2 T=3 |D|=153 (trie-part 6, P=147) D_ok=True pairs=606 chi=6 chi==hT:True
+fam=['*01', '01*', '1**'] h=2 T=3 |D|=140 (trie-part 6, P=134) D_ok=True pairs=466 chi=6 chi==hT:True
+fam=['*00', '*1*', '*11', '000', '001', '111'] h=3 T=3 |D|=240 (trie-part 9, P=231) D_ok=True pairs=1226 chi=9 chi==hT:True
+fam=['0**', '0*0', '01*', '100', '111'] h=3 T=3 |D|=220 (trie-part 9, P=211) D_ok=True pairs=1040 chi=9 chi==hT:True
+fam=['*00'] h=1 T=3 |D|=48 (trie-part 3, P=45) D_ok=True pairs=108 chi=3 chi==hT:True
+fam=['**0', '*00', '*1*', '*11', '001'] h=3 T=3 |D|=160 (trie-part 9, P=151) D_ok=True pairs=789 chi=9 chi==hT:True
+fam=['*01', '0**', '101'] h=2 T=3 |D|=116 (trie-part 6, P=110) D_ok=True pairs=429 chi=6 chi==hT:True
+fam=['100', '110'] h=2 T=3 |D|=71 (trie-part 6, P=65) D_ok=True pairs=234 chi=6 chi==hT:True
+fam=['**0', '*10', '0**', '01*', '011', '1*1'] h=3 T=3 |D|=187 (trie-part 9, P=178) D_ok=True pairs=908 chi=9 chi==hT:True
+fam=['001', '1**', '101', '111'] h=3 T=3 |D|=187 (trie-part 9, P=178) D_ok=True pairs=927 chi=9 chi==hT:True
+fam=['1*1', '100', '111'] h=2 T=3 |D|=95 (trie-part 6, P=89) D_ok=True pairs=389 chi=6 chi==hT:True
+fam=['*00', '*10', '01*', '100'] h=2 T=3 |D|=163 (trie-part 6, P=157) D_ok=True pairs=655 chi=6 chi==hT:True
+fam=['*00', '000', '110'] h=2 T=3 |D|=116 (trie-part 6, P=110) D_ok=True pairs=410 chi=6 chi==hT:True
+fam=['*00', '*01', '1**'] h=2 T=3 |D|=107 (trie-part 6, P=101) D_ok=True pairs=396 chi=6 chi==hT:True
+fam=['**0', '*10', '00*', '1*1', '111'] h=3 T=3 |D|=185 (trie-part 9, P=176) D_ok=True pairs=813 chi=9 chi==hT:True
+fam=['11*'] h=1 T=3 |D|=48 (trie-part 3, P=45) D_ok=True pairs=108 chi=3 chi==hT:True
+fam=['**0', '010', '111'] h=2 T=3 |D|=161 (trie-part 6, P=155) D_ok=True pairs=677 chi=6 chi==hT:True
+Traceback (most recent call last):
+  File "<workdir>/deep2/reversible/test_revnexp.py", line 112, in <module>
+    main()
+    ~~~~^^
+  File "<workdir>/deep2/reversible/test_revnexp.py", line 74, in main
+    Dt, Do, q0, Dstates = build_D(W, Sigma)
+                          ~~~~~~~^^^^^^^^^^
+  File "<workdir>/deep2/reversible/revnexp.py", line 321, in build_D
+    Y = step(X, z)
+  File "<workdir>/deep2/reversible/revnexp.py", line 226, in step
+    return ('S', choice(cfg), 't', 0, ())
+                 ~~~~~~^^^^^
+  File "<workdir>/deep2/reversible/revnexp.py", line 193, in choice
+    raise AssertionError('no sigma hits cfg %r' % (cfg,))
+AssertionError: no sigma hits cfg (frozenset({1}), frozenset(), frozenset({0}))

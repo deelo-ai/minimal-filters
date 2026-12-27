@@ -1,0 +1,1 @@
+kill 5 id k= 15 cands= 1081 UNSAT 76.7s

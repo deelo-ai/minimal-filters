@@ -1,0 +1,29 @@
+  <title>arXiv Query: search_query=ti:agreement AND ti:tests AND ti:hypergraphs&amp;id_list=&amp;start=0&amp;max_results=6</title>
+    <id>http://arxiv.org/abs/1711.09426v2</id>
+    <title>Agreement tests on graphs and hypergraphs</title>
+---
+  <title>arXiv Query: search_query=abs:covering AND abs:arrays AND abs:strength AND abs:lower AND abs:bound&amp;id_list=&amp;start=0&amp;max_results=6</title>
+    <id>http://arxiv.org/abs/2605.03589v1</id>
+    <title>New bounds on the covering radius of orthogonal arrays of even strength</title>
+    <id>http://arxiv.org/abs/1901.03594v2</id>
+    <title>On the Structure of Small Strength-$2$ Covering Arrays</title>
+    <id>http://arxiv.org/abs/2606.16688v1</id>
+    <title>A Lean-Certified Proof of $K_8(4, 2) = 23$</title>
+---
+  <title>arXiv Query: search_query=ti:universal AND ti:sets AND abs:hashing&amp;id_list=&amp;start=0&amp;max_results=6</title>
+---
+  <title>arXiv Query: search_query=ti:derandomized AND ti:parallel AND ti:repetition&amp;id_list=&amp;start=0&amp;max_results=6</title>
+    <id>http://arxiv.org/abs/1002.1606v4</id>
+    <title>Derandomized Parallel Repetition via Structured PCPs</title>
+    <id>http://arxiv.org/abs/1607.07130v1</id>
+    <title>A No-Go Theorem for Derandomized Parallel Repetition: Beyond Feige-Kilian</title>
+---
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-12-22T08:54:49Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Amey Bhangale</name>
+    </author>
+    <author>
+      <name>Irit Dinur</name>
+    </author>

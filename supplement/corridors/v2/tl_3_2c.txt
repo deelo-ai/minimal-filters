@@ -1,0 +1,2 @@
+G_3 2c k=6 reach=7 incompat=9 fams=25 -> SAT 0s
+G_3 2c k=7 reach=7 incompat=9 fams=25 -> SAT 0s

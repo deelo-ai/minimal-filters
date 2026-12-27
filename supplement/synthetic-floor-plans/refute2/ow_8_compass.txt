@@ -1,0 +1,6 @@
+{"seed": 0, "done": true, "base": 7, "reach": 10}
+{"seed": 1, "done": true, "base": 8, "reach": 13}
+{"seed": 2, "done": true, "base": 7, "reach": 12}
+{"seed": 3, "done": true, "base": 8, "reach": 16}
+{"seed": 4, "done": true, "base": 8, "reach": 13}
+{"seed": 5, "done": true, "base": 8, "reach": 13}

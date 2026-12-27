@@ -1,0 +1,3 @@
+MISMATCH bfs_ok True struct True {'n': 4, 'delta': [{0: 0, 1: 3, 2: 1}, {0: 0, 1: 2, 2: 1, 3: 3}, {0: 2, 1: 0}], 'inv': None, 'col': [frozenset({2}), frozenset({1}), frozenset({0, 1}), frozenset({0})], 'V0': [2, 0, 1], 'ncol': 3} [[3, 2, 1], [1, 1, 2], [0, 0, 2], [1, 3, 2]] [1, 2, 1, 0]
+MISMATCH bfs_ok True struct True {'n': 4, 'delta': [{0: 0, 1: 3, 2: 1}, {0: 0, 1: 2, 2: 1, 3: 3}, {0: 2, 1: 0}], 'inv': None, 'col': [frozenset({2}), frozenset({1}), frozenset({0, 1}), frozenset({0})], 'V0': [2, 0, 1], 'ncol': 3} [[3, 2, 1], [1, 1, 2], [0, 0, 2], [1, 3, 2]] [1, 2, 1, 0]
+oneway 4 150 wkill {'agree': 519, 'mismatch': 83, 'refuted': 157, 'sim': 445, 'worlds': 86}

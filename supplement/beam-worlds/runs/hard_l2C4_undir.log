@@ -1,0 +1,3 @@
+l2C4 undir |V_F|=80 k=21 T=33 crossings=87 |V_W|=27149 |Det|=17284
+  fooling clique verified inside this filter: size 21 (paper: 21)
+  simulator with 20 states exists: False   (60.1s)

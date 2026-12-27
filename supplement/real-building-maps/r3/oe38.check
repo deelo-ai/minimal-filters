@@ -1,0 +1,3 @@
+clique 32 OK
+sat UNSAT (94392 vars, 3782553 clauses) DRAT VERIFIED -> lb 39
+CERTIFIED  39 <= min(F) <= inf

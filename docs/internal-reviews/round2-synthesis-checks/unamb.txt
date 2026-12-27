@@ -1,0 +1,6 @@
+l=1 T=2 HCT=Y |FP|=56 |Bin'|=5714 m=51 spec(F2)=spec(FP):True FP sso/spine/locinj:True FP unamb:True F2-allfinal amb:True spec(Bin)=spec(Bin'):True Bin' sso/spine/locinj:True A0,A1,union unamb:True L(Aj)=colour j:True Bin-allfinal amb:True OK
+l=1 T=2 HCT=Y |FP|=56 |Bin'|=5714 m=51 spec(F2)=spec(FP):True FP sso/spine/locinj:True FP unamb:True F2-allfinal amb:True spec(Bin)=spec(Bin'):True Bin' sso/spine/locinj:True A0,A1,union unamb:True L(Aj)=colour j:True Bin-allfinal amb:True OK
+l=1 T=2 HCT=Y |FP|=56 |Bin'|=5714 m=51 spec(F2)=spec(FP):True FP sso/spine/locinj:True FP unamb:True F2-allfinal amb:True spec(Bin)=spec(Bin'):True Bin' sso/spine/locinj:True A0,A1,union unamb:True L(Aj)=colour j:True Bin-allfinal amb:True OK
+l=1 T=2 HCT=Y |FP|=56 |Bin'|=5714 m=51 spec(F2)=spec(FP):True FP sso/spine/locinj:True FP unamb:True F2-allfinal amb:True spec(Bin)=spec(Bin'):True Bin' sso/spine/locinj:True A0,A1,union unamb:True L(Aj)=colour j:True Bin-allfinal amb:True OK
+l=1 T=2 HCT=Y |FP|=56 |Bin'|=5714 m=51 spec(F2)=spec(FP):True FP sso/spine/locinj:True FP unamb:True F2-allfinal amb:True spec(Bin)=spec(Bin'):True Bin' sso/spine/locinj:True A0,A1,union unamb:True L(Aj)=colour j:True Bin-allfinal amb:True OK
+summary {True: 5}

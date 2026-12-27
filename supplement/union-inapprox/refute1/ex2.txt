@@ -1,0 +1,12 @@
+0 random l 1 L 1 r 2 k 1 tau 1 tau^k 1 m 3 simF 4
+1 random l 2 L 2 r 2 k 1 tau 1 tau^k 1 m 4 simF 8
+5 random l 2 L 1 r 3 k 1 tau 1 tau^k 1 m 3 simF 6
+7 table l 2 L 1 r 3 k 2 tau 1 tau^k 1 m 4 simF 13
+10 random l 1 L 2 r 3 k 2 tau 1 tau^k 1 m 5 simF 12
+11 table l 1 L 2 r 3 k 1 tau 1 tau^k 1 m 3 simF 7
+12 random l 1 L 1 r 2 k 1 tau 1 tau^k 1 m 3 simF 5
+14 table l 1 L 1 r 2 k 1 tau 1 tau^k 1 m 3 simF 5
+17 random l 2 L 1 r 3 k 1 tau 1 tau^k 1 m 3 simF 6
+18 random l 1 L 1 r 2 k 1 tau 1 tau^k 1 m 3 simF 4
+19 table l 2 L 1 r 2 k 1 tau 1 tau^k 1 m 3 simF 7
+22 random l 1 L 2 r 3 k 2 tau 1 tau^k 1 m 5 simF 12

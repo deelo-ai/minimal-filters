@@ -1,0 +1,6 @@
+bin2 [] distinct 502 {('sep<=2',): 295, (3, 2.0, 'informative'): 36, (3, 3.0, 'forced'): 165, (4, 4.0, 'forced'): 6}
+  example informative {'00': '+', '01': '+', '10': '-', '11': '-'} sep 3 chi_f 2.0
+  example informative {'1': '+', '01': '-', '10': '+', '11': '+'} sep 3 chi_f 2.0
+  example informative {'1': '+', '00': '+', '10': '-', '11': '-'} sep 3 chi_f 2.0
+  example informative {'1': '+', '00': '+', '01': '+', '11': '-'} sep 3 chi_f 2.0
+  example informative {'1': '+', '00': '+', '01': '+', '10': '+', '11': '-'} sep 3 chi_f 2.0

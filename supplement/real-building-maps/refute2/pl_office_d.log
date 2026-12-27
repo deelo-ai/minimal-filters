@@ -1,0 +1,5 @@
+office_d id place reach 53
+office_d id place k 8 UNSAT 1.1s
+office_d id place k 9 UNSAT 5.5s
+office_d id place k 10 UNSAT 17.6s
+office_d id place k 11 UNSAT 155.7s

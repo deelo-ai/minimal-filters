@@ -1,0 +1,14 @@
+m=2 D=0 T=1 P_max=13 threshold_regime=False families=12
+fam=['01', '*1', '*0', '0*', '00'] h=2 min=6 bounds=[5,17] P=2 nodes=60 OK
+fam=['0*'] h=1 min=4 bounds=[4,16] P=1 nodes=54 OK
+fam=['*1', '1*', '0*', '00', '*0', '10'] h=3 min=8 bounds=[6,18] P=3 nodes=61 OK
+fam=['*0', '01'] h=2 min=6 bounds=[5,17] P=2 nodes=56 OK
+fam=['**', '11'] h=1 min=4 bounds=[4,16] P=1 nodes=55 OK
+fam=['01', '*0', '0*', '00', '*1', '10'] h=3 min=8 bounds=[6,18] P=3 nodes=62 OK
+fam=['*1', '01', '*0'] h=2 min=6 bounds=[5,17] P=2 nodes=57 OK
+fam=['11', '01'] h=2 min=6 bounds=[5,17] P=2 nodes=57 OK
+fam=['10'] h=1 min=4 bounds=[4,16] P=1 nodes=55 OK
+fam=['1*', '*1', '*0', '01', '11', '00'] h=3 min=8 bounds=[6,18] P=3 nodes=62 OK
+fam=['1*', '10', '11', '*1', '0*', '*0'] h=3 min=8 bounds=[6,18] P=3 nodes=61 OK
+fam=['01', '**', '11', '1*', '*0'] h=3 min=8 bounds=[6,18] P=3 nodes=59 OK
+failures 0

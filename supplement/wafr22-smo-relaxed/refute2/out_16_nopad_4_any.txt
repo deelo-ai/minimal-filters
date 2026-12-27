@@ -1,0 +1,31 @@
+0 m 2 sizes [2, 2] n 13 k 7 univ False wit  min<=k True min<=k-1 False its 29 8 0.4s   <<<< DISAGREE
+1 m 2 sizes [1, 3] n 13 k 7 univ False wit  min<=k True min<=k-1 False its 30 8 0.3s   <<<< DISAGREE
+2 m 3 sizes [2, 1, 1] n 11 k 7 univ True wit None min<=k True min<=k-1 False its 25 8 0.3s 
+3 m 1 sizes [2] n 8 k 5 univ True wit None min<=k True min<=k-1 False its 14 6 0.1s 
+4 m 2 sizes [2, 2] n 11 k 7 univ True wit None min<=k True min<=k-1 False its 26 8 0.2s 
+5 m 1 sizes [3] n 12 k 6 univ False wit  min<=k False min<=k-1 False its 26 7 0.2s 
+6 m 2 sizes [1, 2] n 10 k 6 univ True wit None min<=k True min<=k-1 False its 20 7 0.2s 
+7 m 2 sizes [1, 3] n 12 k 7 univ False wit a min<=k True min<=k-1 False its 27 8 0.2s   <<<< DISAGREE
+8 m 3 sizes [1, 1, 1] n 11 k 6 univ True wit None min<=k True min<=k-1 False its 23 7 0.2s 
+9 m 2 sizes [1, 1] n 9 k 5 univ True wit None min<=k True min<=k-1 False its 17 6 0.1s 
+10 m 1 sizes [2] n 8 k 5 univ True wit None min<=k True min<=k-1 False its 13 6 0.1s 
+11 m 2 sizes [1, 2] n 11 k 6 univ True wit None min<=k True min<=k-1 False its 23 7 0.2s 
+12 m 3 sizes [1, 1, 1] n 11 k 6 univ True wit None min<=k True min<=k-1 False its 23 7 0.2s 
+13 m 2 sizes [1, 3] n 13 k 7 univ False wit  min<=k True min<=k-1 False its 30 8 0.4s   <<<< DISAGREE
+14 m 2 sizes [1, 3] n 11 k 7 univ True wit None min<=k True min<=k-1 False its 25 8 0.3s 
+15 m 2 sizes [1, 2] n 10 k 6 univ True wit None min<=k True min<=k-1 False its 21 7 0.2s 
+16 m 2 sizes [1, 3] n 12 k 7 univ False wit  min<=k True min<=k-1 False its 27 8 0.2s   <<<< DISAGREE
+17 m 1 sizes [3] n 11 k 6 univ False wit  min<=k False min<=k-1 False its 24 7 0.2s 
+18 m 3 sizes [1, 2, 1] n 12 k 7 univ True wit None min<=k True min<=k-1 False its 26 8 0.3s 
+19 m 2 sizes [1, 2] n 12 k 6 univ False wit  min<=k True min<=k-1 False its 26 7 0.1s   <<<< DISAGREE
+20 m 2 sizes [2, 2] n 12 k 7 univ True wit None min<=k True min<=k-1 False its 26 8 0.3s 
+21 m 2 sizes [3, 1] n 13 k 7 univ False wit  min<=k True min<=k-1 False its 29 8 0.3s   <<<< DISAGREE
+22 m 2 sizes [2, 2] n 11 k 7 univ True wit None min<=k True min<=k-1 False its 25 8 0.2s 
+23 m 1 sizes [3] n 11 k 6 univ False wit a min<=k False min<=k-1 False its 24 7 0.2s 
+24 m 2 sizes [2, 1] n 10 k 6 univ True wit None min<=k True min<=k-1 False its 20 7 0.2s 
+25 m 3 sizes [2, 1, 1] n 13 k 7 univ True wit None min<=k True min<=k-1 False its 28 8 0.2s 
+26 m 3 sizes [1, 1, 1] n 12 k 6 univ False wit  min<=k True min<=k-1 False its 25 7 0.2s   <<<< DISAGREE
+27 m 3 sizes [1, 1, 2] n 12 k 7 univ True wit None min<=k True min<=k-1 False its 28 8 0.3s 
+28 m 2 sizes [1, 1] n 9 k 5 univ True wit None min<=k True min<=k-1 False its 17 6 0.1s 
+29 m 2 sizes [1, 3] n 12 k 7 univ True wit None min<=k True min<=k-1 False its 28 8 0.2s 
+SUMMARY (universal, min<=k, min<=k-1): {(False, True, False): 8, (True, True, False): 19, (False, False, False): 3}

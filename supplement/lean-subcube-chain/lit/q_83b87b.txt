@@ -1,0 +1,2 @@
+<id>https://arxiv.org/api/aaj2Woh2fqh0oRY1Tr2UcYbqi28</id>
+<title>arXiv Query: search_query=abs:"covering array" AND abs:automaton&amp;id_list=&amp;start=0&amp;max_results=10</title>

@@ -1,0 +1,1 @@
+0 [2, 3] univ False w (0, 0) k 36 n 47 [('ssoL', False)] 73.0s

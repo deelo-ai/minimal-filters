@@ -1,0 +1,8 @@
+clique 63 OK
+sat UNSAT (291008 vars, 13070819 clauses) DRAT VERIFIED -> lb 65
+ub witness with 65 states OK (198 product pairs)
+CERTIFIED  65 <= min(F) <= 65   (OPTIMUM)
+
+real	0m48.418s
+user	0m27.998s
+sys	0m2.596s

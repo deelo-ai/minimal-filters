@@ -1,0 +1,4 @@
+YES k=1 m(G)=5 |D(G)|=8 m(Bin G)=21 |D(Bin)|=66 clique=21 4m+1=21 OK (0.2s)
+YES k=2 m(G)=13 |D(G)|=20 m(Bin G)=53 |D(Bin)|=162 clique=53 4m+1=53 OK (3.4s)
+YES k=3 m(G)=27 |D(G)|=49 m(Bin G)=109 |D(Bin)|=394 clique=109 4m+1=109 OK (103.4s)
+NO k=1 m(G)=8 |D(G)|=22 m(Bin G)=33 |D(Bin)|=178 clique=33 4m+1=33 OK (0.7s)

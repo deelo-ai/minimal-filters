@@ -1,0 +1,4 @@
+u1n1 univ True full spec n 18 L 15
+ k 6 False it 3 1s
+ k 7 False it 3 6s
+ k 8 False it 3 23s

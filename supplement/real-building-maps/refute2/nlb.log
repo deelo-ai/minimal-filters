@@ -1,0 +1,5 @@
+NLB n 56 doors 67 P 61 t 14 triangles 6 reach pred 118
+NLB k 57 UNSAT reach 118 5.6s
+NLB k 58 UNSAT reach 118 9.4s
+NLB k 59 UNSAT reach 118 13.2s
+NLB k 60 UNSAT reach 118 67.0s

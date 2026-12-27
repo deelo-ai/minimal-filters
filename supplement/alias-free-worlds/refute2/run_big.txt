@@ -1,0 +1,1 @@
+mode=big seed=13 tested=230 skipped=10 mismatches=0 maxorbit=15120

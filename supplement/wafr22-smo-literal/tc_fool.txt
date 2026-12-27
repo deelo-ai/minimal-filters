@@ -1,0 +1,6 @@
+YES
+2-colour filter: |V|=523 |Y|=33 |Det|=189 SSO=True colours=[0, 1]
+SAT(min <= k+1 = 84): True (478968, 12955740, 1.8)
+NO
+2-colour filter: |V|=523 |Y|=33 |Det|=189 SSO=True colours=[0, 1]
+SAT(min <= k+1 = 84): False (478968, 12955740, 7.4)

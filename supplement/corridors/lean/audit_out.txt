@@ -1,0 +1,4 @@
+'StateCx.lemmaP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateCx.lemmaP_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateCx.mn_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateCx.mn_ge_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]

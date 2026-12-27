@@ -1,0 +1,6 @@
+n=4 chains=149 k=14 UNSAT
+n=4 chains=149 k=15 SAT
+maximal: 15
+n=5 chains=1081 k=30 UNSAT
+n=5 chains=1081 k=31 SAT
+maximal: 31

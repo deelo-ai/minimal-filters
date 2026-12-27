@@ -1,0 +1,20 @@
+<id>https://arxiv.org/api/oxadkrWnR7DMjH3aFMtMkhKB5KY</id>
+<title>arXiv Query: search_query=abs:Lean AND abs:NP-hardness AND abs:formalized&amp;id_list=&amp;start=0&amp;max_results=10</title>
+<id>http://arxiv.org/abs/2606.16134v2</id>
+<title>Revisiting average case complexity of multilevel syllogistic</title>
+<id>http://arxiv.org/abs/2605.16523v1</id>
+<title>End-to-End Formalization of Quantum Error Correction</title>
+<id>http://arxiv.org/abs/2611.35020v2</id>
+<title>Finding most likely Delaunay triangulations of imprecise points is NP-hard</title>
+<id>http://arxiv.org/abs/2611.37762v1</id>
+<title>Universality of certifiably 1-Lipschitz ReLU networks</title>
+<id>http://arxiv.org/abs/2608.25220v1</id>
+<title>FLARE: Verifying MILP Reformulations with LLM-Based Theorem Proving</title>
+<id>http://arxiv.org/abs/2606.26406v1</id>
+<title>Beyond Feedforward Networks: Reentry Neural Systems as the Fundamental Basis of Subjecthood and Intrinsic Safety of Next-Generation AGI</title>
+<id>http://arxiv.org/abs/2612.22767v1</id>
+<title>The Three-Body Problem is Computationally Hard</title>
+<id>http://arxiv.org/abs/2612.06857v3</id>
+<title>Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale</title>
+<id>http://arxiv.org/abs/2612.17939v2</id>
+<title>An EPTAS for Comparing Clusterings with Prescribed Cluster Sizes</title>

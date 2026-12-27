@@ -1,0 +1,23 @@
+### all:succinct+AND+all:%22covering+array%22
+total 0
+### all:NEXP+AND+all:%22hitting+set%22
+total ?
+### all:separating+AND+all:DFA+AND+all:NFA
+total ?
+### all:%22consistent+DFA%22
+total ?
+### all:%22minimal+separating%22+AND+all:automata
+total ?
+### all:%22self-verifying%22+AND+all:automata
+total ?
+### all:NEXP+AND+all:automata+AND+all:minimization
+total ?
+### all:succinct+AND+all:%22chromatic+number%22
+total 3
+http://arxiv.org/abs/2311.09016v2 The Chromatic Number of Kneser Hypergraphs via Consensus Division
+http://arxiv.org/abs/2011.01770v3 The Complexity of Finding Fair Independent Sets in Cycles
+http://arxiv.org/abs/2205.07709v5 Polynomial formulations as a barrier for reduction-based hardness proofs
+### all:%22combinatorial+filter%22
+total ?
+### all:%22covering+array%22+AND+all:complexity+AND+all:NP-hard
+total ?

@@ -1,0 +1,9 @@
+0 |T| 1 Rh [(0, 0)] Rv [(0, 0)] D 912 k0 25 tiling True min<=k0 True min<=k0-1 None
+1 |T| 1 Rh [] Rv [] D 911 k0 25 tiling False min<=k0 False min<=k0-1 None
+2 |T| 2 Rh [(0, 0), (0, 1), (1, 0)] Rv [] D 2281 k0 26 tiling False min<=k0 False min<=k0-1 None
+3 |T| 3 Rh [(0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)] Rv [(1, 0), (1, 1), (1, 2), (2, 0)] D 4162 k0 27 tiling False min<=k0 False min<=k0-1 None
+4 |T| 3 Rh [(0, 2), (1, 0), (2, 0), (2, 2)] Rv [(0, 1), (1, 0), (2, 0), (2, 1), (2, 2)] D 4162 k0 27 tiling False min<=k0 False min<=k0-1 None
+5 |T| 3 Rh [(0, 1), (1, 1), (2, 2)] Rv [(0, 0), (0, 1), (1, 0), (1, 2), (2, 1)] D 4162 k0 27 tiling False min<=k0 False min<=k0-1 None
+6 |T| 3 Rh [(1, 1), (2, 0), (2, 1)] Rv [(0, 2), (1, 0), (2, 0), (2, 2)] D 4162 k0 27 tiling False min<=k0 False min<=k0-1 None
+7 |T| 3 Rh [(0, 0), (0, 2), (1, 2), (2, 0), (2, 2)] Rv [(0, 1), (0, 2), (1, 0), (1, 2), (2, 1)] D 4162 k0 27 tiling False min<=k0 False min<=k0-1 None
+all agree {True: 1, False: 7}

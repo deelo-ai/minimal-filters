@@ -1,0 +1,1 @@
+mutation -> (#instances, #disagreements with HCT): {'noD4': [60, 8], 'noKappa': [60, 6], 'noJunk_k-(T-1)(2^(l+1)-1)': [60, 48]}

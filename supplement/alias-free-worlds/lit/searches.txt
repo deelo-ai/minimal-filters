@@ -1,0 +1,47 @@
+----
+http://arxiv.org/abs/2201.13283v2 | On reversible asynchronous non-uniform cellular automata
+http://arxiv.org/abs/2304.00661v1 | On the Garden of Eden theorem for non-uniform cellular automata
+http://arxiv.org/abs/2112.08484v1 | On images of subshifts under injective morphisms of symbolic varieties
+http://arxiv.org/abs/2603.18183v1 | Around Gromov's injectivity lemma and applications to post-injunctive groups
+http://arxiv.org/abs/2208.13069v1 | On linear non-uniform cellular automata: duality and dynamics
+http://arxiv.org/abs/2209.06002v1 | Stable finiteness of twisted group rings and noisy linear cellular automata
+http://arxiv.org/abs/2210.00676v1 | Some pointwise and decidable properties of non-uniform cellular automata
+http://arxiv.org/abs/2602.07599v2 | Rational Transductors
+http://arxiv.org/abs/2101.02577v1 | Robust and Attack Resilient Logic Locking with a High Application-Level Impact
+----
+http://arxiv.org/abs/1710.08996v2 | Permutation Games for the Weakly Aconjunctive $μ$-Calculus
+----
+----
+http://arxiv.org/abs/2107.03229v2 | Syntactic Minimization of Nondeterministic Finite Automata
+----
+http://arxiv.org/abs/cs/0209018v2 | Probabilistic Reversible Automata and Quantum Automata
+http://arxiv.org/abs/1911.03609v1 | Cellular Automata: Reversibility, Semi-reversibility and Randomness
+http://arxiv.org/abs/1611.06840v1 | Minimal and Reduced Reversible Automata
+http://arxiv.org/abs/2411.14538v1 | A hierarchy of reversible finite automata
+http://arxiv.org/abs/1911.08393v1 | Quasigroup words and reversible automata
+http://arxiv.org/abs/quant-ph/0405174v1 | Reversible quantum cellular automata
+http://arxiv.org/abs/1507.05283v2 | Reversible Watson-Crick Automata
+http://arxiv.org/abs/2612.36610v1 | Bounds on the transformation of reversible automata with multiple initial states to two-way reversible automata
+http://arxiv.org/abs/0802.4365v2 | Construction of Reversible Lattice Molecular Automata
+http://arxiv.org/abs/2411.00721v2 | New classes of reversible cellular automata
+http://arxiv.org/abs/1903.06011v1 | On Finite $1$-Dimensional Cellular Automata: Reversibility and Semi-reversibility
+http://arxiv.org/abs/2608.20600v2 | A characterization of the reversibility of linear cellular automata
+http://arxiv.org/abs/quant-ph/0403107v3 | Quantum Walks and Reversible Cellular Automata
+http://arxiv.org/abs/2208.14720v1 | Reversible Computations of One-Way Counter Automata
+http://arxiv.org/abs/1211.7362v2 | The entropy and reversibility of cellular automata on Cayley tree
+http://arxiv.org/abs/2005.10126v1 | State Complexity of Reversible Watson-Crick Automata
+http://arxiv.org/abs/2105.12039v1 | Evolutionary Algorithms for Designing Reversible Cellular Automata
+http://arxiv.org/abs/1311.4297v2 | On generalization of reversible second-order cellular automata
+http://arxiv.org/abs/1502.01187v2 | Reversibility of d-State Finite Cellular Automata
+http://arxiv.org/abs/1609.09572v3 | Reversibility Problem of Multidimensional Finite Cellular Automata
+http://arxiv.org/abs/1606.02613v2 | Shortest Trajectories and Reversibility in Boolean Automata Networks
+http://arxiv.org/abs/2009.09122v1 | On complex dynamics from reversible cellular automata
+http://arxiv.org/abs/2211.01843v2 | Semicocycle discontinuities for substitutions and reverse-reading automata
+http://arxiv.org/abs/1503.05999v3 | On the Bernoulli Automorphism of Reversible Linear Cellular Automata
+http://arxiv.org/abs/1404.4519v1 | Trace Complexity of Chaotic Reversible Cellular Automata
+http://arxiv.org/abs/2507.15317v1 | On some Classes of Reversible 2-head Automata
+http://arxiv.org/abs/1106.2530v1 | Quantum Finite Automata and Probabilistic Reversible Automata: R-trivial Idempotent Languages
+http://arxiv.org/abs/2001.09675v1 | On computing the Lyapunov exponents of reversible cellular automata
+http://arxiv.org/abs/1811.04679v1 | On the existence of free subsemigroups in reversible automata semigroups
+http://arxiv.org/abs/2308.05808v1 | On (bi)reversible automata generating lamplighter groups
+----

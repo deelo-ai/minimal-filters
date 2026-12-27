@@ -1,0 +1,3 @@
+inf#1 {'00': '+', '0000': '-'} sep 3 chi_f 2.00 |P| 420 clique 4 sat(8)= False 15.0s
+inf#2 {'00': '-', '0000': '+'} sep 3 chi_f 2.00 |P| 420 clique 4 sat(8)= False 8.0s
+inf#3 {'0': '+', '000': '-', '0000': '-'} sep 3 chi_f 2.00 |P| 576 clique 4 sat(8)= False 21.7s

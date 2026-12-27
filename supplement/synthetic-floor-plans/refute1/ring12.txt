@@ -1,0 +1,1 @@
+{"spec": {"kind": "ring", "nseg": 12, "pseed": 1, "closed": true, "sensing": "type", "task": "room"}, "reach": 17, "unsat_at": 1, "min": 2, "t": 0.0}

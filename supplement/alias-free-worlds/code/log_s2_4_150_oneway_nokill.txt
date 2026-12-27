@@ -1,0 +1,13 @@
+oneway 4 150 {'agree': 150, 'refuted': 104, 'sim': 46}
+Traceback (most recent call last):
+  File "<workdir>/deep3/rev-polyk/code/test_struct2.py", line 40, in <module>
+    r = refute(W, Dt2, Do2)
+  File "<workdir>/deep3/rev-polyk/code/structref.py", line 138, in refute
+    if process(0, others0): return True
+       ~~~~~~~^^^^^^^^^^^^
+  File "<workdir>/deep3/rev-polyk/code/structref.py", line 121, in process
+    t2 = apply(g, t)
+  File "<workdir>/deep3/rev-polyk/code/structref.py", line 90, in apply
+    x = delta[z][x]   # must be defined (unkillable)
+        ~~~~~~~~^^^
+KeyError: 2

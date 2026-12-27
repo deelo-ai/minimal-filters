@@ -1,0 +1,10 @@
+['*', '1'] h 1 T 7 Pmax 4 |V| 26 cells 20 explicit cover valid True size 13 SAT(hT+2) False => min in [10,13] THRESHOLD-OK 0.0s
+['1'] h 1 T 7 Pmax 4 |V| 23 cells 19 explicit cover valid True size 12 SAT(hT+2) False => min in [10,12] THRESHOLD-OK 0.0s
+['1'] h 1 T 7 Pmax 4 |V| 23 cells 19 explicit cover valid True size 12 SAT(hT+2) False => min in [10,12] THRESHOLD-OK 0.0s
+['*', '1'] h 1 T 7 Pmax 4 |V| 26 cells 20 explicit cover valid True size 13 SAT(hT+2) False => min in [10,13] THRESHOLD-OK 0.0s
+['*', '0', '1'] h 2 T 7 Pmax 4 |V| 29 cells 27 explicit cover valid True size 20 SAT(hT+2) False => min in [17,20] THRESHOLD-OK 0.2s
+['*', '0', '1'] h 2 T 7 Pmax 4 |V| 29 cells 27 explicit cover valid True size 20 SAT(hT+2) False => min in [17,20] THRESHOLD-OK 0.2s
+['0', '1'] h 2 T 7 Pmax 4 |V| 26 cells 27 explicit cover valid True size 20 SAT(hT+2) False => min in [17,20] THRESHOLD-OK 0.2s
+['0'] h 1 T 7 Pmax 4 |V| 23 cells 19 explicit cover valid True size 12 SAT(hT+2) False => min in [10,12] THRESHOLD-OK 0.0s
+['*', '0', '1'] h 2 T 7 Pmax 4 |V| 29 cells 27 explicit cover valid True size 20 SAT(hT+2) False => min in [17,20] THRESHOLD-OK 0.2s
+['*', '0', '1'] h 2 T 7 Pmax 4 |V| 29 cells 27 explicit cover valid True size 20 SAT(hT+2) False => min in [17,20] THRESHOLD-OK 0.2s

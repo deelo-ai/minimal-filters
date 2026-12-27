@@ -1,0 +1,26 @@
+mpr	paper/e6f1482dce9908ede5d63bbce939385e9c099979?fields=title,abstract,year,venue,externalIds,openAccessPdf,citationCount,authors
+mpr_cit	CIT:e6f1482dce9908ede5d63bbce939385e9c099979
+mpr_ref	REF:e6f1482dce9908ede5d63bbce939385e9c099979
+zs22	paper/arXiv:2107.07111?fields=title,abstract,year,venue,externalIds,openAccessPdf,citationCount,authors
+zs22_cit	CIT:arXiv:2107.07111
+zs22_ref	REF:arXiv:2107.07111
+kls	paper/arXiv:2107.01566?fields=title,abstract,year,venue,externalIds,openAccessPdf,citationCount,authors
+kls_cit	CIT:arXiv:2107.01566
+kls_ref	REF:arXiv:2107.01566
+q_fhv	SEARCH:A multi-parameter analysis of hard problems on deterministic finite automata
+q_bm	SEARCH:The tractability frontier for NFA minimization
+q_gold	SEARCH:Complexity of automaton identification from given data
+q_jp	SEARCH:Optimal simulation of self-verifying automata by deterministic automata
+q_shim	SEARCH:Bounded realizability for LTL Shimakawa Hagihara Yonezaki
+q_pfl	SEARCH:State reduction in incompletely specified finite-state machines
+q_dc	SEARCH:don't care automata minimization
+q_sepnfa	SEARCH:minimal separating DFA regular languages complexity
+q_compr	SEARCH:learning automata from compressed samples
+q_gramm	SEARCH:grammar compressed sample DFA identification
+q_succol	SEARCH:succinct graph chromatic number approximation NEXP
+q_succap	SEARCH:approximability of succinct problems NEXP PCP
+q_sucpcp	SEARCH:short PCPs NEXP inapproximability succinct
+q_subcube	SEARCH:succinct covering problem subcube NEXP complete
+q_sepdfa2	SEARCH:separating automata NFA minimal DFA consistent NEXPTIME
+q_ufa	SEARCH:unambiguous automata DFA minimal size separation lower bound
+q_dfaid_auto	SEARCH:DFA identification from automata samples complexity

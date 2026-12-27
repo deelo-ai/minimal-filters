@@ -1,0 +1,6 @@
+unary ['4'] distinct 130 {('sep<=2',): 40, (3, 2.0, 'informative'): 10, (3, 2.5, 'informative'): 2, (3, 3.0, 'forced'): 48, (4, 2.5, 'informative'): 2, (4, 3.0, 'informative'): 4, (4, 4.0, 'forced'): 22, (5, 5.0, 'forced'): 2}
+  example informative {'00': '+', '0000': '-'} sep 3 chi_f 2.0
+  example informative {'00': '-', '0000': '+'} sep 3 chi_f 2.0
+  example informative {'0': '+', '000': '-', '0000': '-'} sep 3 chi_f 2.0
+  example informative {'0': '+', '00': '+', '0000': '-'} sep 4 chi_f 2.5
+  example informative {'0': '-', '000': '+', '0000': '+'} sep 3 chi_f 2.0

@@ -1,0 +1,4 @@
+K4^(3): chi=2 tau=2 predicted m=18 SAT@m=True UNSAT@m-1=True |Det|=28 clique=15 (0.3s)
+star+triple: chi=2 tau=2 predicted m=18 SAT@m=True UNSAT@m-1=True |Det|=28 clique=18 (0.1s)
+K3 + pendant: chi=3 tau=3 predicted m=20 SAT@m=True UNSAT@m-1=True |Det|=24 clique=20 (0.1s)
+ALL OK

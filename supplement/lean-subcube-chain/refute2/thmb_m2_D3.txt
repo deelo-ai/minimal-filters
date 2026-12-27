@@ -1,0 +1,1 @@
+m=2 D=3 T=15 P_max=13 threshold_regime=True families=6

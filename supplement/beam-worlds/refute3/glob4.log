@@ -1,0 +1,26 @@
+cap
+1 dir regions 69 cross 3 T 6 info 20708 minF 1 minW 1 OK
+cap
+3 dir regions 47 cross 1 T 4 info 5090 minF 1 minW 1 OK
+4 dir regions 61 cross 3 T 8 info 38914 minF 2 minW 2 OK
+5 dir regions 30 cross 0 T 2 info 2259 minF 1 minW 1 OK
+cap
+7 dir regions 35 cross 1 T 4 info 6831 minF 1 minW 1 OK
+cap
+cap
+cap
+cap
+12 dir regions 72 cross 3 T 7 info 698 minF 1 minW 1 OK
+cap
+cap
+15 dir regions 51 cross 1 T 4 info 223 minF 1 minW 1 OK
+cap
+cap
+18 dir regions 101 cross 3 T 8 info 965 minF 1 minW 1 OK
+19 dir regions 53 cross 3 T 6 info 22969 minF 1 minW 1 OK
+20 dir regions 39 cross 1 T 4 info 7895 minF 2 minW 2 OK
+21 dir regions 39 cross 1 T 4 info 4606 minF 1 minW 1 OK
+cap
+cap
+cap
+summary {True: 11}

@@ -1,0 +1,2 @@
+sep(A5)= 3 chi(Dist)= 3 chi_f(Dist)=2.5000
+|D_k| 2000

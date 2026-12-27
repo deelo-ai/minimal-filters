@@ -1,0 +1,27 @@
+  note: crude 2^(k+2p) bound not yet valid at D=2 p=4 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=2 p=5 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=2 p=6 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=3 p=4 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=3 p=5 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=3 p=6 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=3 p=7 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=3 p=8 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=3 p=9 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=3 p=10 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=3 p=11 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=4 p=4 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=4 p=5 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=4 p=6 (small p); refined bound and gap hold
+  note: crude 2^(k+2p) bound not yet valid at D=4 p=7 (small p); refined bound and gap hold
+D>=2 rows 50 fail 0
+D=1 p=k=8: log2(B/A)=4.8, k=8, 2k-2p=0, crude bound 2^(k+2p) holds: True
+D=1 p=k=16: log2(B/A)=11.9, k=16, 2k-2p=0, crude bound 2^(k+2p) holds: True
+D=1 p=k=32: log2(B/A)=27.0, k=32, 2k-2p=0, crude bound 2^(k+2p) holds: True
+eps 0.05 D 77
+eps 0.1 D 37
+eps 0.3 D 10
+eps 0.5 D 5
+eps 0.81 D 2
+eps 0.9 D 2
+eps 0.99 D 2
+OK

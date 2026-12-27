@@ -1,0 +1,1 @@
+G 5 id k= 30 cands= 1081 UNSAT 3.0s

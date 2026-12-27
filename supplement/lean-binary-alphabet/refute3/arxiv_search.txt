@@ -1,0 +1,16 @@
+arXiv Query: search_query=abs:"combinatorial filter"&amp;id_list=&amp;start=0&amp;max_results=50</title>
+Improper Filter Reduction</title>
+Cover Combinatorial Filters and their Minimization Problem (Extended Version)</title>
+Accelerating combinatorial filter reduction through constraints</title>
+On nondeterminism in combinatorial filters</title>
+Toward a language-theoretic foundation for planning and filtering</title>
+Quantum-Inspired Episode Selection for Monte Carlo Reinforcement Learning via QUBO Optimization</title>
+A general class of combinatorial filters that can be minimized efficiently</title>
+A fixed-parameter tractable algorithm for combinatorial filter reduction</title>
+----
+arXiv Query: search_query=abs:"combinatorial filters" AND abs:formal&amp;id_list=&amp;start=0&amp;max_results=50</title>
+Accelerating combinatorial filter reduction through constraints</title>
+Toward a language-theoretic foundation for planning and filtering</title>
+----
+arXiv Query: search_query=abs:"procrustean filter"&amp;id_list=&amp;start=0&amp;max_results=50</title>
+----

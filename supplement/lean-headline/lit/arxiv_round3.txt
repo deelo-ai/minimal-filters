@@ -1,0 +1,26 @@
+== all:NEXP+AND+all:formalization
+arXiv Query: search_query=all:NEXP AND all:formalization&amp;id_list=&amp;start=0&amp;max_results=10	http://arxiv.org/abs/1312.4114v1
+EGuaranteeNash for Boolean Games is NEXP-Hard	http://arxiv.org/abs/2402.03689v2
+No-exclaves percolation on random networks	http://arxiv.org/abs/cs/0102013v5
+Quantum Multi-Prover Interactive Proof Systems with Limited Prior Entanglement	http://arxiv.org/abs/2405.02232v1
+From Proof Complexity to Circuit Complexity via Interactive Protocols	http://arxiv.org/abs/2305.11811v1
+Monte-Carlo Search for an Equilibrium in Dec-POMDPs	http://arxiv.org/abs/2206.05243v1
+Quantum space, ground space traversal, and how to embed multi-prover interactive proofs into unentanglement	http://arxiv.org/abs/2405.07373v3
+From Probability to Counterfactuals: the Increasing Complexity of Satisfiability in Pearl's Causal Hierarchy	http://arxiv.org/abs/2612.11016v2
+Combining Shapes and Rules (Extended Version)	http://arxiv.org/abs/1104.4306v1
+Quantitative Synthesis for Concurrent Programs	http://arxiv.org/abs/2506.03613v1
+== all:Lean+AND+all:mechanized+AND+all:reduction+AND+all:hardness
+arXiv Query: search_query=all:Lean AND all:mechanized AND all:reduction AND all:hardness&amp;id_list=&amp;start=0&amp;max_results=10	http://arxiv.org/abs/2612.18682v1
+Machine-Checking Two Years of Database Theory Complexity Results, with Logic and with Machines	
+== all:%22proof+assistant%22+AND+all:NP-hardness
+arXiv Query: search_query=all:"proof assistant" AND all:NP-hardness&amp;id_list=&amp;start=0&amp;max_results=10	http://arxiv.org/abs/2306.08375v1
+Verification of NP-hardness Reduction Functions for Exact Lattice Problems	http://arxiv.org/abs/2608.25220v1
+FLARE: Verifying MILP Reformulations with LLM-Based Theorem Proving	http://arxiv.org/abs/2605.16523v1
+End-to-End Formalization of Quantum Error Correction	
+== all:tiling+AND+all:NEXP+AND+all:Coq
+arXiv Query: search_query=all:tiling AND all:NEXP AND all:Coq&amp;id_list=&amp;start=0&amp;max_results=10	
+== all:%22minimal+separating%22+AND+all:automata
+arXiv Query: search_query=all:"minimal separating" AND all:automata&amp;id_list=&amp;start=0&amp;max_results=10	http://arxiv.org/abs/2405.18871v1
+DFAMiner: Mining minimal separating DFAs from labelled samples	http://arxiv.org/abs/2605.15294v1
+An $L^{\#}$ Based Algorithm for Active Learning of Minimal Separating Automata	http://arxiv.org/abs/2411.08815v2
+Learning real-time one-counter automata using polynomially many queries	
