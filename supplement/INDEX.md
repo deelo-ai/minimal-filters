@@ -1,37 +1,31 @@
-# Index of results
+# Index of Results
 
-This index lists every numbered theorem, proposition, corollary, conjecture and open problem in the two
-papers, and the lemmas that the papers' status appendices track. For each one it gives:
+This index maps every numbered theorem, proposition, corollary, conjecture, and open problem in both papers — along with the lemmas tracked by each paper's verification appendix — to its supporting evidence:
 
-- where the full proof is;
-- the Lean file and the main Lean declarations, if any;
-- a command that checks it on small instances, if there is one;
-- its verification status.
+- where to find the complete proof;
+- the corresponding Lean 4 file and main declarations, where formalized;
+- a reproduction command that checks the result on small instances, where applicable;
+- its overall verification status.
 
-Numbers are as printed in [`papers/theory.pdf`](../papers/theory.pdf) and
-[`papers/robotics.pdf`](../papers/robotics.pdf). The status is summarised from each paper's Appendix A, which
-is authoritative. The folder notes use internal names for results (for example "Theorem N1" or "Theorem B");
-the [folder list](#supplement-folders) at the end gives the paper numbers, and
-[Labels of the earlier report](#labels-of-the-earlier-report-pfdmtex) translates references to `pfdm.tex`.
+All result numbers match [`papers/theory.pdf`](../papers/theory.pdf) and [`papers/robotics.pdf`](../papers/robotics.pdf). Status summaries are condensed from Appendix A of each paper, which is authoritative. Because the working reports inside `supplement/` sometimes use internal track names or labels (such as "Theorem N1" or "Theorem B"), the [Supplement folders](#supplement-folders) section below cross-references them to the paper numbers, and [Labels of the earlier report](#labels-of-the-earlier-report-pfdmtex) translates legacy references to `pfdm.tex`.
 
-**Status words.**
+### Verification Labels
 
-- *Lean*: a Lean 4 + Mathlib proof with no `sorry`, using only the standard axioms.
-- *Lean core*: only the named combinatorial core is formalised.
-- *Paper*: a written proof, checked by separate AI agents (*checking agents*). No result has been checked by a human expert.
-- *Computation*: exact checks on small instances.
-- *Cited*: an external theorem that was not re-proved.
+- **Lean:** Formalized in Lean 4 + Mathlib with no `sorry`, depending only on standard axioms.
+- **Lean core:** Only the named combinatorial core is formalized in Lean.
+- **Paper:** Written proof audited by separate AI agents (*checking agents*). No result has been reviewed by a human expert.
+- **Computation:** Exact verification on finite test instances.
+- **Cited:** External theorem from the literature, not re-proved here.
 
-**Running the checks.** All commands run from the repository root.
+### Running the Checks
 
-- Python needs `python-sat`, plus `numpy` and `scipy` for the LP checks.
-- Lean needs the `lean/` project to be set up once: `(cd lean && lake exe cache get && lake build)`.
-- A Lean file is checked with `(cd lean && lake env lean ../supplement/<path>)`. The table lists only the path.
-  Exceptions: the multi-module developments in `lean-headline/work/` and `lean-subcube-chain/` are built with
-  their folder's `build.sh`, and `lean-headline/refute3/lean/Cheat.lean` needs the headline build first (see
-  the Thm 7.1 row).
-- The text after "→" is the end of the expected output.
-- Commands marked † need data that is not in the repository (see [`docs/DATA.md`](../docs/DATA.md)).
+Run all commands from the repository root:
+
+- **Python:** Requires `python-sat`, plus `numpy` and `scipy` for the linear-programming checks.
+- **Lean:** Initialize the `lean/` project once with `(cd lean && lake exe cache get && lake build)`.
+- **Single Lean files:** Check with `(cd lean && lake env lean ../supplement/<path>)` (the tables below list only `<path>`). Two multi-module developments — `lean-headline/work/` and `lean-subcube-chain/` — use their own `build.sh` scripts, and `lean-headline/refute3/lean/Cheat.lean` requires the headline build first (see the Thm 7.1 row).
+- Text after `→` indicates the tail of the expected output.
+- Commands marked `†` require external building-map datasets not included in this repository (see [`docs/DATA.md`](../docs/DATA.md)).
 
 ## Theory paper
 
@@ -179,60 +173,54 @@ Each topic folder's `README.md` ends with its full reproduction commands.
 | Thm 7.6 | Localisation-status reporter: L_st = N₃ + χ′_s(G₃) + 1 | §7.4 (outline); `real-building-maps/theorem_idbeams.md` Theorem 2 | – | `(cd supplement/real-building-maps/code && python3 -I idbeam_small_L.py 5)` → `# n=5: 21 graphs, 0 mismatches` | Paper, computation |
 | §8 | Certified minima on 20 ipa maps and 1,000 HouseExpo plans | §8; [`real-building-maps/README.md`](real-building-maps/README.md), [`certified-solver/README.md`](certified-solver/README.md) | certificate lemmas: `certified-solver/lean/` | solver cross-check: `(cd supplement/certified-solver && python3 -B test_cross.py 50)` → `instances 50 mismatches 0`; certificates: † `python3 -I supplement/certified-solver/check_cert.py <filter.json> <cert.json>` (needs `drat-trim` for SAT lower bounds) | Certificates checked by an independent checker and `drat-trim` |
 
-The Lean files of the robotics paper are listed in its Appendix B. Each file is checked on its own with
-`(cd lean && lake env lean ../supplement/<topic>/lean/<File>.lean)`.
+The Lean files for the robotics paper are listed in its Appendix B. Each file can be checked individually with `(cd lean && lake env lean ../supplement/<topic>/lean/<File>.lean)`.
 
 ## Supplement folders
 
-The folder names were chosen for this repository. Each folder `README.md` is the working report behind
-the paper sections it supports; the notes and logs inside often use the internal track name given in
-brackets, and internal names for results, given here in quotation marks after the paper number.
-[`docs/PROCESS.md`](../docs/PROCESS.md) explains the rounds.
+Each directory below has a descriptive name chosen for this repository, and its `README.md` is the working report behind the paper sections it supports. Because internal notes and logs often use the original research-track names (shown in brackets) and internal theorem labels (shown in quotation marks after the paper number), this list serves as a Rosetta Stone. See [`docs/PROCESS.md`](../docs/PROCESS.md) for background on the research rounds.
 
 **Theory paper**
 
-- [`sso-nexp-hardness/`](sso-nexp-hardness/) [sso-hard]: the second proof of Thm 1.1 (§7.3, "Theorems 1–3"; historically the first); colour compression (Lemma 5.4); the spine-restricted Bin′ and the UFA results (Thm 8.1).
-- [`subcube-hit/`](subcube-hit/) [sso-upper]: Thm 4.4 ("Theorem N1"), Thm 3.1 ("Theorem C"), Thm 5.2 ("Theorem B"), the gadget (Lemma 4.2, "Lemma N.1"), Lemma 4.3 ("Lemma N.2") and its DFA-size measurements, Lemmas 2.6 and 2.9.
-- [`lean-headline/`](lean-headline/) [lean-rest]: the Lean theorem of Thm 7.1 (`Headline.MAIN`, in `work/`), its build script, mutation tests and the `TRIVIAL_MAIN` counterexample.
-- [`lean-subcube-chain/`](lean-subcube-chain/) [lean-subcube]: the earlier Lean chain Tiling → SUBCUBE-HIT → SSO, superseded by `lean-headline/`; also the Lemma 4.3 cross-check.
-- [`lean-binary-alphabet/`](lean-binary-alphabet/) [lean-bin]: the original Lean development of Bin(G) (Thm 6.2, "Theorem `thm:B`" of the earlier report), now included in `lean-headline/work/`.
-- [`ufa-hardness-second-proof/`](ufa-hardness-second-proof/) [ufa-indep]: the second proof of Thm 8.1, with Lemmas 8.3–8.4 and Thm 8.5 (the Helly step), and the checks of Thm 6.2.
-- [`union-inapprox-base/`](union-inapprox-base/) [approx]: base lemmas and Hypothesis H for union inapproximability (first exponent 1/2); `earlier-notes/` holds the cited notes [O2].
-- [`union-inapprox/`](union-inapprox/) [approx-deps]: Lemma 9.1 and Thm 9.2 ("Theorem N"), the 2^(n^(1−ε)) inapproximability.
-- [`exact-spec-gap-products/`](exact-spec-gap-products/) [gap-closure]: products and co-normal powers (Thm 9.4, "Theorem P"), Thm 9.5 ("Theorem G"), Appendix C items 1–2 ("Theorem A"), Conj C.1 ("Conjecture M").
-- [`exact-spec-gap-transfer/`](exact-spec-gap-transfer/) [sso-gap]: the transfer of gaps to SSO filters, the product calculus and the floor identity used in Thm 5.2 and Appendix C item 3.
-- [`exact-spec-cell-barrier/`](exact-spec-cell-barrier/) [gap-lc]: Appendix C item 3 (no multiplicative gap from cell-certified soundness) and item 5 (the family Y_n).
-- [`exact-spec-wildcard-barrier/`](exact-spec-wildcard-barrier/) [gap-lp]: Appendix C item 4 (the cap on wildcard designs), and covering arrays.
-- [`fixed-k/`](fixed-k/) [param]: Thm 10.1 ("Theorems A–D and T"): fixed k, ETH-tight bounds, padding.
-- [`bounded-nondeterminism/`](bounded-nondeterminism/) [intermediate]: Thm 10.2 ("Theorems 1, 3, 4"), the n^Θ(g) classification.
-- [`literature-check/`](literature-check/) [novelty2]: the literature and novelty checks behind §11 (related work), with the search scripts.
+- [`sso-nexp-hardness/`](sso-nexp-hardness/) `[sso-hard]`: second proof of Thm 1.1 (§7.3, "Theorems 1–3"; historically the first); colour compression (Lemma 5.4); spine-restricted $\mathrm{Bin}'$ and UFA hardness (Thm 8.1).
+- [`subcube-hit/`](subcube-hit/) `[sso-upper]`: Thm 4.4 ("Theorem N1"), Thm 3.1 ("Theorem C"), Thm 5.2 ("Theorem B"), the antipodal bit gadget (Lemma 4.2, "Lemma N.1"), Lemma 4.3 ("Lemma N.2") and its DFA-size measurements, and Lemmas 2.6 and 2.9.
+- [`lean-headline/`](lean-headline/) `[lean-rest]`: the unified Lean theorem of Thm 7.1 (`Headline.MAIN`, in `work/`), its build script, mutation tests, and the `TRIVIAL_MAIN` counterexample.
+- [`lean-subcube-chain/`](lean-subcube-chain/) `[lean-subcube]`: earlier Lean chain $\text{Tiling} \to \text{SUBCUBE-HIT} \to \text{SSO}$ (superseded by `lean-headline/`), plus the Lemma 4.3 cross-check.
+- [`lean-binary-alphabet/`](lean-binary-alphabet/) `[lean-bin]`: original Lean development of $\mathrm{Bin}(G)$ (Thm 6.2, labelled `thm:B` in the earlier report), now integrated into `lean-headline/work/`.
+- [`ufa-hardness-second-proof/`](ufa-hardness-second-proof/) `[ufa-indep]`: second proof of Thm 8.1, including Lemmas 8.3–8.4, Thm 8.5 (the Helly step), and computational checks of Thm 6.2.
+- [`union-inapprox-base/`](union-inapprox-base/) `[approx]`: foundational lemmas and Hypothesis H for union inapproximability (initial exponent $1/2$); `earlier-notes/` holds the cited notes `[O2]`.
+- [`union-inapprox/`](union-inapprox/) `[approx-deps]`: Lemma 9.1 and Thm 9.2 ("Theorem N"), establishing $2^{n^{1-\varepsilon}}$ inapproximability.
+- [`exact-spec-gap-products/`](exact-spec-gap-products/) `[gap-closure]`: products and co-normal powers (Thm 9.4, "Theorem P"), Thm 9.5 ("Theorem G"), Appendix C items 1–2 ("Theorem A"), and Conj C.1 ("Conjecture M").
+- [`exact-spec-gap-transfer/`](exact-spec-gap-transfer/) `[sso-gap]`: transferring gaps to SSO filters, the product calculus, and the floor identity used in Thm 5.2 and Appendix C item 3.
+- [`exact-spec-cell-barrier/`](exact-spec-cell-barrier/) `[gap-lc]`: Appendix C item 3 (no multiplicative gap from cell-certified soundness) and item 5 (the family $Y_n$).
+- [`exact-spec-wildcard-barrier/`](exact-spec-wildcard-barrier/) `[gap-lp]`: Appendix C item 4 (the cap on wildcard designs) and covering arrays.
+- [`fixed-k/`](fixed-k/) `[param]`: Thm 10.1 ("Theorems A–D and T"): fixed $k$, ETH-tight exponents, and padding.
+- [`bounded-nondeterminism/`](bounded-nondeterminism/) `[intermediate]`: Thm 10.2 ("Theorems 1, 3, 4"): the $n^{\Theta(g)}$ classification.
+- [`literature-check/`](literature-check/) `[novelty2]`: literature and novelty audits behind §11 (related work), together with the search scripts.
 
 **Robotics paper**
 
-- [`wafr22-smo-literal/`](wafr22-smo-literal/) [semantics]: Thm 3.3, fm(df → smo) under the literal reading R2, and Lemma 3.2 ("Lemma S").
-- [`wafr22-smo-relaxed/`](wafr22-smo-relaxed/) [semR1]: Thm 3.4, fm(df → smo) under the relaxed reading R1; Obs 3.5; Prop 3.10 (the sso barrier).
-- [`wafr22-sso-open-half/`](wafr22-sso-open-half/) [sso-r1]: Thm 3.7, Lemma 3.9, Thm 3.11 (probe collapse), Problem 3.12 and the refuted tracker route.
-- [`beam-worlds/`](beam-worlds/) [robot]: the beam-world model (Lemma 4.1), universality (Thm 4.2), one label (Prop 4.4) and the k = 1 classification (Thm 5.1).
-- [`alias-free-worlds/`](alias-free-worlds/) [rev-polyk]: injective worlds: Lemma 5.3, Thm 5.5 (coNP verification), Cors 5.6–5.8.
-- [`permutation-and-reversible-worlds/`](permutation-and-reversible-worlds/) [reversible]: Thm 5.9 (coset automata), Cor 5.10, and Thm 5.11 (binary budgets on reversible worlds).
-- [`corridors/`](corridors/) [statecx]: Thm 6.1, the corridor bound 2^(n−1); `session1/` holds the first session's scripts.
-- [`corridor-tightness-and-ring/`](corridor-tightness-and-ring/) [conjC]: Prop 6.2 (tightness of the corridor bound), Thm 6.3 (the ring, 2^n − 1), and the C search programs.
-- [`synthetic-floor-plans/`](synthetic-floor-plans/) [robot-case]: Thm 6.4 (corridors with offices), and the 761-plan synthetic study (`runs.tar.xz`).
-- [`real-building-maps/`](real-building-maps/) [robot-real]: Lemma 7.2, Thms 7.3, 7.4, 7.6 and Cor 7.5 (`theorem_idbeams.md`), the §8 study on ipa and HouseExpo maps, the certificates in `r3/`, the CSVs behind the figures, and the rewiring control.
-- [`certified-solver/`](certified-solver/) [algo]: the exact solver `lazymin.py`, the independent certificate checker `check_cert.py`, the certificate Lean lemmas, and benchmarks (§8).
+- [`wafr22-smo-literal/`](wafr22-smo-literal/) `[semantics]`: Thm 3.3, $\mathrm{fm}(\mathrm{df} \to \mathrm{smo})$ under the literal reading R2, and Lemma 3.2 ("Lemma S").
+- [`wafr22-smo-relaxed/`](wafr22-smo-relaxed/) `[semR1]`: Thm 3.4, $\mathrm{fm}(\mathrm{df} \to \mathrm{smo})$ under the relaxed reading R1; Obs 3.5; and Prop 3.10 (the `sso` barrier).
+- [`wafr22-sso-open-half/`](wafr22-sso-open-half/) `[sso-r1]`: Thm 3.7, Lemma 3.9, Thm 3.11 (probe collapse), Problem 3.12, and the refuted tracker route.
+- [`beam-worlds/`](beam-worlds/) `[robot]`: the beam-world model (Lemma 4.1), universality (Thm 4.2), one undirected label (Prop 4.4), and the $k = 1$ classification (Thm 5.1).
+- [`alias-free-worlds/`](alias-free-worlds/) `[rev-polyk]`: injective worlds — Lemma 5.3, Thm 5.5 (coNP verification), and Cors 5.6–5.8.
+- [`permutation-and-reversible-worlds/`](permutation-and-reversible-worlds/) `[reversible]`: Thm 5.9 (coset automata), Cor 5.10, and Thm 5.11 (binary budgets on reversible worlds).
+- [`corridors/`](corridors/) `[statecx]`: Thm 6.1, the $2^{n-1}$ corridor bound (`session1/` holds the first session's scripts).
+- [`corridor-tightness-and-ring/`](corridor-tightness-and-ring/) `[conjC]`: Prop 6.2 (tightness of the corridor bound), Thm 6.3 (the $2^n - 1$ ring bound), and the C search programs.
+- [`synthetic-floor-plans/`](synthetic-floor-plans/) `[robot-case]`: Thm 6.4 (corridors with offices) and the 761-plan synthetic study (`runs.tar.xz`).
+- [`real-building-maps/`](real-building-maps/) `[robot-real]`: Lemma 7.2, Thms 7.3, 7.4, 7.6, and Cor 7.5 (`theorem_idbeams.md`), the §8 study on `ipa` and HouseExpo maps, certificates in `r3/`, figure CSVs, and the rewiring control.
+- [`certified-solver/`](certified-solver/) `[algo]`: the exact solver `lazymin.py`, independent certificate checker `check_cert.py`, Lean certificate lemmas, and §8 benchmarks.
 
 **Shared**
 
-- [`lib/`](lib/): the shared Python library (filters, exact minimisers, gadgets), with unit tests.
-- [`../lean/`](../lean/): the Lean project that every Lean file is checked against. `Pfdm/Filter.lean` holds the Zhang–Shell definitions.
+- [`lib/`](lib/): shared Python library (filters, exact minimizers, gadgets) and its unit tests.
+- [`../lean/`](../lean/): the Lake project against which every Lean file is checked; `Pfdm/Filter.lean` formalizes the Zhang–Shell definitions.
 
 ## Labels of the earlier report (`pfdm.tex`)
 
-Many folder notes, scripts and Lean comments cite `pfdm.tex`. This was the project's earlier report (see
-[`docs/PROCESS.md`](../docs/PROCESS.md)). It is not included, because the theory paper supersedes it and
-contains every result of it that is used here. Its labels and sections correspond to the theory paper as
-follows. Warning: the label `thm:B` of `pfdm.tex` is the alphabet reduction, now **Thm 6.2**; it is not the
-theory paper's Thm 5.2, which the folder notes call "Theorem B".
+Many working notes, scripts, and Lean comments refer to `pfdm.tex`, the project's earlier draft (see [`docs/PROCESS.md`](../docs/PROCESS.md)). That draft is not included because the theory paper supersedes it and incorporates every result needed here. The table below translates its legacy labels into the current theory paper.
+
+> **Note:** In `pfdm.tex`, the label `thm:B` referred to the alphabet reduction (now **Thm 6.2**), *not* to the theory paper's Thm 5.2 (which later working notes call "Theorem B").
 
 | `pfdm.tex` label or section | What it is | In `papers/theory.pdf` |
 |---|---|---|

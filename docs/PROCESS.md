@@ -1,164 +1,126 @@
-# How this work was done
+# How This Work Was Produced
 
-This is a factual record of how the two papers in `papers/` were produced. All research, refereeing and
-writing was done with Claude (Anthropic), working as a team of AI agents run by orchestration scripts. The
-checks were made by other agents of the same model family, called *checking agents* in the papers and
-*refuters* in the folder notes. No human expert took part in the research or the
-refereeing.
+This document gives a factual account of how the two papers in [`papers/`](../papers/) were developed and verified. All research, adversarial checking, and writing were carried out with Claude (Anthropic), orchestrated as a multi-agent research workflow. Independent verification was performed by separate agents from the same model family — referred to as *checking agents* in the papers and *refuters* in the working notes. No human expert participated in the research or the refereeing.
 
-## Goal
+## Objective
 
-The aim was to answer the question of Zhang and Shell (ICRA 2022, §V-B): is PFDM-DEC in PSPACE? After that,
-the aim was to find out what the answer means for robot filters in practice.
+The project began with a single question raised by Zhang and Shell (ICRA 2022, §V-B): does **PFDM-DEC** lie in **PSPACE**? Once that question was answered, the focus expanded to understand what the complexity landscape implies for robotic combinatorial filters in practice.
 
-## Method
+## Research Workflow
 
-The research was split into *tracks*, one question per track. Every track went through the same four steps:
+Work was organized into focused *tracks*, each dedicated to a single research question. Every track followed the same four-stage cycle:
 
-1. **Explore.** One agent works on the question and writes up its results.
-2. **Refute.** Three independent checking agents (refuters) attack the write-up. Between them they cover the correctness of
-   the proofs, computation (independent re-implementations and counterexample searches) and the
-   literature (prior work and novelty). Their work is kept in `refute1/`, `refute2/` and `refute3/` in
-   the track's folder.
-3. **Deepen.** The explorer answers the refuters, fixes or withdraws claims, and writes the track's final
-   report. This is now the `README.md` of the folder in `supplement/`, and it lists what changed and why.
-4. **Synthesise.** At the end of each round, one agent reads all the reports. It re-runs a sample of the
-   Lean files and computations itself, and grades every result. The three syntheses, and the
-   synthesis agents' own spot checks, are kept in `docs/internal-reviews/` as the record of these grades.
+1. **Explore.** A research agent investigates the question, develops proofs and experiments, and produces a draft report.
+2. **Refute.** Three independent checking agents (*refuters*) audit the draft from complementary angles: proof correctness, independent computational re-implementation and counterexample search, and literature/novelty review. Their raw working notes are preserved under `refute1/`, `refute2/`, and `refute3/` inside each track folder.
+3. **Deepen.** The exploring agent responds to every critique, repairs or withdraws flawed claims, and writes the track's final report. That report is preserved as the `README.md` inside each [`supplement/`](../supplement/) folder and includes a log of what changed and why.
+4. **Synthesize.** At the close of each round, a synthesis agent reviews all track reports, re-runs a sample of the Lean proofs and scripts from scratch, and assigns grades to each surviving result. The three synthesis reports and their spot-check logs are archived in [`docs/internal-reviews/`](internal-reviews/).
 
-## The earlier version
+## Background: The Earlier Version
 
-The work started from an earlier version of this project, written by an earlier team of AI agents. It
-proved PFDM-DEC NEXP-complete for binary k under union semantics. An independent review was deliberately
-harsh: eight review tracks, then twelve refuters, three on each of four central claims. It found the
-headline theorem correct, and its core reduction machine-checked against faithful definitions. It also
-found several other claims false or overstated. The present papers supersede that version, and it is not
-included here. The theory paper restates the earlier reduction and its consequences, with proofs, in its
-Appendix B, taking the review's corrections into account. Folder notes, scripts and Lean comments still
-cite it as `pfdm.tex`; `supplement/INDEX.md` ("Labels of the earlier report") maps its labels to the
-theory paper. The earlier Lean project lives on as `lean/`,
-and its Python library as `supplement/lib/`.
+This repository builds upon an earlier draft of the project produced by a previous multi-agent run, which showed that PFDM-DEC with binary $k$ is NEXP-complete under union semantics. That earlier draft underwent an intentionally strict review (eight review tracks followed by twelve refuters, three on each of four central claims). The review confirmed that the headline theorem was sound and that its core reduction had been machine-checked against faithful definitions, while uncovering several other claims that were false or overstated.
 
-## Round 1 (10 tracks)
+The two papers in `papers/` supersede that earlier draft, which is therefore omitted here. Appendix B of the theory paper restates the earlier union-semantics reduction and its consequences in full, incorporating the review's corrections. Some working notes, scripts, and Lean comments still refer to the earlier draft as `pfdm.tex`; the section ["Labels of the earlier report"](../supplement/INDEX.md#labels-of-the-earlier-report-pfdmtex) in `supplement/INDEX.md` maps those legacy labels to the current theory paper. The original Lean project remains in [`lean/`](../lean/), and the shared Python utilities live in [`supplement/lib/`](../supplement/lib/).
+
+## Round 1 (10 Tracks)
 
 **Established:**
 
-- SSO PFDM-DEC with binary k is NEXP-complete, already for acyclic filters with 2 observations and
-  2 colours. Equivalently, minimal DFA separation of two disjoint finite NFA languages is NEXP-complete.
-  Three independent routes gave this.
-- SUBCUBE-HIT is NEXP-complete.
-- Hardness for unambiguous automata, and NP membership when one side is a DFA.
-- Union inapproximability within 2^(n^(1/2−ε)).
-- The n^Θ(g) classification for bounded nondeterminism, and ETH-tight bounds for fixed k.
-- fm(df → smo) is PSPACE-complete under the literal reading of WAFR 2022.
-- The corridor bound 2^(n−1).
-- The k = 1 classification for beam worlds, and the universality of planar beam worlds.
-- A certified exact solver: 218 of 218 optima certified, but no speed-up over a strong eager baseline.
+- **Exact-specification NEXP-completeness:** SSO PFDM-DEC with binary $k$ is NEXP-complete, even for acyclic filters with 2 observations and 2 colours. Equivalently, minimal complete DFA separation of two disjoint finite NFA languages is NEXP-complete. Three independent reductions confirmed this.
+- **SUBCUBE-HIT:** Proved NEXP-complete.
+- **Unambiguous vs. deterministic presentations:** Hardness extends to unambiguous automata (UFAs), while the problem drops into NP when one side is a DFA.
+- **Union inapproximability:** Proved hard to approximate within $2^{n^{1/2-\varepsilon}}$.
+- **Fine-grained regimes:** Established the $n^{\Theta(g)}$ classification for bounded nondeterminism and ETH-tight bounds for fixed $k$.
+- **WAFR 2022 (`smo`, literal reading):** Proved $\mathrm{fm}(\mathrm{df} \to \mathrm{smo})$ is PSPACE-complete under the literal reading of WAFR 2022.
+- **Corridors:** Proved the $2^{n-1}$ state bound for monotone corridors.
+- **Beam worlds:** Classified the $k = 1$ case and proved universality of planar beam worlds.
+- **Certified exact solver:** Certified optima on 218 of 218 test instances (though without a speed-up over a strong eager baseline).
 
-**Withdrawn:** a Σ₂P collapse; "one undirected label is coNP-complete", replaced by min ≤ 2; the solver's
-speed claims, which came from a weak baseline; "compatible iff union consistent"; and a side track's
-claim to the first untimed NEXP bounded-synthesis result, with its 2^m state bound, to which a refuter
-found a counterexample. Neither paper uses that track, and it is not kept.
+**Withdrawn in Round 1:**
 
-## Round 2 (10 tracks)
+- A claimed $\Sigma_2^P$ collapse;
+- "One undirected label is coNP-complete" (replaced by the bound $\min \le 2$);
+- Speed-up claims for the certified solver, which had been measured against a weak baseline;
+- The equivalence "compatible iff union consistent";
+- A side track claiming the first untimed NEXP bounded-synthesis result with a $2^m$ state bound, after a refuter constructed a counterexample (neither paper uses this track, and it is omitted from the repository).
 
-**Established:**
-
-- The union inapproximability exponent was raised from 1/2 to 1 − ε.
-- The ring needs 2^n − 1 states, and the corridor bound is tight for n ≤ 28 and n = 30 (computer-assisted).
-- The binary-alphabet reduction and the chain Tiling → SUBCUBE-HIT → SSO were checked in Lean.
-- Binary-k minimisation is NEXP-complete on reversible, alias-free beam worlds.
-- Coset automata are optimal in permutation worlds.
-- The corridor-with-offices theorem, and a certified study on 761 synthetic floor plans.
-- fm(df → smo) is PSPACE-complete under the relaxed reading too. The sso half stays open.
-- A second, independent proof of the unambiguous-automata hardness.
-
-**Withdrawn or corrected:** novelty estimates for Moreira–Pighizzini–Reis (their paper was still unread
-and was recorded as a blocker for submission); "end to end" wording for the Lean chain; "machine-checked"
-and "sharp" wording for a gap ceiling; a parameter slip in the approximation proof; "one-way doors are
-monotone" (a 2 → 7 counterexample); "settles O1".
-
-## Round 3 (7 tracks)
-
-Round 3 attacked the two weaknesses left after round 2. The gaps for exact specifications were only
-additive, and there were no real robotics data.
+## Round 2 (10 Tracks)
 
 **Established:**
 
-- The whole chain Tiling → SUBCUBE-HIT → SSO (2 observations, 2 colours, acyclic) → separation became one
-  Lean theorem, `Headline.MAIN`, with polynomial size bounds.
-- In alias-free worlds, verification is in coNP, small-estimator existence is in Σ₂P, and k = 1 is
-  coNP-complete.
-- For exact specifications, NP-hardness of approximation within 2^(N^δ), and a package of barriers to
-  multiplicative NEXP-hard gaps.
-- Closed forms for unique doorway beams (the core in Lean), and certified minima on 20 ipa maps and
-  1,000 HouseExpo plans.
-- The probe collapse for the sso half (in Lean). The "tracker" route to the sso half was refuted.
+- Improved the union-semantics inapproximability exponent from $1/2$ to $1 - \varepsilon$.
+- Proved that a two-letter ring requires $2^n - 1$ states, and verified tightness of the $2^{n-1}$ corridor bound for $n \le 28$ and $n = 30$ (computer-assisted).
+- Formalized in Lean 4 both the binary-alphabet reduction and the chain $\text{Tiling} \to \text{SUBCUBE-HIT} \to \text{SSO}$.
+- Proved binary-$k$ minimization remains NEXP-complete on reversible, alias-free beam worlds.
+- Showed that coset automata are optimal in permutation worlds.
+- Proved the corridor-with-offices theorem and ran a certified study across 761 synthetic floor plans.
+- Extended PSPACE-completeness of $\mathrm{fm}(\mathrm{df} \to \mathrm{smo})$ to the relaxed reading R1 (leaving the `sso` half open).
+- Developed a second, independent proof of UFA separation hardness.
 
-**Withdrawn or downgraded:**
+**Withdrawn or corrected in Round 2:**
 
-- "MAIN certifies the reduction". A refuter's `TRIVIAL_MAIN` showed that a trivial non-uniform map also
-  satisfies the statement, so reduction-hood rests on reading the definitions and on paper.
-- "No prior formalisation of a succinct NEXP reduction". This was false.
-- A false proposition about wildcard designs, whose cap was corrected from 3/2 to 5/4.
-- "First multiplicative inapproximability". Polynomial-ratio NP-hardness was already known.
-- "U = Zhang–Shell minimum", which became U_det, the deterministic minimum.
-- "Real buildings are easy", offered as evidence about NEXP or PSPACE.
+- Overstated novelty claims relative to Moreira, Pighizzini, and Reis (whose paper remained unread and was recorded as a blocker for publication);
+- "End-to-end" phrasing for the Lean chain;
+- "Machine-checked" and "sharp" wording for a gap ceiling;
+- A parameter slip in the approximation proof;
+- "One-way doors are monotone" (refuted by a $2 \to 7$ state counterexample);
+- Claims of "settling O1".
 
-No track was withdrawn as a whole. Some round-1 headlines are superseded by later rounds but are still
-cited as dependencies. The 26 tracks that the papers use are the folders of `supplement/`.
-`supplement/INDEX.md` gives their descriptive names and the internal names used in the logs.
+## Round 3 (7 Tracks)
 
-## Papers and their verification
+Round 3 addressed the two main gaps remaining after Round 2: approximation gaps for exact specifications were only additive, and there was no evaluation on real building maps.
 
-The two papers were written from the track reports and the three syntheses, following the round-3
-synthesis's advice to write one theory paper and one robotics paper. Separate checking agents rebuilt
-both PDFs, re-ran the Lean files and the commands marked ✓ in the theory paper's reproducibility appendix,
-and compared every claim with the track reports and syntheses.
+**Established:**
 
-The withdrawals above are reflected in the wording. Examples: "correctness of the explicit construction"
-in place of "machine-checked reduction"; U_det; the unread papers flagged in the abstract.
+- Unified the entire chain $\text{Tiling} \to \text{SUBCUBE-HIT} \to \text{SSO (2 observations, 2 colours, acyclic)} \to \text{separation}$ into a single Lean theorem, `Headline.MAIN`, complete with polynomial size bounds.
+- Classified alias-free (injective) worlds: verification is in coNP, small-estimator existence is in $\Sigma_2^P$, and $k = 1$ is coNP-complete.
+- Proved NP-hardness of approximating minimal separating DFAs within $2^{N^\delta}$ for exact specifications, alongside a suite of barriers explaining why standard approaches fail to yield multiplicative NEXP-hard gaps.
+- Derived closed-form estimator sizes for unique doorway beams (core formalized in Lean) and computed certified minima across 20 `ipa` building maps and 1,000 HouseExpo floor plans.
+- Formalized the probe-collapse theorem for the open `sso` half in Lean, while refuting the proposed "tracker" route to PSPACE-hardness.
 
-For the hand-off the theory paper was made self-contained, so it no longer depends on the earlier version.
-Both papers were then edited for readability, with no change to their mathematical content.
+**Withdrawn or downgraded in Round 3:**
 
-## Effort
+- The claim that "`MAIN` certifies the reduction": a refuter constructed `TRIVIAL_MAIN`, showing that a trivial non-uniform map satisfies the formal statement, so uniformity and polynomial-time computability rest on inspecting the definitions and on the paper argument.
+- "No prior formalization of a succinct NEXP reduction" (found to be false).
+- A false proposition on wildcard designs, whose cap was corrected from $3/2$ to $5/4$.
+- "First multiplicative inapproximability" (polynomial-ratio NP-hardness was already known).
+- Referring to the deterministic minimum as "$U =$ Zhang–Shell minimum" (corrected to $U_{\mathrm{det}}$).
+- Framing "real buildings are easy" as evidence against NEXP or PSPACE worst-case hardness.
 
-The figures are approximate. They count subagents only, and come from the orchestrator's run summaries.
+No track from Rounds 1–3 was withdrawn in its entirety. Some Round 1 headlines were superseded by later rounds but remain cited as dependencies. All 26 tracks used by the papers appear as folders under [`supplement/`](../supplement/); [`supplement/INDEX.md`](../supplement/INDEX.md) maps their descriptive folder names to the internal track names used in the logs.
 
-| Stage | Agents | Subagent tokens | Wall-clock time |
-|---|---|---|---|
+## Writing and Verifying the Papers
+
+Following the Round 3 synthesis recommendation, the surviving results were organized into two standalone manuscripts: one focused on complexity theory and one on robotics. Separate checking agents rebuilt both PDFs, re-ran the Lean proofs and all commands marked `✓` in the theory paper's reproducibility appendix, and cross-checked every claim against the track reports and synthesis reviews.
+
+All withdrawals and qualifications listed above were carried into the final prose — for instance, saying "correctness of the explicit construction" rather than "machine-checked reduction", using $U_{\mathrm{det}}$, and flagging the unread prior papers in the abstract. For this release, the theory paper was made fully self-contained (removing any dependency on the earlier draft), and both papers underwent an editorial pass for readability without altering their mathematical content.
+
+## Computational Effort
+
+The table below gives approximate subagent totals compiled from orchestrator run summaries (the earlier draft's review did not record comparable figures).
+
+| Stage | Subagents | Subagent tokens | Wall-clock time |
+|---|---:|---:|---:|
 | Round 1 | 51 | ~4.5M | ~5.6 h |
 | Round 2 | 51 | ~8.2M | ~2.4 h |
 | Round 3 | 36 | ~6.0M | ~3.1 h |
 | Papers | 17 | ~3.4M | ~1.1 h |
 | Repository preparation | ~3 workflows | – | – |
 
-No figures were recorded for the review of the earlier version.
+## What Is Included — and What Was Left Out
 
-## What this repository keeps, and what it leaves out
+**Included:** Every file cited by either paper, any synthesis report, or any track `README.md`, together with everything those files need to run (imports, input data, Lean dependencies, and build scripts). This includes each track's code, Lean developments, run logs, certificates, and refuter subdirectories.
 
-**Kept:** every file that a paper, a synthesis or a track `README.md` cites, and what those files need to
-run (imports, input data, Lean dependencies, build scripts). This includes each track's code, Lean files,
-run logs and certificates, and the refuters' folders.
+Run logs are preserved verbatim and were not edited; they may therefore print historical working paths (`<workdir>/deep*/<track>`, `results/<track>`) or internal track names (see [`supplement/INDEX.md`](../supplement/INDEX.md) for the name mapping).
 
-Run logs were not edited. They may still print old working paths (`<workdir>/deep*/<track>`,
-`results/<track>`) or internal track names. `supplement/INDEX.md` translates the names.
+**Intentionally omitted:**
 
-**Left out on purpose:**
+- *The earlier draft and its review*, superseded by the current papers as described above.
+- *Superseded draft reports*, whose final content lives in each track's `README.md` (with one exception: `supplement/real-building-maps/earlier-report.md` is retained because the final report refers back to its data-derivation sections).
+- *Withdrawn benchmarks*: the Round 1 solver comparison against a weak baseline.
+- *Duplicates*: byte-identical copies created by refuters, as well as temporary rebuild folders whose findings are recorded in the reports.
+- *Scratch material*: uncited probe scripts, temporary outputs, debug logs, and smoke tests.
+- *Build artefacts*: compiled C binaries and Lean `.olean` outputs.
+- *The unused Round 1 side track* referenced in neither paper.
+- *Third-party files*: other authors' papers, raw API dumps, fetched abstracts, external map datasets, large DRAT proofs, and the `drat-trim` binary (see [`docs/DATA.md`](DATA.md)).
 
-- *The earlier version and its review*, superseded as described above.
-- *Superseded drafts* of track reports. Their content is in the `README.md` files. One exception is kept,
-  `supplement/real-building-maps/earlier-report.md`, because the final report defers to its sections on
-  data derivation.
-- *Withdrawn data*: the round-1 solver benchmark against a weak baseline.
-- *Duplicates*: byte-identical copies made by refuters, and rebuild folders whose findings are in the
-  reports.
-- *Scratch*: uncited probe scripts and outputs, debug files, smoke tests.
-- *Build outputs*: C binaries and Lean build products.
-- *The round-1 side track* that neither paper uses.
-- *Third-party material*: other people's papers, raw API responses and fetched abstracts, the map
-  datasets, DRAT proofs and the `drat-trim` build. See `docs/DATA.md`.
-
-To keep the repository small, the 2,194 per-instance files of the synthetic study were packed into
-`supplement/synthetic-floor-plans/runs.tar.xz`.
+To keep the repository lightweight, the 2,194 per-instance JSON and log files from the synthetic floor-plan study are archived in `supplement/synthetic-floor-plans/runs.tar.xz`.
